@@ -40,7 +40,7 @@ export const CALGARY_KOOTENAY = {
   accentLevel: 'safe',
   backLabel: 'Back to British Columbia',
   backHref: '/province/bc',
-  heroImage: '/bc/parks/Kootenay National Park.png',
+  heroImage: '/bc/parks/kootenay.jpg',
 
   explorer: CALGARY_KOOTENAY_EXPLORER,
   description:
@@ -147,7 +147,7 @@ export const CALGARY_KOOTENAY = {
     {
       name: 'Radium Hot Springs',
       km: 264,
-      image: '/bc/parks/Kootenay National Park.png',
+      image: '/bc/parks/kootenay.jpg',
       text: 'Through Sinclair Canyon to the hot pools and the town of Radium, 2 km from the park’s south-west entrance. Fuel, food and signal again.',
     },
   ],

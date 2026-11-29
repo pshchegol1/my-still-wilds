@@ -232,7 +232,7 @@ export const NAATSIHCHOH = {
       text: '38 Bear Rock Drive, Tulita, NT X0E 0K0',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited — fines up to $25,000.',
     },

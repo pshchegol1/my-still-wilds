@@ -235,7 +235,7 @@ export const TUKTUT_NOGAIT = {
       text: 'PO Box 91, Paulatuk, NT X0E 1N0',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited — fines up to $25,000.',
     },

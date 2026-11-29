@@ -6,7 +6,7 @@ export const PACIFIC_RIM = {
   shortName: 'Pacific Rim',
   province: 'British Columbia',
   tag: 'BC · National Park Reserve · Est. 1970',
-  heroImage: '/bc/parks/pacific-rim.png',
+  heroImage: '/bc/parks/pacific-rim.jpg',
   description:
     "Canada's most dramatic meeting of land and ocean — ancient temperate rainforest, world-class surf beaches, and labyrinthine sea kayak routes along the wild west coast of Vancouver Island. One of the most breathtaking places on Earth.",
 
@@ -36,6 +36,7 @@ export const PACIFIC_RIM = {
   spotlight: {
     tag: "Tofino Special",
     emoji: '🏄',
+    iconSrc: '/icons/attractions/surfer-thin.svg',
     title: "Tofino — Canada's Surf Capital",
     text: 'The town of Tofino sits at the edge of Pacific Rim and is one of the most beloved destinations in all of Canada. World-class surfing year-round, whale watching, hot springs, and the most dramatic storm watching in the country — winter storms bring 10-metre waves crashing onto Long Beach while visitors watch from cozy lodges. The annual Tofino Storm Watching season (October–March) is as popular as the summer beach season.',
     link: { label: 'Tourism Tofino', url: 'https://www.tourismtofino.com' },
@@ -49,21 +50,256 @@ export const PACIFIC_RIM = {
       icon: '🏖️',
       tag: 'Most Visited',
       tagLevel: 'blue',
-      meta: '16 km of wild surf beach · World-class surfing at Cox Bay and Chesterman · Old-growth rainforest trails · Tofino and Ucluelet nearby',
+      meta: 'Surf beaches · Rainforest trails · Kwisitis Visitor Centre · Open year-round',
+      status: {label:'Wave warning Nov 24–26',level:'closed',until:'2026-11-26'},
+      details: {
+        "lead": "The park’s most visited area, on Vancouver Island’s west coast in the traditional territories of the Nuu-chah-nulth First Nations. Park access is all year round.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Beaches",
+                "text": "Long Beach, Combers Beach, Wickaninnish Beach and Florencia Bay. Washrooms are at Wickaninnish Beach, Incinerator Rock, Long Beach, Combers Beach and Florencia Bay, with change rooms at the first three."
+              },
+              {
+                "title": "Kwisitis Visitor Centre",
+                "text": "At the south end of Wickaninnish Beach, with an outside deck for watching whales, storms and surfers. Open year-round with reduced hours."
+              },
+              {
+                "title": "Rainforest and coast trails",
+                "text": "Parks Canada lists Rainforest Trail A and B, the Nuu-chah-nulth Trail and Radar Hill Trail as open. Schooner Cove Trail is closed until further notice."
+              },
+              {
+                "title": "Surfing",
+                "text": "All beaches are unsupervised, with no lifeguards. Water is 7 to 14 °C, so Parks Canada advises at least a 4 mm wetsuit in summer and 5 mm in winter, and a lesson from a licensed surf school."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Wave and king tide warning",
+                "text": "From November 24 to 26, 2026 Parks Canada warns of seas up to 4 to 7 m and water 50 to 70 cm above the normal highest tide. Avoid in-water activities; beach parking lots and beach areas may close."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Stay 100 m or more from wolves, bears and cougars. There is a Long Beach Unit-wide wolf warning. Report wolf sightings to 1-877-852-3100 or 250-726-3604. Fines can reach $25,000."
+              },
+              {
+                "title": "Dogs",
+                "text": "Dogs must be on a leash at all times, and are prohibited on many beaches and trails between Green Point Rocks and Willowbrae Trail until further notice. Check Parks Canada’s dog page."
+              },
+              {
+                "title": "Beach fires",
+                "text": "Allowed at Florencia, Wickaninnish and Radar beaches. Not allowed on Long Beach between the bottom of Schooner Trail and Sandhill Creek on Combers Beach."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Park pass",
+            "text": "Every visitor needs a valid National Park Entry Pass, displayed in the vehicle when you stop. Parking is included. Youth 17 and under are free."
+          },
+          {
+            "label": "Beach Entry Pass",
+            "text": "Valid for 4 hours at Long Beach, Kwisitis Visitor Centre, Incinerator Rock, Combers Beach and Wickaninnish Beach."
+          },
+          {
+            "label": "Visitor Centre hours",
+            "text": "October 27, 2026 to February 1, 2027: Thursday to Monday, 9:30 am to 4:30 pm."
+          },
+          {
+            "label": "Camping",
+            "text": "Green Point Campground is open May to October. Reserve at reservation.pc.gc.ca or 1-877-737-3783."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Long Beach Unit",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/plage-long-long-beach"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Broken Group Islands',
       icon: '🚣',
       tag: 'Sea Kayak',
       tagLevel: 'blue',
-      meta: '100+ islands in Barkley Sound · World-renowned sea kayaking · Accessible by boat only · Primitive camping on islands',
+      meta: 'Barkley Sound · Boat access only · Camping on six islands · Paddling skills required',
+      status: {label:'Camping closed until May 1',level:'closed',until:'2027-04-30'},
+      details: {
+        "lead": "A sheltered maze of bays and islands in the heart of Barkley Sound, reached only by boat. The islands hold many sites of spiritual and cultural significance for the Tseshaht and Hupacasath First Nations.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Getting there",
+                "text": "Paddlers can park and launch at the Toquaht Nation’s Secret Beach Campground and Kayak Launch. Broken Islands Lodge runs a scheduled passenger ferry that carries paddlers and boats to the protected waters just north of the islands (250-720-7358). Licensed operators may also drop clients off, but not at the camping islands."
+              },
+              {
+                "title": "Camping",
+                "text": "Only on Hand, Turret, Gibraltar, Dodd, Clarke and Gilbert Islands, from May 1 to September 30. A backcountry camping permit is required, with a maximum of 4 nights at any one camping area and 14 days in the islands."
+              },
+              {
+                "title": "Day visits",
+                "text": "Day users need only a valid National Park Entry Pass."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Know your skills",
+                "text": "Parks Canada expects you to plot a course by chart and compass, navigate in fog, perform group and self-rescue, and give first aid."
+              },
+              {
+                "title": "Channels",
+                "text": "Paddling through Loudon and Imperial Eagle Channels is not recommended, and neither is paddling in from Bamfield or Ucluelet. Strong winds funnel through the channels, and Coaster Channel is best in light winds, generally early morning."
+              },
+              {
+                "title": "Cold water",
+                "text": "Water is 7 to 15 °C, and survival time in 10 °C water is 2 to 3 hours. Some crossings take 3 hours or more, and the weather can change within minutes."
+              },
+              {
+                "title": "Water and waste",
+                "text": "There is no drinking water, so bring 4 to 6 litres per person per day. There is no garbage pick-up, so pack everything out."
+              },
+              {
+                "title": "Respect the land",
+                "text": "Effingham, Nettle and Keith Islands have reserve lands, and you need written permission to land on Effingham and Nettle. Tseshaht Beachkeepers patrol in summer."
+              },
+              {
+                "title": "Safety",
+                "text": "In a tsunami, try to gain 20 m of elevation in 20 minutes. Keep at least 400 m from Southern Resident killer whales. File a written trip plan with a contact."
+              },
+              {
+                "title": "Closure",
+                "text": "Parks Canada’s page said qaaha (Willis Island) was closed until further notice by Superintendent Order after a November 2024 windstorm. Check for updates."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Season",
+            "text": "Overnight camping May 1 to September 30; closed October 1 to April 30."
+          },
+          {
+            "label": "Reservations",
+            "text": "reservation.pc.gc.ca or 1-877-737-3783. In 2026 they opened on January 29 at 8 am PT. No stand-by."
+          },
+          {
+            "label": "Group size",
+            "text": "Up to 12 people."
+          },
+          {
+            "label": "Emergency",
+            "text": "1-877-852-3100 or 250-726-3604."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Broken Group Islands",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/broken-group"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'West Coast Trail',
       icon: '🥾',
       tag: 'Legendary',
       tagLevel: 'safe',
-      meta: "75 km multi-day epic · One of the world's great hikes · 6–8 days · Permit required · Advanced hikers only",
+      meta: '75 km · 6 to 8 days · Reservation required · Open May 1 – September 30',
+      status: {label:'Closed until May 1',level:'closed',until:'2027-04-30'},
+      details: {
+        "lead": "A 75 km backpacking trail from Pachena Bay to Gordon River, in the traditional territories of the Huu-ay-aht, Ditidaht and Pacheedaht First Nations. Hiking it end to end takes 6 to 8 days.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Season",
+                "text": "Open and reservable from May 1 to September 30 each year. The trail is closed from October 7 to April 30."
+              },
+              {
+                "title": "Three trailheads",
+                "text": "Pachena Bay in the north, Balaats’adt (Nitinaht Village) at the mid-point and Gordon River in the south. Entry anywhere else is not allowed unless you are being evacuated."
+              },
+              {
+                "title": "Ladders and ferries",
+                "text": "Hikers climb more than 100 ladder systems. There are ferry crossings at Gordon River and Nitinaht Narrows, and a water taxi from Balaats’adt."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Reserve early",
+                "text": "Reservations for 2026 opened on February 5, 2026 at 8 am PT, online or on 1-877-737-3783. All spaces are reservable and there is no stand-by."
+              },
+              {
+                "title": "Fees",
+                "text": "There is a park entry fee, a backcountry use permit, a reservation fee, an orientation fee and ferry fees. The amounts are on Parks Canada’s fee page. Cancelling 21 days or more ahead is refundable except for the reservation fee."
+              },
+              {
+                "title": "Mandatory briefing",
+                "text": "Everyone must watch the West Coast Trail Hiker Safety Primer and attend a pre-hike briefing at Pachena Bay or Gordon River at 10 am or 2 pm."
+              },
+              {
+                "title": "Experience",
+                "text": "You must be proficient in multi-day overnight backpacking. The minimum age for an overnight permit is 6, but the trail is not recommended for anyone under 12. Groups are limited to 10."
+              },
+              {
+                "title": "Remote",
+                "text": "Help can take up to 24 hours to reach you, and boardwalks may be missing or rotten. At least one person per group must carry bear spray."
+              },
+              {
+                "title": "Respect private land",
+                "text": "First Nation reserves and treaty settlement lands along the trail are private property. Dogs are not permitted unless they are service animals."
+              },
+              {
+                "title": "Closed areas",
+                "text": "The Carmanah Point and Pachena Point Light Stations are closed to the public, and the Nitinaht Triangle is closed to all guests."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "75 km from Pachena Bay to Gordon River."
+          },
+          {
+            "label": "Time",
+            "text": "6 to 8 days end to end."
+          },
+          {
+            "label": "Reservations",
+            "text": "reservation.pc.gc.ca or 1-877-737-3783, 8 am to 6 pm PST, seven days a week."
+          },
+          {
+            "label": "2027 season",
+            "text": "Parks Canada has not yet published 2027 reservation dates."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: West Coast Trail",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT"
+        },
+        "checked": "November 2026"
+      },
     },
   ],
 
@@ -125,17 +361,423 @@ export const PACIFIC_RIM = {
 
   trailsUrl: 'https://www.alltrails.com/parks/canada/british-columbia/pacific-rim-national-park-reserve',
   trails: [
-    { name: 'West Coast Trail', length: '75 km point-to-point', gain: '4,600 m gain', time: '6–8 days', area: 'Nitinat Unit · Permit required', difficulty: 'Hard' },
-    { name: 'Rainforest Trail (Loop A & B)', length: '2 km each loop', gain: 'minimal gain', time: '45 min each', area: 'Long Beach Unit · Old-growth', difficulty: 'Easy' },
-    { name: 'Shorepine Bog Trail', length: '800 m loop', gain: 'flat', time: '30 min', area: 'Long Beach Unit · Boardwalk', difficulty: 'Easy' },
-    { name: 'South Beach Trail', length: '1.8 km return', gain: '30 m gain', time: '45 min', area: 'Long Beach Unit · Hidden beach', difficulty: 'Easy' },
-    { name: 'Nuu-chah-nulth Trail', length: '16 km one-way', gain: '180 m gain', time: '5–7 hours', area: 'Long Beach · Tofino to Ucluelet', difficulty: 'Moderate' },
-    { name: 'Schooner Cove Trail', length: '2 km return', gain: '50 m gain', time: '1 hour', area: 'Long Beach · Hidden cove', difficulty: 'Easy' },
+    {
+      "name": "West Coast Trail",
+      "length": "75 km point-to-point",
+      "gain": "",
+      "time": "6–8 days",
+      "area": "West Coast Trail Unit · Reservation required",
+      "difficulty": "Hard",
+      "status": {
+        "label": "Closed until May 1",
+        "level": "closed",
+        "until": "2027-04-30"
+      },
+      "details": {
+        "lead": "A 75 km backpacking trail from Pachena Bay to Gordon River, in the traditional territories of the Huu-ay-aht, Ditidaht and Pacheedaht First Nations. Parks Canada rates every segment difficult.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Season",
+                "text": "Open to overnight visitors from May 1 to September 30. In winter only the stretch from Pachena Bay trailhead to kilometre 8 is open; the other segments are closed until May."
+              },
+              {
+                "title": "Three trailheads",
+                "text": "Pachena Bay in the north, Balaats’adt (Nitinaht Village) at the mid-point and Gordon River in the south."
+              },
+              {
+                "title": "Ladders and ferries",
+                "text": "Hikers climb more than 100 ladder systems, and cross by ferry at Gordon River and Nitinaht Narrows."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Reservations",
+                "text": "All spaces are reservable, with no stand-by. Reservations for 2026 opened on February 5, 2026 at 8 am PT. Parks Canada limits the number of overnight hikers each day but does not publish the number on its pages."
+              },
+              {
+                "title": "Fees and briefing",
+                "text": "There is a park entry fee, a backcountry use permit, a reservation fee, an orientation fee and ferry fees (amounts are on Parks Canada’s fee page). Everyone must watch the Hiker Safety Primer and attend a pre-hike briefing."
+              },
+              {
+                "title": "Experience",
+                "text": "You must be proficient in multi-day overnight backpacking. The minimum age for an overnight permit is 6, but the trail is not recommended under 12. Groups are limited to 10."
+              },
+              {
+                "title": "Remote",
+                "text": "Help can take up to 24 hours to reach you. At least one person per group must carry bear spray. Dogs are not permitted unless they are service animals."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "75 km from Pachena Bay to Gordon River."
+          },
+          {
+            "label": "Time",
+            "text": "6 to 8 days end to end."
+          },
+          {
+            "label": "Reservations",
+            "text": "reservation.pc.gc.ca or 1-877-737-3783."
+          },
+          {
+            "label": "2027 season",
+            "text": "Parks Canada has not yet published 2027 reservation dates."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: West Coast Trail",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Rainforest Trail (Loop A & B)",
+      "length": "1 km each loop",
+      "gain": "",
+      "time": "",
+      "area": "Long Beach Unit · Old-growth",
+      "difficulty": "Moderate",
+      "details": {
+        "lead": "Two 1 km boardwalk loops through the rainforest, one on each side of Highway 4, with interpretive panels along the way.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Loop A",
+                "text": "A 1 km loop, mostly 80 cm wooden boardwalk with some gravel and many staircases up and down the ravine, plus wide decks with interpretive panels."
+              },
+              {
+                "title": "Loop B",
+                "text": "A 1 km loop, mostly 80 cm boardwalk with some gravel, staircases and box steps. Its trailhead is at the very back of the parking lot."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Parking",
+                "text": "Loop A starts across Highway 4 from a very small lot between Green Point Campground and Wick Road, by a pedestrian crosswalk. RVs and buses cannot park there and should use the Combers lot, then walk the ʔapsčiik t̓ašii (2 km)."
+              },
+              {
+                "title": "Underfoot",
+                "text": "On November 25, 2026 Parks Canada listed both loops as open, with uneven boardwalk sections. Stay on the trail."
+              },
+              {
+                "title": "Wolves",
+                "text": "Parks Canada has a wolf warning on nearly every Long Beach Unit trail. Stay 100 m or more from wolves, bears and cougars, travel in groups and carry bear spray."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "1 km per loop."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada lists it as moderate."
+          },
+          {
+            "label": "Park pass",
+            "text": "A National Park Entry Pass is required."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking in Pacific Rim",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "South Beach Trail",
+      "length": "1.6 km return",
+      "gain": "",
+      "time": "",
+      "area": "Long Beach Unit · Wave watching",
+      "difficulty": "Moderate",
+      "details": {
+        "lead": "A short trail behind the Kwisitis Visitor Centre to a beach that Parks Canada calls spectacular, but potentially dangerous, for wave watching.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The walk",
+                "text": "800 m one way over asphalt, gravel and boardwalk, with a steep 1.2 m ramp with slats. It branches from the Nuu-chah-nulth Trail."
+              },
+              {
+                "title": "Wave watching",
+                "text": "The beach is a popular spot to watch waves, which is also why Parks Canada says water activities are not recommended here."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Wave warning",
+                "text": "Parks Canada warned of extreme waves and a king tide from November 24 to 26, 2026. Stay off the water and well back from the surf, and check the bulletins."
+              },
+              {
+                "title": "Dogs",
+                "text": "Parks Canada’s conditions page lists the trail as closed to dogs."
+              },
+              {
+                "title": "Wolves",
+                "text": "Parks Canada has a wolf warning on nearly every Long Beach Unit trail. Stay 100 m or more from wolves, bears and cougars, travel in groups and carry bear spray."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "800 m one way."
+          },
+          {
+            "label": "Trailhead",
+            "text": "Behind the Kwisitis Visitor Centre."
+          },
+          {
+            "label": "Park pass",
+            "text": "A National Park Entry Pass is required."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: trail conditions",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking/etat-sentiers-trail-conditions"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Willowbrae Trail",
+      "length": "2.8 km return",
+      "gain": "",
+      "time": "",
+      "area": "Long Beach Unit · Florencia Bay",
+      "difficulty": "Moderate",
+      "status": {
+        "label": "Limited access (Oct 2026)",
+        "level": "caution"
+      },
+      "details": {
+        "lead": "A 1.4 km walk to Florencia Bay South. It was part of the two-day travel route between Ucluelet and Tofino before the road was built in 1942.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The route",
+                "text": "A 2 to 3 m wide gravel path with some slopes steeper than 10 degrees, then a long, steep boardwalk staircase down to Florencia Bay South."
+              },
+              {
+                "title": "Halfmoon Bay",
+                "text": "The Halfmoon Bay Trail branches off 1.3 km from the trailhead lot. It is 1.8 km one way including the Willowbrae Trail, and Parks Canada calls it one of the less frequented trails and beaches."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Limited access",
+                "text": "On October 30, 2026 Parks Canada listed the trail as limited access, with some sections in poor condition. Check the trail conditions page."
+              },
+              {
+                "title": "Finding it",
+                "text": "The trailhead is off Willowbrae Road, 2 km south of the Ucluelet–Tofino junction. It is not signed from the highway, parking is minimal, and there is no RV or bus parking."
+              },
+              {
+                "title": "Dogs",
+                "text": "Parks Canada’s conditions page lists the trail as closed to dogs."
+              },
+              {
+                "title": "Wolves",
+                "text": "Parks Canada has a wolf warning on nearly every Long Beach Unit trail. Stay 100 m or more from wolves, bears and cougars, travel in groups and carry bear spray."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "1.4 km one way."
+          },
+          {
+            "label": "Trailhead",
+            "text": "Willowbrae Road, 2 km south of the Ucluelet–Tofino junction."
+          },
+          {
+            "label": "Park pass",
+            "text": "A National Park Entry Pass is required."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: trail conditions",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking/etat-sentiers-trail-conditions"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Radar Hill Trail",
+      "length": "1 km return",
+      "gain": "",
+      "time": "",
+      "area": "Long Beach Unit · Viewpoint",
+      "difficulty": "Moderate",
+      "details": {
+        "lead": "A short paved climb to what Parks Canada calls the highest vantage point in the Long Beach Unit.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The climb",
+                "text": "500 m one way on a paved path with a very steep incline."
+              },
+              {
+                "title": "Viewing decks",
+                "text": "Observation decks at the top, with ramp access."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Conditions",
+                "text": "On October 30, 2026 Parks Canada listed the trail as open and in good condition."
+              },
+              {
+                "title": "Getting there",
+                "text": "Radar Road runs off Highway 4 at the northern boundary of the Long Beach Unit."
+              },
+              {
+                "title": "Wolves",
+                "text": "Parks Canada has a wolf warning on nearly every Long Beach Unit trail. Stay 100 m or more from wolves, bears and cougars, travel in groups and carry bear spray."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "500 m one way."
+          },
+          {
+            "label": "Surface",
+            "text": "Paved, with a very steep incline."
+          },
+          {
+            "label": "Park pass",
+            "text": "A National Park Entry Pass is required."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking in Pacific Rim",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Shorepine Bog Trail",
+      "length": "800 m loop",
+      "gain": "",
+      "time": "",
+      "area": "Long Beach Unit · Boardwalk",
+      "difficulty": "Easy",
+      "status": {
+        "label": "Limited access (Oct 2026)",
+        "level": "caution"
+      },
+      "details": {
+        "lead": "A short boardwalk loop through a bog of stunted pines, with no stairs. Parks Canada’s page nicknames it the “broccoli forest”.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The boardwalk",
+                "text": "A 1.2 m wide loop with no stairs and minimal slope change. It floats on the bog, so it can be uneven."
+              },
+              {
+                "title": "Where",
+                "text": "On Wickaninnish Road, 300 m south of the Florencia Bay North turnoff."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Limited access",
+                "text": "On October 19, 2026 Parks Canada listed trail work in progress and limited access. Check before you go."
+              },
+              {
+                "title": "No washrooms",
+                "text": "The nearest are at the Wickaninnish Day Use Area."
+              },
+              {
+                "title": "Difficulty",
+                "text": "Parks Canada rates it easy on the conditions page but moderate on the hiking page."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Distance",
+            "text": "800 m loop."
+          },
+          {
+            "label": "Parking",
+            "text": "No RV parking."
+          },
+          {
+            "label": "Dogs",
+            "text": "Parks Canada’s conditions page lists the trail as closed to dogs."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: trail conditions",
+          "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking/etat-sentiers-trail-conditions"
+        },
+        "checked": "November 2026"
+      }
+    }
   ],
-  trailsEmbedUrl: 'https://www.alltrails.com/widget/park/canada/british-columbia/pacific-rim-national-park-reserve?u=m&sh=1Xy3fU',
   trailsNote: {
-    title: 'West Coast Trail Permit',
-    text: 'Only 75 hikers per day allowed on the West Coast Trail (26 from each trailhead + 23 reservations). Permits open in January and sell out within hours. Book through Parks Canada reservation system as soon as they open. Season runs May 1 – September 30.',
+    title: 'West Coast Trail Reservations',
+    text: 'The West Coast Trail is open to overnight hikers from May 1 to September 30, and every space must be reserved. Reservations for 2026 opened on February 5, 2026; Parks Canada has not yet published 2027 dates. It limits the number of overnight hikers each day, and an orientation is mandatory.',
   },
 
   gettingThere: [
@@ -230,7 +872,7 @@ export const PACIFIC_RIM = {
   ],
 
   gallery: [
-    '/bc/parks/pacific-rim.png',
+    '/bc/parks/pacific-rim.jpg',
     '/ab/parks/Pacific Rim National Park.png',
   ],
 };

@@ -12,7 +12,7 @@ export const WHITEHORSE_KLUANE = {
   accentLevel: 'blue',
   backLabel: 'Back to Yukon',
   backHref: '/province/yt',
-  heroImage: '/yt/parks/kluane.png',
+  heroImage: '/yt/parks/kluane.jpg',
 
   // Интерактивная карта + вкладки (RouteExplorer)
   explorer: WHITEHORSE_KLUANE_EXPLORER,
@@ -97,7 +97,7 @@ export const WHITEHORSE_KLUANE = {
     {
       name: 'Sheep Mountain & Kluane Lake',
       km: 230,
-      image: '/yt/parks/kluane.png',
+      image: '/yt/parks/kluane.jpg',
       text: 'The highway meets the lake, the largest in Yukon, with Dall sheep on the slopes above. The colour of the water is the photograph everyone takes.',
     },
     {

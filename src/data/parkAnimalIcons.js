@@ -33,6 +33,18 @@ const PARK_ANIMAL_ICON_KEYS = {
   'Killer Whale': 'orca',
   Beluga: 'beluga-whale',
   'Pilot Whale': 'pilot-whale',
+  // Усатые киты — иконка кита с «ребристым» брюхом (файл orca.svg)
+  'Humpback Whale': 'orca',
+  'Grey Whale': 'orca',
+  'Gray Whale': 'orca',
+  'Steller Sea Lion': 'sea-lion',
+  'Stellar Sea Lion': 'sea-lion',
+  'Sea Otter': 'river-otter',
+  'Pacific Salmon': 'atlantic-salmon',
+  'Tufted Puffin': 'tufted-puffin',
+  'Pacific White-sided Dolphin': 'dolphin',
+  'Dungeness Crab': 'crab',
+  'Giant Pacific Octopus': 'octopus',
   'Mountain Goat': 'mountain-goat',
   'Bighorn Sheep': 'bighorn-sheep',
 };

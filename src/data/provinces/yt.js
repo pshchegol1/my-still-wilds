@@ -102,7 +102,7 @@ export const YT = {
         name: 'Kluane National Park',
         area: '22,013 km²',
         rating: '4.8',
-        image: '/yt/parks/kluane.png',
+        image: '/yt/parks/kluane.jpg',
         slug: 'kluane',
       },
       {
@@ -131,7 +131,7 @@ export const YT = {
         name: 'Whitehorse to Kluane',
         distance: '272 km',
         time: '~4h drive',
-        image: '/yt/parks/kluane.png',
+        image: '/yt/parks/kluane.jpg',
         slug: 'whitehorse-kluane',
       },
     ],

@@ -232,7 +232,16 @@ export default function ParkPage({ park }) {
             <section id="park-spotlight" className="space-y-7">
               <SectionTag icon={Award}>{park.spotlight.tag}</SectionTag>
               <div className="glass glass--sm flex flex-col gap-6 rounded-2xl p-7 sm:flex-row sm:items-center" style={{ '--glass-tint': '72, 140, 220' }}>
-                <p className="shrink-0 text-6xl">{park.spotlight.emoji}</p>
+                {/* iconSrc — тонкая линейная иконка в стиле сайта; без неё остаётся эмодзи */}
+                {park.spotlight.iconSrc ? (
+                  <span
+                    className="icon-mask block h-20 w-20 shrink-0"
+                    style={{ '--icon-src': `url('${park.spotlight.iconSrc}')`, color: accent.text }}
+                    aria-hidden="true"
+                  />
+                ) : (
+                  <p className="shrink-0 text-6xl">{park.spotlight.emoji}</p>
+                )}
                 <div className="flex-1">
                   <p className="type-stat text-lg" style={{ color: accent.text }}>{park.spotlight.title}</p>
                   <p className="mt-3 text-sm leading-relaxed text-gray-400">{park.spotlight.text}</p>
@@ -285,7 +294,9 @@ export default function ParkPage({ park }) {
               const hasDetails = Boolean(attr.details);
               const Card = hasDetails ? 'button' : 'div';
               // Метка в окне без эмодзи: иконки там берутся из карточки
-              const tagText = String(attr.tag).replace(/^\S+\s+/u, '');
+              // (убираем только ведущий эмодзи: «Most Visited» остаётся целиком)
+              const tagParts = String(attr.tag).match(/^(\S+)\s+(.*)$/u);
+              const tagText = tagParts && /\P{ASCII}/u.test(tagParts[1]) ? tagParts[2] : String(attr.tag);
               // Временная плашка («Closed until Dec 11») — сама пропадает после даты until
               const status = activeStatus(attr);
               const statusStyle = status ? PARK_STYLES[status.level] ?? PARK_STYLES.closed : null;
@@ -400,7 +411,7 @@ export default function ParkPage({ park }) {
               return (
                 <div key={animal.name} className="glass glass--sm rounded-2xl p-4 text-center">
                   {/* Свои иконки животных (как на странице провинции); без иконки — лапа */}
-                  <div className="mb-2 flex h-16 items-center justify-center">
+                  <div className="mb-2 flex h-20 items-center justify-center">
                     <WildlifeIcon name={parkAnimalIconKey(animal.name)} style={{ color: style.text }} />
                   </div>
                   <p className="type-stat text-xs text-white">{animal.name}</p>

@@ -1,6 +1,6 @@
 // Gwaii Haanas — данные страницы /park/gwaii-haanas
 //
-// Фото: только снимок с карточки (/bc/parks/Gwaii Haanas.png) — герой.
+// Фото: только снимок с карточки (/bc/parks/gwaii-haanas.jpg) — герой.
 // Достопримечательности с иконками, галереи нет.
 // Вместо раздела "тропы" — места Haida Gwaii Watchmen (сюда приплывают на
 // лодке; троп в обычном смысле почти нет). Для этого в ParkPage добавлены
@@ -54,7 +54,7 @@
 // ФОТО КАРТОЧКИ: песчаный пляж с кекурами и лесом — похоже на побережье
 // Haida Gwaii / севера острова Ванкувер; место съёмки не подтверждено.
 
-const IMAGE = '/bc/parks/Gwaii Haanas.png';
+const IMAGE = '/bc/parks/gwaii-haanas.jpg';
 
 export const GWAII_HAANAS = {
   slug: 'gwaii-haanas',
@@ -110,42 +110,399 @@ export const GWAII_HAANAS = {
       icon: '🪵',
       tag: 'UNESCO',
       tagLevel: 'gold',
-      meta: 'Anthony Island — standing memorial and mortuary poles and longhouse remains. One of the finest Northwest Coast village sites on Earth.',
+      meta: 'Anthony Island — a UNESCO World Heritage Site village in the exposed southwest corner of Gwaii Haanas · Closed to camping',
+      status: {label:'Watchmen off-season',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "SG̱ang Gwaay (Anthony Island) sits in the exposed southwest corner of Gwaii Haanas. It is a UNESCO World Heritage Site village with standing memorial and mortuary poles and longhouse remains.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The village",
+                "text": "SG̱ang Gwaay Llnagaay, also called Nan Sdins, has been a National Historic Site and World Heritage Site since 1981."
+              },
+              {
+                "title": "Walking among spirits",
+                "text": "Stay on the paths. Parks Canada asks visitors to remember they are walking among these spirits."
+              },
+              {
+                "title": "Exposed coast",
+                "text": "The island is in the exposed southwest corner. Parks Canada warns boaters to avoid the west coast unless they are highly experienced."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Landing",
+                "text": "Boats and kayaks are not permitted in the bay in front of the village. Check in with the Watchmen at the cabin before going on to the site."
+              },
+              {
+                "title": "Camping",
+                "text": "The island is closed to camping under the April 29, 2026 Activity Restrictions and Area Closures bulletin."
+              },
+              {
+                "title": "Check in with the Watchmen",
+                "text": "The Haida Gwaii Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight of the village, and wait for permission before you land. Parks Canada’s 2026 guide says no more than 12 people on shore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Treat cultural features and remains with respect, do not remove or disturb artifacts, and ask before you photograph people, their homes or cultural sites."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September. Parks Canada’s peak season is June to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally, since there is no cell service."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818, at least 5 business days ahead. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: SG̱ang Gwaay",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-5"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Hotspring Island',
       icon: '♨️',
       tag: 'Hot Springs',
       tagLevel: 'danger',
-      meta: 'Gandll K’in Gwaay.yaay — “Hotwater Island.” Natural thermal springs that comfort, heal, and nourish.',
+      meta: 'G̱andll K’in Gwaay.yaay — “Hotwater Island” · Springs from at least 26 vents, 32 to 77 °C · Visiting hours 8:30 am to 8:30 pm',
+      status: {label:'Watchmen off-season',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "G̱andll K’in Gwaay.yaay, “Hotwater Island”. Parks Canada says the springs seep from at least 26 small vents, at temperatures from 32 °C to 77 °C.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Hot pools",
+                "text": "Parks Canada’s page says the hot pools experience is back. That page dates from 2023, so ask the Watchmen or Parks Canada whether the pools are open when you plan your trip."
+              },
+              {
+                "title": "Bats",
+                "text": "Visiting hours are 8:30 am to 8:30 pm to reduce disturbance to a colony of Keen’s long-eared bats."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Health",
+                "text": "Long soaks can cause heat-related illness, which can be fatal. Parks Canada advises against use for pregnant women, toddlers and infants, and people with heart conditions. Older children should not stay in for more than five minutes at a time."
+              },
+              {
+                "title": "Also avoid",
+                "text": "Skip the pools with skin injuries or after alcohol or drugs, and remove contact lenses first."
+              },
+              {
+                "title": "Camping",
+                "text": "The island is closed to camping under the April 29, 2026 bulletin."
+              },
+              {
+                "title": "Check in with the Watchmen",
+                "text": "The Haida Gwaii Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight of the village, and wait for permission before you land. Parks Canada’s 2026 guide says no more than 12 people on shore at once, and visits end by 6 pm."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally, since there is no cell service."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818, at least 5 business days ahead. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Hotspring Island",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-4"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Windy Bay',
       icon: '🪶',
       tag: 'Legacy Pole',
       tagLevel: 'safe',
-      meta: 'Hlk’yah GaawGa — “Peregrine Falcon Bay.” A site of the 1985 logging protest, home of the Legacy Pole raised in 2013.',
+      meta: 'Hlk’yah GaawGa — “Peregrine Falcon Bay” · Site of the 1985 logging protest · Legacy Pole raised in 2013',
+      status: {label:'Watchmen off-season',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "Hlk’yah GaawGa, “Peregrine Falcon Bay”, on Lyell Island. It was a site of the 1985 logging protest, and it is the home of the Legacy Pole.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Legacy Pole",
+                "text": "The pole was raised in August 2013, the first monumental pole raised here in 130 years, for the 20th anniversary of the co-management of Gwaii Haanas, according to Parks Canada’s 2026 visitor guide."
+              },
+              {
+                "title": "1985 protest",
+                "text": "The site is remembered for the 1985 protest against logging on Lyell Island."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Check in with the Watchmen",
+                "text": "The Haida Gwaii Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight of the village, and wait for permission before you land. Parks Canada’s 2026 guide says no more than 12 people on shore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Treat cultural features and remains with respect, do not remove or disturb artifacts, and ask before you photograph people, their homes or cultural sites."
+              },
+              {
+                "title": "Tides and cold",
+                "text": "Tides vary by up to 24 feet (more than 7 m). Hypothermia is a real threat, and summer fog is common, so take a compass bearing of your destination."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally, since there is no cell service."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818, at least 5 business days ahead. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Hlk’yah GaawGa (Windy Bay)",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-3"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'T’aanuu Llnagaay',
       icon: '🌿',
       tag: 'Ancestral Village',
       tagLevel: 'olive',
-      meta: '“Eelgrass Town” on Tanu Island — once 25 to 40 longhouses. Its remains are left to return to the earth.',
+      meta: '“Eelgrass Town” on Tanu Island — once 25 to 40 longhouses · Remains left to return to the earth',
+      status: {label:'Watchmen off-season',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "T’aanuu Llnagaay, “Eelgrass Town”, on Tanu Island. Parks Canada’s 2026 guide lists 25 to 40 longhouses here, whose remains are left to return to the earth by decision of the hereditary chiefs.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Ancestral village",
+                "text": "A Haida village where the remains of 25 to 40 longhouses can still be found."
+              },
+              {
+                "title": "Left to the earth",
+                "text": "The hereditary chiefs decided that what remains is left to return to the earth."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Check in with the Watchmen",
+                "text": "The Haida Gwaii Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight of the village, and wait for permission before you land. Parks Canada’s 2026 guide says no more than 12 people on shore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Treat cultural features and remains with respect, do not remove or disturb artifacts, and ask before you photograph people, their homes or cultural sites."
+              },
+              {
+                "title": "Tides and cold",
+                "text": "Tides vary by up to 24 feet (more than 7 m). Hypothermia is a real threat, and summer fog is common, so take a compass bearing of your destination."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally, since there is no cell service."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818, at least 5 business days ahead. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: T’aanuu Llnagaay",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-2"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'K’uuna Llnagaay',
-      icon: '🏛️',
+      icon: '🏯',
       tag: 'Ancestral Village',
       tagLevel: 'blue',
-      meta: '“On The Edge Town” (Skedans) on Louise Island — a few carved poles still stand among longhouse depressions.',
+      meta: '“On The Edge Town” (Skedans) on Louise Island — 26 to 30 longhouses · Over 50 monumental sculptures in the late 1800s',
+      status: {label:'Watchmen off-season',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "K’uuna Llnagaay, “On The Edge Town”, also known as Skedans, on Louise Island. Parks Canada’s 2026 guide lists 26 to 30 longhouses and says the village had more than 50 monumental sculptures in the late 1800s.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The village",
+                "text": "The remains of 26 to 30 longhouses mark where this Haida village stood."
+              },
+              {
+                "title": "Monumental poles",
+                "text": "In the late 1800s the village had more than 50 monumental sculptures, according to Parks Canada’s 2026 guide."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Check in with the Watchmen",
+                "text": "The Haida Gwaii Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight of the village, and wait for permission before you land. Parks Canada’s 2026 guide says no more than 12 people on shore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Treat cultural features and remains with respect, do not remove or disturb artifacts, and ask before you photograph people, their homes or cultural sites."
+              },
+              {
+                "title": "Tides and cold",
+                "text": "Tides vary by up to 24 feet (more than 7 m). Hypothermia is a real threat, and summer fog is common, so take a compass bearing of your destination."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally, since there is no cell service."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818, at least 5 business days ahead. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: K’uuna Llnagaay (Skedans)",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-1"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Seabird Islands',
       icon: '🐦',
       tag: 'Wildlife',
       tagLevel: 'purple',
-      meta: 'Globally important seabird colonies. Most birds nest in burrows underground — stay on trails and never land on colonies.',
+      meta: 'About half of the 1.5 million seabirds that breed around Haida Gwaii are in Gwaii Haanas · Breeding season mid-April to September',
+      details: {
+        "lead": "Parks Canada says about half of the 1.5 million seabirds that breed around Haida Gwaii are found in Gwaii Haanas.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Who nests here",
+                "text": "Tufted puffins, common murres, auklets, murrelets, shearwaters, cormorants and gulls. Peregrine falcons nest here too, and they abandon nests if disturbed."
+              },
+              {
+                "title": "Season",
+                "text": "Seabird breeding runs from mid-April through September."
+              },
+              {
+                "title": "Marine mammals",
+                "text": "Orca, minke, grey and humpback whales, Steller sea lions and harbour seals live in the surrounding waters."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Keep away",
+                "text": "Do not approach colonies. Avoid lights, campfires and noise near colonies, and do not anchor near them."
+              },
+              {
+                "title": "Rodent-free boats",
+                "text": "Keep your boat free of rodents so they do not reach the nesting islands."
+              },
+              {
+                "title": "Whales and seals",
+                "text": "Parks Canada says to stay at least 300 m from any whale, stop if you are within 100 m of one, and keep 100 m from seals and sea lions. Limit viewing to 30 minutes."
+              },
+              {
+                "title": "No drones",
+                "text": "Landing, taking off or flying a drone is prohibited at any location without written permission."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Haul-outs",
+            "text": "Be quiet near sea lion and seal haul-outs, especially during breeding and pupping, generally May to July."
+          },
+          {
+            "label": "Landing",
+            "text": "Some islands are closed to access. Check the Activity Restrictions and Area Closures bulletin."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: birds of Gwaii Haanas",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/activ/oiseaux-birds"
+        },
+        "checked": "November 2026"
+      },
     },
   ],
 

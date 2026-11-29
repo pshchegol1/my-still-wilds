@@ -271,7 +271,7 @@ export const GRASSLANDS = {
       text: 'Fire bans can cover both blocks, including campgrounds. Check bulletins before you go.',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited in all Parks Canada places.',
     },

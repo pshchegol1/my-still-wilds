@@ -249,7 +249,7 @@ export const NAHANNI = {
       text: '10005 100 Street, PO Box 348, Fort Simpson, NT X0E 0N0',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited — fines up to $25,000.',
     },

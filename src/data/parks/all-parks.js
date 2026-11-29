@@ -6,21 +6,21 @@ export const PARK_REGIONS = {
       { name: 'Banff National Park', province: 'Alberta', area: '6,641 km²', established: '1885', rating: '4.9', seasons: ['Summer', 'Winter', 'Fall'], image: '/parks/banff.jpg', slug: 'banff' },
       { name: 'Jasper National Park', province: 'Alberta', area: '10,878 km²', established: '1907', rating: '4.8', seasons: ['Summer', 'Winter', 'Fall'], image: '/parks/jasper.jpg', imagePosition: 'top', slug: 'jasper' },
       { name: 'Gros Morne National Park', province: 'Newfoundland', area: '1,805 km²', established: '1973', rating: '4.9', seasons: ['Summer', 'Spring', 'Fall'], image: '/parks/gros-morne.jpg', imagePosition: 'top', slug: 'gros-morne' },
-      { name: 'Pacific Rim National Park', province: 'British Columbia', area: '511 km²', established: '1970', rating: '4.8', seasons: ['Summer', 'Winter'], image: '/bc/parks/pacific-rim.png', slug: 'pacific-rim' },
-      { name: 'Kluane National Park', province: 'Yukon', area: '22,013 km²', established: '1972', rating: '4.7', seasons: ['Summer'], image: '/yt/parks/kluane.png', slug: 'kluane' },
-      { name: 'Cape Breton Highlands', slug: 'cape-breton-highlands', province: 'Nova Scotia', area: '949 km²', established: '1936', rating: '4.8', seasons: ['Summer', 'Fall'], image: '/ns/parks/cape-breton-highlands.png' },
+      { name: 'Pacific Rim National Park', province: 'British Columbia', area: '511 km²', established: '1970', rating: '4.8', seasons: ['Summer', 'Winter'], image: '/bc/parks/pacific-rim.jpg', slug: 'pacific-rim' },
+      { name: 'Kluane National Park', province: 'Yukon', area: '22,013 km²', established: '1972', rating: '4.7', seasons: ['Summer'], image: '/yt/parks/kluane.jpg', slug: 'kluane' },
+      { name: 'Cape Breton Highlands', slug: 'cape-breton-highlands', province: 'Nova Scotia', area: '949 km²', established: '1936', rating: '4.8', seasons: ['Summer', 'Fall'], image: '/ns/parks/cape-breton-highlands.jpg' },
     ],
   },
   britishColumbia: {
     label: 'British Columbia',
     parks: [
       { name: 'Yoho National Park', province: 'British Columbia', area: '1,313 km²', established: '1886', rating: '4.7', seasons: ['Summer', 'Fall'], image: '/parks/yoho.jpg', slug: 'yoho' },
-      { name: 'Kootenay National Park', province: 'British Columbia', area: '1,406 km²', established: '1920', rating: '4.6', seasons: ['Summer', 'Winter'], image: '/bc/parks/Kootenay National Park.png', slug: 'kootenay' },
-      { name: 'Glacier National Park', province: 'British Columbia', area: '1,349 km²', established: '1886', rating: '4.7', seasons: ['Summer', 'Winter'], image: '/bc/parks/Glacier National Park.png', slug: 'glacier' },
-      { name: 'Gwaii Haanas', province: 'British Columbia', area: '1,470 km²', established: '1988', rating: '4.8', seasons: ['Summer'], image: '/bc/parks/Gwaii Haanas.png', slug: 'gwaii-haanas' },
+      { name: 'Kootenay National Park', province: 'British Columbia', area: '1,406 km²', established: '1920', rating: '4.6', seasons: ['Summer', 'Winter'], image: '/bc/parks/kootenay.jpg', slug: 'kootenay' },
+      { name: 'Glacier National Park', province: 'British Columbia', area: '1,349 km²', established: '1886', rating: '4.7', seasons: ['Summer', 'Winter'], image: '/bc/parks/glacier.jpg', slug: 'glacier' },
+      { name: 'Gwaii Haanas', province: 'British Columbia', area: '1,470 km²', established: '1988', rating: '4.8', seasons: ['Summer'], image: '/bc/parks/gwaii-haanas.jpg', slug: 'gwaii-haanas' },
       { name: 'Mount Revelstoke', province: 'British Columbia', area: '260 km²', established: '1914', rating: '4.6', seasons: ['Summer', 'Winter'], image: '/bc/parks/Mount Revelstoke.png', slug: 'mount-revelstoke' },
       { name: 'Gulf Islands', province: 'British Columbia', area: '36 km²', established: '2003', rating: '4.5', seasons: ['Summer', 'Spring'], image: '/bc/parks/gulf-islands.png', slug: 'gulf-islands' },
-      { name: 'Pacific Rim', province: 'British Columbia', area: '511 km²', established: '1970', rating: '4.8', seasons: ['Summer', 'Winter'], image: '/bc/parks/pacific-rim.png', slug: 'pacific-rim' },
+      { name: 'Pacific Rim', province: 'British Columbia', area: '511 km²', established: '1970', rating: '4.8', seasons: ['Summer', 'Winter'], image: '/bc/parks/pacific-rim.jpg', slug: 'pacific-rim' },
     ],
   },
   alberta: {
@@ -55,7 +55,7 @@ export const PARK_REGIONS = {
     label: 'Atlantic Canada',
     parks: [
       { name: 'Fundy National Park', slug: 'fundy', province: 'New Brunswick', area: '207 km²', established: '1948', rating: '4.6', seasons: ['Summer', 'Fall'], image: '/parks/fundy.jpg' },
-      { name: 'Cape Breton Highlands', slug: 'cape-breton-highlands', province: 'Nova Scotia', area: '949 km²', established: '1936', rating: '4.8', seasons: ['Summer', 'Fall'], image: '/ns/parks/cape-breton-highlands.png' },
+      { name: 'Cape Breton Highlands', slug: 'cape-breton-highlands', province: 'Nova Scotia', area: '949 km²', established: '1936', rating: '4.8', seasons: ['Summer', 'Fall'], image: '/ns/parks/cape-breton-highlands.jpg' },
       { name: 'Kejimkujik National Park', slug: 'kejimkujik', province: 'Nova Scotia', area: '404 km²', established: '1974', rating: '4.6', seasons: ['Summer', 'Fall'], image: '/ns/parks/kejimkujik.png' },
       { name: 'Gros Morne National Park', province: 'Newfoundland', area: '1,805 km²', established: '1973', rating: '4.9', seasons: ['Summer', 'Spring', 'Fall'], image: '/parks/gros-morne.jpg', imagePosition: 'top', slug: 'gros-morne' },
       { name: 'Kouchibouguac', slug: 'kouchibouguac', province: 'New Brunswick', area: '238 km²', established: '1969', rating: '4.5', seasons: ['Summer'], image: '/nb/parks/kouchibouguac.png' },
@@ -75,7 +75,7 @@ export const PARK_REGIONS = {
   northernCanada: {
     label: 'Northern Canada',
     parks: [
-      { name: 'Kluane National Park', province: 'Yukon', area: '22,013 km²', established: '1972', rating: '4.7', seasons: ['Summer'], image: '/yt/parks/kluane.png', slug: 'kluane' },
+      { name: 'Kluane National Park', province: 'Yukon', area: '22,013 km²', established: '1972', rating: '4.7', seasons: ['Summer'], image: '/yt/parks/kluane.jpg', slug: 'kluane' },
       { name: 'Ivvavik National Park', slug: 'ivvavik', province: 'Yukon', area: '10,168 km²', established: '1984', rating: '4.6', seasons: ['Summer'], image: '/yt/parks/ivvavik.png' },
       { name: 'Vuntut National Park', slug: 'vuntut', province: 'Yukon', area: '4,345 km²', established: '1995', rating: '4.5', seasons: ['Summer'], image: '/yt/parks/vuntut.png' },
       { name: 'Nahanni National Park', slug: 'nahanni', province: 'Northwest Territories', area: '30,050 km²', established: '1972', rating: '4.8', seasons: ['Summer'], image: '/nt/parks/naianni.png' },

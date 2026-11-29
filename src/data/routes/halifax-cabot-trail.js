@@ -12,7 +12,7 @@ export const HALIFAX_CABOT_TRAIL = {
   accentLevel: 'danger',
   backLabel: 'Back to Nova Scotia',
   backHref: '/province/ns',
-  heroImage: '/ns/parks/cape-breton-highlands.png',
+  heroImage: '/ns/parks/cape-breton-highlands.jpg',
 
   // Интерактивная карта + вкладки (RouteExplorer)
   explorer: HALIFAX_CABOT_TRAIL_EXPLORER,
@@ -116,7 +116,7 @@ export const HALIFAX_CABOT_TRAIL = {
     {
       name: 'Chéticamp & Cape Breton Highlands',
       km: 545,
-      image: '/ns/parks/cape-breton-highlands.png',
+      image: '/ns/parks/cape-breton-highlands.jpg',
       text: 'Over the highlands plateau and down French Mountain into Acadian Chéticamp — the stretch the postcards are made of, and the one that demands the most of your brakes.',
     },
   ],

@@ -244,7 +244,7 @@ export const IVVAVIK = {
       text: '81 Kingmingya Street, Inuvik, NT X0E 0T0',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited — fines up to $25,000.',
     },

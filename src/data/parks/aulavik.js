@@ -235,7 +235,7 @@ export const AULAVIK = {
       text: 'Box 29, Sachs Harbour, NT X0E 0Z0',
     },
     {
-      icon: '🚫',
+      icon: '🚁',
       title: 'No Drones',
       text: 'Recreational drones are prohibited — fines up to $25,000.',
     },

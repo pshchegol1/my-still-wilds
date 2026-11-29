@@ -622,7 +622,7 @@ export default function ProvincePage({ province }) {
                   className={`glass glass--sm rounded-2xl p-5 text-center transition-all duration-300 hover:-translate-y-1 ${hasDetail ? 'cursor-pointer' : ''}`}
                   style={{ '--glass-tint': glassTint }}
                 >
-                  <div className="flex h-16 items-center justify-center">
+                  <div className="flex h-20 items-center justify-center">
                     <WildlifeIcon name={animal.icon} style={{ color: risk.text }} />
                   </div>
                   <h3 className="type-stat mt-3 text-sm text-white">{animal.name}</h3>

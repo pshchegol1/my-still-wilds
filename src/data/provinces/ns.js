@@ -119,7 +119,7 @@ export const NS = {
         slug: 'cape-breton-highlands',
         area: '949 km²',
         rating: '4.8',
-        image: '/ns/parks/cape-breton-highlands.png',
+        image: '/ns/parks/cape-breton-highlands.jpg',
       },
       {
         name: 'Kejimkujik National Park',
@@ -140,7 +140,7 @@ export const NS = {
         name: 'Halifax to the Cabot Trail',
         distance: '545 km',
         time: '~7h45m driving',
-        image: '/ns/parks/cape-breton-highlands.png',
+        image: '/ns/parks/cape-breton-highlands.jpg',
         slug: 'halifax-cabot-trail',
       },
       {

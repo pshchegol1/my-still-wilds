@@ -126,7 +126,7 @@ export const BC = {
         name: 'Pacific Rim',
         area: '511 km²',
         rating: '4.8',
-        image: '/bc/parks/pacific-rim.png',
+        image: '/bc/parks/pacific-rim.jpg',
         slug: 'pacific-rim',
       },
       {
@@ -169,7 +169,7 @@ export const BC = {
         name: 'Calgary to Kootenay',
         distance: '264 km',
         time: '~3h50m drive',
-        image: '/bc/parks/Kootenay National Park.png',
+        image: '/bc/parks/kootenay.jpg',
         slug: 'calgary-kootenay',
       },
       {

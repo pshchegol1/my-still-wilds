@@ -66,9 +66,9 @@ const GLYPHS = {
 // Цвет у них свой, поэтому style с цветом на них не влияет.
 const GLYPH_FILES = {
   orca: '/icons/wildlife/orca.svg',
-  eagle: '/icons/wildlife/eagle.svg',
-  wolf: '/icons/wildlife/wolf.svg',
-  grizzly: '/icons/wildlife/grizzly.svg',
+  eagle: '/icons/wildlife/eagle.png',
+  wolf: '/icons/wildlife/wolf.png',
+  grizzly: '/icons/wildlife/grizzly.png',
   cougar: '/icons/wildlife/cougar.svg',
   elk: '/icons/wildlife/elk.svg',
   bison: '/icons/wildlife/bison.svg',
@@ -86,6 +86,12 @@ const GLYPH_FILES = {
   osprey: '/icons/wildlife/osprey.svg',
   'mountain-goat': '/icons/wildlife/mountain-goat.svg',
   'bighorn-sheep': '/icons/wildlife/bighorn-sheep.svg',
+  'tufted-puffin': '/icons/wildlife/tufted-puffin.png',
+  dolphin: '/icons/wildlife/dolphin.png',
+  'sea-lion': '/icons/wildlife/sea-lion.png',
+  whale: '/icons/wildlife/whale.png',
+  crab: '/icons/wildlife/crab.png',
+  octopus: '/icons/wildlife/octopus.png',
 };
 
 export default function WildlifeIcon({ name, className = '', style }) {
@@ -97,7 +103,7 @@ export default function WildlifeIcon({ name, className = '', style }) {
       <img loading="lazy"
         src={file}
         alt=""
-        className={`h-16 w-auto max-w-full object-contain ${className}`}
+        className={`h-20 w-auto max-w-full object-contain ${className}`}
       />
     );
   }
@@ -105,7 +111,7 @@ export default function WildlifeIcon({ name, className = '', style }) {
   const glyph = GLYPHS[name];
 
   // Неизвестный вид — показываем след лапы из lucide
-  if (!glyph) return <PawPrint className={`h-8 w-8 ${className}`} style={style} />;
+  if (!glyph) return <PawPrint className={`h-10 w-10 ${className}`} style={style} />;
 
   return (
     <svg
@@ -115,7 +121,7 @@ export default function WildlifeIcon({ name, className = '', style }) {
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className={`h-8 w-8 ${className}`}
+      className={`h-10 w-10 ${className}`}
       style={style}
       aria-hidden="true"
     >

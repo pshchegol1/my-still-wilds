@@ -1,9 +1,8 @@
 // Cape Breton Highlands National Park — данные страницы
 // /park/cape-breton-highlands
 //
-// Фото: по просьбе — снимок с карточки (/ns/parks/cape-breton-highlands.png):
-// шоссе в долине между холмами в осенних красках — похоже на Cabot Trail в
-// парке (по виду, точное место не подтверждено). Галереи нет.
+// Фото (/ns/parks/cape-breton-highlands.jpg): снимок от пользователя —
+// озеро между холмами в осенних красках (подпись автора не нужна). Галереи нет.
 //
 // ИСТОЧНИКИ И ВЕРИФИКАЦИЯ:
 // - Parks Canada, Cape Breton Highlands (главная): 37639 Cabot Trail,
@@ -37,7 +36,7 @@
 // - НЕ использовано: имя погибшей (не нужно на странице), сроки сезона
 //   кемпингов 2026 (источники расходятся).
 
-const IMAGE = '/ns/parks/cape-breton-highlands.png';
+const IMAGE = '/ns/parks/cape-breton-highlands.jpg';
 
 export const CAPE_BRETON_HIGHLANDS = {
   slug: 'cape-breton-highlands',
@@ -92,42 +91,383 @@ export const CAPE_BRETON_HIGHLANDS = {
       icon: '🌅',
       tag: 'Iconic',
       tagLevel: 'gold',
-      meta: 'The park’s best-known trail — 6.5 km return over the highlands, with views of the coast and the Gulf of St. Lawrence. Parking must be reserved.',
+      meta: 'Easy boardwalk · 6.5 km return or 8.2 km loop · Parking must be reserved in season',
+      details: {
+        "lead": "The park’s best-known walk: an easy boardwalk trail at the top of French Mountain on the Cabot Trail, 6.5 km return or an 8.2 km loop.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Two ways to walk it",
+                "text": "Out and back is 6.5 km and takes about 2 hours. The loop is 8.2 km and takes about 2.5 to 3 hours. Parks Canada rates it easy."
+              },
+              {
+                "title": "The headland",
+                "text": "Boardwalk with steps leads out onto the headland. Elevation runs from 290 to 405 m. Stay on the boardwalk."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Moose and bears live here. Give moose a wide berth."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Reserve parking",
+                "text": "Parking reservations were required from June 26 to October 25, 2026, and are not required from November to May. The 2027 season has not been published. Book at parks.canada.ca/reservation-skyline or on 1-877-737-3783."
+              },
+              {
+                "title": "Start times",
+                "text": "Six start times a day: 8 am, 9 am, 12 pm, 1 pm, 4 pm and 5 pm. Arrive no more than 10 minutes early and no later than an hour after your start time."
+              },
+              {
+                "title": "Cost",
+                "text": "A reservation was $9.50 plus a $3.50 service fee online ($13.00), or $9.50 plus $5.50 by phone ($15.00). Admission is separate. Cancel by 11:59 pm Atlantic Time the day before; missed reservations are not refunded."
+              },
+              {
+                "title": "Rules",
+                "text": "Bring your reservation, photo ID and plate number. Dogs and bicycles are not permitted. Drop-offs and roadside parking are prohibited."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "On the Cabot Trail at the top of French Mountain, 19625 Cabot Trail, Chéticamp."
+          },
+          {
+            "label": "Sunset hike",
+            "text": "The guided Skyline Sunset Hike program is $32.75 per person and is an exception to the reservation rule."
+          },
+          {
+            "label": "Mi’kmaw entry",
+            "text": "Entry to the park is free for the Mi’kmaq of Nova Scotia, including parking at the Skyline Trail."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Skyline Trail",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/skyline"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Cabot Trail Drive',
       icon: '🚗',
       tag: 'Scenic Drive',
       tagLevel: 'blue',
-      meta: 'Coastal cliffs, lookouts, and river canyons between Chéticamp and Ingonish.',
+      meta: 'One-third of the Cabot Trail runs through the park · Look-offs, waterfalls and river canyons',
+      details: {
+        "lead": "One-third of the celebrated Cabot Trail runs through the national park, with look-offs along the way. A park pass is required to tour this section.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Stops named by Parks Canada",
+                "text": "La Bloc, Cap Rouge, the Veteran’s Monument, the Fishing Cove look-off and Lakie’s Head."
+              },
+              {
+                "title": "MacKenzie Mountain",
+                "text": "Look-offs over the Highland Plateau, the Gulf of St. Lawrence and where whales are watched."
+              },
+              {
+                "title": "North Mountain",
+                "text": "Look-offs at the Aspy Fault and Beulach Ban Falls. Lone Shieling is also on the road."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Open year-round, with winter closures",
+                "text": "The Cabot Trail is open all year, but Parks Canada closes sections of it in winter for safety. Check conditions on 511 or 511.gov.ns.ca and respect road closure signs."
+              },
+              {
+                "title": "Winter driving",
+                "text": "Adjust your speed and use winter tires. Report road safety problems to 1-877-852-3100."
+              },
+              {
+                "title": "Moose",
+                "text": "Drive within the posted speed limit and avoid driving after dusk."
+              },
+              {
+                "title": "Cost",
+                "text": "Daily admission: adults $10.00, seniors $8.75, family or group $19.50, youth 17 and under free. A seasonal adult pass is $48.25, or $24.50 if bought early (November 1 to June 30)."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Park pass",
+            "text": "Required to tour this section of the Cabot Trail."
+          },
+          {
+            "label": "Visitor services",
+            "text": "Open from May 15 to October 25 in 2026; 2027 dates are not yet published."
+          },
+          {
+            "label": "Emergency",
+            "text": "911 in the park."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: sightseeing",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/tourisme-sightseeing"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Franey Lookout',
       icon: '⛰️',
       tag: 'Viewpoint',
       tagLevel: 'danger',
-      meta: 'A steep, difficult climb near Ingonish to a lookout at about 420 m — the lower loop is 4.5 km, the full loop 13 km.',
+      meta: 'Difficult climb near Ingonish · 360° views · 4.5 km lower loop or 13 km full loop',
+      details: {
+        "lead": "A difficult climb near Ingonish to a summit with 360° views. The trail has recently been realigned.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Lower loop",
+                "text": "4.5 km, 1.5 to 2 hours, from 17 to 170 m."
+              },
+              {
+                "title": "Full loop",
+                "text": "13 km, 5 to 6 hours, from 17 to 423 m. This reaches the summit."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Moose are often seen in this area."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Cliffs",
+                "text": "Keep young children away from the steep cliffs."
+              },
+              {
+                "title": "Closed section",
+                "text": "Parks Canada’s trail map marks one Franey section as closed or under construction. Check before you go."
+              },
+              {
+                "title": "Busy times",
+                "text": "Trails are busiest between 11 am and 4 pm."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Turn off the Cabot Trail just north of the Clyburn River and follow the fire access road for about a kilometre to a small parking lot."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it difficult."
+          },
+          {
+            "label": "Season",
+            "text": "Not stated by Parks Canada. Check conditions before you go."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Franey",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/franey"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Ingonish Beach',
       icon: '🏖️',
       tag: 'Beaches',
       tagLevel: 'safe',
-      meta: 'A long beach between a freshwater lake and the ocean. Watch for strong currents.',
+      meta: 'Ocean beach and a warm freshwater lake · Surf guards in July and August · Strong undertows',
+      details: {
+        "lead": "A day-use area where you can cross the barachois from the ocean beach to take a dip in warm Freshwater Lake.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Facilities",
+                "text": "Public washrooms with accessible stalls, a picnic area, a playground, tennis courts and a 1.7 km trail."
+              },
+              {
+                "title": "Next door",
+                "text": "The Ingonish Visitor Centre is beside Freshwater Lake, and the Freshwater Lake look-off is nearby."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Undertows",
+                "text": "Undertows at Black Brook, Broad Cove and Ingonish Beach can be particularly strong."
+              },
+              {
+                "title": "Surf guards",
+                "text": "Surf guards are on duty during July and August. Parks Canada gives no exact dates or hours."
+              },
+              {
+                "title": "Dogs",
+                "text": "Dogs are not permitted in the supervised area of the beach."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Park pass",
+            "text": "Required for use of services and facilities in the park."
+          },
+          {
+            "label": "Water",
+            "text": "Salt water on the beach and fresh water in the lake."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: beaches and swimming",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/baignade-swimming"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Lone Shieling',
       icon: '🌳',
       tag: 'Old Forest',
       tagLevel: 'olive',
-      meta: 'A short 0.6 km loop through 350-year-old sugar maples — one of the largest old-growth hardwood forests in the Maritimes, with a replica Scottish crofter’s hut.',
+      meta: '0.6 km loop · 350-year-old sugar maples · Replica Scottish crofter’s hut',
+      details: {
+        "lead": "A short loop through a forest dominated by 350-year-old sugar maples in the Grande Anse Valley, with a replica of a Scottish crofter’s hut at the start of the trail.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The loop",
+                "text": "0.6 km, about 15 to 20 minutes, with 70 m of elevation. Parks Canada rates it easy."
+              },
+              {
+                "title": "The hut",
+                "text": "A replica of a Scottish crofter’s hut stands at the beginning, with an exhibit explaining why it is there."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Stay on the trail",
+                "text": "Access in this forest is restricted to the trail."
+              },
+              {
+                "title": "Season",
+                "text": "Not stated by Parks Canada. The Cabot Trail itself is open year-round, with winter closures of some sections."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "On the Cabot Trail at the base of North Mountain."
+          },
+          {
+            "label": "Park pass",
+            "text": "Required in the park."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Lone Shieling",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/loneshieling"
+        },
+        "checked": "November 2026"
+      },
     },
     {
       name: 'Chéticamp',
       icon: '🎻',
       tag: 'Acadian Culture',
       tagLevel: 'purple',
-      meta: 'The Acadian village at the park’s western entrance, with a park information centre.',
+      meta: 'Acadian village at the park’s western entrance · Visitor centre · Acadian Trail',
+      status: {label:'Closed for the season',level:'closed',until:'2027-05-15'},
+      details: {
+        "lead": "The Acadian village on the park’s west side. The park’s Chéticamp Visitor Centre is a bright, refurbished space where you can buy the park pass.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Visitor centre",
+                "text": "Buy the park pass, register for night hikes and use the washrooms."
+              },
+              {
+                "title": "Acadian links",
+                "text": "Parks Canada lists the Acadian Trail. Its page on La Bloc mentions over thirty French families and a wharf that reminds visitors of the Acadians."
+              },
+              {
+                "title": "Camping",
+                "text": "The Chéticamp campground is on Parks Canada’s fee list: $34.00 a night for the washroom-with-showers tier."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Closed now",
+                "text": "The visitor centres were open from mid-May to October 25, 2026 (9 am to 5 pm in spring and fall, 8:30 am to 7 pm in summer). Parks Canada has not published 2027 dates."
+              },
+              {
+                "title": "Hours change",
+                "text": "Parks Canada notes that hours are subject to change."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Contact",
+            "text": "902-224-2306 or cbinfo@pc.gc.ca. 911 for emergencies in the park."
+          },
+          {
+            "label": "Together",
+            "text": "In 2025 the Mi’kmaq of Nova Scotia and Parks Canada signed the Toqi’maliaptmu’k Arrangement, meaning “we will look after it together.”"
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hours of operation",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/visit/heures-hours"
+        },
+        "checked": "November 2026"
+      },
     },
   ],
 
@@ -181,18 +521,449 @@ export const CAPE_BRETON_HIGHLANDS = {
   ],
 
   trailsNote: {
-    title: 'Book Skyline Trail Parking',
-    text: 'From June 26 to October 25, 2026, the Skyline Trail parking lot requires a paid reservation. Book online or call 1-877-737-3783. Weather on the plateau and coast changes quickly — bring layers, water, and bug repellent.',
+    title: 'Before You Hike',
+    text: 'Parks Canada advises hiking with friends and a solid walking stick, and telling someone your plan if you go alone. Weather changes rapidly on the plateau and along the coast, and black flies and mosquitoes are common all summer. Keep 30 m from moose, and stay on boardwalks to protect fragile plants. Skyline Trail parking needed a reservation from June 26 to October 25, 2026. Report wildlife problems on 1-877-852-3100; emergencies 911.',
   },
 
   trailsUrl: 'https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking',
   trailsLinkLabel: 'All Trails On Parks Canada',
   trails: [
-    { name: 'Skyline', length: '6.5 km return / 8 km loop', time: '2–3 hours', area: 'West side, near Chéticamp', difficulty: 'Easy' },
-    { name: 'Middle Head', length: '5.3 km return', time: '1.5 hours', area: 'Ingonish', difficulty: 'Easy' },
-    { name: 'Acadian', length: '8.4 km loop', time: '3–4 hours', area: 'Chéticamp', difficulty: 'Moderate' },
-    { name: 'Franey', length: '4.5 km lower loop / 13 km full', time: '1.5–6 hours', area: 'Ingonish', difficulty: 'Hard' },
-    { name: 'Fishing Cove', length: '12 km return', time: '5–6 hours', area: 'Backcountry cove', difficulty: 'Hard' },
+    {
+      "name": "Skyline Trail",
+      "length": "6.5 km return / 8.2 km loop",
+      "gain": "290–405 m",
+      "time": "2–3 hours",
+      "area": "Cabot Trail, top of French Mountain",
+      "difficulty": "Easy",
+      "details": {
+        "lead": "The park’s best-known walk. Parks Canada says that from June to October most days the trail is full. A boardwalk leads to a headland cliff above the Gulf of St. Lawrence.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Two ways to walk it",
+                "text": "Out and back is 6.5 km, about 2 hours. The loop is 8.2 km, about 2.5 to 3 hours. Elevation runs from 290 to 405 m."
+              },
+              {
+                "title": "The headland",
+                "text": "Viewing decks look over the rugged coast, where you can watch for whales in the Gulf of St. Lawrence."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Moose and bears live here. Give moose a wide berth."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Reserve parking",
+                "text": "Parking reservations were required June 26 to October 25, 2026, and not from November to May. The 2027 season has not been published. Book at parks.canada.ca/reservation-skyline or on 1-877-737-3783."
+              },
+              {
+                "title": "Rules",
+                "text": "Dogs are not permitted. Stay on the boardwalk, because the headland plants are fragile. Take care with children near the cliffs."
+              },
+              {
+                "title": "Phones",
+                "text": "Cell signal is not reliable in the park. Bring a printed or screenshot copy of your confirmation."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "On the Cabot Trail at the top of French Mountain, 19625 Cabot Trail, Chéticamp."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it easy."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Skyline",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/skyline"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Franey Trail",
+      "length": "4.5 km lower loop / 13 km full loop",
+      "gain": "17–423 m",
+      "time": "1.5–6 hours",
+      "area": "Near Ingonish",
+      "difficulty": "Hard",
+      "details": {
+        "lead": "A steep, rugged climb above Clyburn Brook canyon. Parks Canada says the trail was recently realigned into two scenic loops.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Lower loop",
+                "text": "4.5 km, 1.5 to 2 hours, from 17 to 170 m."
+              },
+              {
+                "title": "Full loop",
+                "text": "13 km, 5 to 6 hours, up to 423 m. Views run 360° over the canyon and the coast from Cape Smokey to Ingonish."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Moose are often seen in this area."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Cliffs",
+                "text": "Keep young children away from the steep cliffs."
+              },
+              {
+                "title": "Closed section",
+                "text": "Parks Canada’s trail map marks one Franey section as closed or under construction, with no dates given. Check before you go."
+              },
+              {
+                "title": "Busy times",
+                "text": "Trails are busiest between 11 am and 4 pm. Have a back-up plan in case the parking lot is full."
+              },
+              {
+                "title": "Weather",
+                "text": "Weather may change rapidly on the plateau and along the coast. Bring water, layers and insect repellent; black flies and mosquitoes are common all summer."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Turn off the Cabot Trail just north of the Clyburn River and follow the fire access road for about a kilometre to a small parking lot."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it difficult."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Franey",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/franey"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Acadian Trail",
+      "length": "8.4 km loop",
+      "gain": "20–365 m",
+      "time": "3–4 hours",
+      "area": "Chéticamp",
+      "difficulty": "Moderate",
+      "details": {
+        "lead": "A climb of 365 m above the Chéticamp River for views of the Acadian coastline, the river valley and the highland interior.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The loop",
+                "text": "8.4 km, 3 to 4 hours, from 20 to 365 m. Benches along the way let you rest."
+              },
+              {
+                "title": "Views",
+                "text": "Ocean and mountain scenery over the Acadian coast and the Chéticamp River valley."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Parks Canada asks you to look out for black bear and moose."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Terrain",
+                "text": "Steep inclines, rugged sections and stream crossings."
+              },
+              {
+                "title": "Moose and bears",
+                "text": "Stay at least 30 m (three bus lengths) from moose, on foot or in a car. If a bear comes within 7 m, use bear spray; do not run."
+              },
+              {
+                "title": "Weather",
+                "text": "Weather may change rapidly on the plateau and along the coast. Bring water, layers and insect repellent; black flies and mosquitoes are common all summer."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Opposite the Chéticamp visitor centre. The centre is closed for the season; 2027 dates are not yet published."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it moderate."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Acadian",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/acadien_acadian"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Middle Head",
+      "length": "5.3 km return",
+      "gain": "10–55 m",
+      "time": "1.5–2 hours",
+      "area": "Ingonish, beyond Keltic Lodge",
+      "difficulty": "Easy",
+      "details": {
+        "lead": "A mostly level coastal walk that ends on headland cliffs overlooking the Atlantic Ocean, Cape Smokey and Ingonish Island.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The walk",
+                "text": "5.3 km return, 1.5 to 2 hours, from 10 to 55 m. Mostly level with short climbs."
+              },
+              {
+                "title": "Wildlife",
+                "text": "Parks Canada lists seabirds, seals, whales and eagles, and fishing boats in early summer."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Terrain",
+                "text": "An interpretive loop with some rocky, rugged sections."
+              },
+              {
+                "title": "Weather",
+                "text": "Weather may change rapidly on the plateau and along the coast. Bring water, layers and insect repellent; black flies and mosquitoes are common all summer."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Just beyond the Keltic Lodge, 383 Keltic Inn Road, Ingonish."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it easy."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Middle Head",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/middlehead"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Mary Ann Falls",
+      "length": "13.9 km",
+      "gain": "8–166 m",
+      "time": "5–6 hours",
+      "area": "Warren Lake Road, Ingonish",
+      "difficulty": "Moderate",
+      "details": {
+        "lead": "A revitalized hiking-only trail that follows part of the original Cabot Trail route from before the 1950s realignment to a waterfall Parks Canada calls one of the park’s most beloved swimming spots.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The falls",
+                "text": "A sturdy staircase leads down to the base of the falls."
+              },
+              {
+                "title": "Old road",
+                "text": "Remnants of the historic iron bridge that once crossed Mary Ann Brook are on the route."
+              },
+              {
+                "title": "Distance",
+                "text": "13.9 km, 5 to 6 hours, from 8 to 166 m. Acadian forest along the way."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Terrain",
+                "text": "Suitable for most skill levels, with uneven trail surface in some places."
+              },
+              {
+                "title": "Rules",
+                "text": "The trail is now exclusively for hiking."
+              },
+              {
+                "title": "Weather",
+                "text": "Weather may change rapidly on the plateau and along the coast. Bring water, layers and insect repellent; black flies and mosquitoes are common all summer."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Parking lot on Warren Lake Road."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it moderate."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Mary Ann Falls",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/maryann"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Fishing Cove",
+      "length": "12 km return",
+      "gain": "0–355 m",
+      "time": "5–6 hours",
+      "area": "Cabot Trail, top of MacKenzie Mountain",
+      "difficulty": "Hard",
+      "details": {
+        "lead": "A descent of about six kilometres from the top of MacKenzie Mountain to a small ocean cove and grassy clearing, the only designated wilderness campsite in the park.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The cove",
+                "text": "A former Scottish fishing community on the shore. The hike is 12 km return, 5 to 6 hours, from sea level to 355 m."
+              },
+              {
+                "title": "Overnight",
+                "text": "You must register at a park visitor centre before camping."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Steep climb back",
+                "text": "The descent is steep, so the return is uphill. Some sections are muddy."
+              },
+              {
+                "title": "Water",
+                "text": "No potable water on site. Bring your own."
+              },
+              {
+                "title": "Moose and bears",
+                "text": "Stay at least 30 m (three bus lengths) from moose, on foot or in a car. If a bear comes within 7 m, use bear spray; do not run."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "On the Cabot Trail at the top of MacKenzie Mountain."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it difficult."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Fishing Cove",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/fishing"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Corney Brook",
+      "status": {
+        "label": "Partly closed",
+        "level": "caution"
+      },
+      "length": "6.5 km return",
+      "gain": "30–170 m",
+      "time": "2 hours",
+      "area": "Across from Corney Brook Campground",
+      "difficulty": "Easy",
+      "details": {
+        "lead": "An easy walk along a brook through hardwood forest to a small waterfall at the end of the trail, inside a box river canyon.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The walk",
+                "text": "6.5 km return, about 2 hours, from 30 to 170 m."
+              },
+              {
+                "title": "Canyon",
+                "text": "Parks Canada notes there is only one way out of the box canyon."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Bridge out",
+                "text": "The last bridge on the trail is out of service. Do not try to cross the brook. Parks Canada gives no reopening date."
+              },
+              {
+                "title": "Cliffs",
+                "text": "There are cliffs along the river edge near the start."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "Across from the Corney Brook Campground."
+          },
+          {
+            "label": "Difficulty",
+            "text": "Parks Canada rates it easy."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Corney Brook",
+          "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/lazare_corney"
+        },
+        "checked": "November 2026"
+      }
+    }
   ],
 
   gettingThere: [
