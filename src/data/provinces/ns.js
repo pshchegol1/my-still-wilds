@@ -157,7 +157,7 @@ export const NS = {
     tag: 'Local Wildlife',
     items: [
       { name: 'Lobster', icon: 'lobster', risk: 'Culinary Treasure', level: 'safe' },
-      { name: 'Humpback Whale', icon: 'orca', risk: 'Safe To Watch', level: 'safe' },
+      { name: 'Humpback Whale', icon: 'baleen-whale', risk: 'Safe To Watch', level: 'safe' },
       { name: 'Bald Eagle', icon: 'eagle', risk: 'Safe', level: 'safe' },
       { name: 'White-tail Deer', icon: 'white-tail-deer', risk: 'Safe', level: 'safe' },
       { name: 'Black Bear', icon: 'grizzly', risk: 'Dangerous', level: 'danger' },

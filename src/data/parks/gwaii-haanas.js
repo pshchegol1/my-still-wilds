@@ -511,7 +511,6 @@ export const GWAII_HAANAS = {
   wildlife: [
     { name: 'Haida Gwaii Black Bear', level: 'danger', chance: '★★★☆☆ Shorelines and streams' },
     { name: 'Seabirds', level: 'safe', chance: '★★★★★ Colonies on outer islands' },
-    { name: 'Marine Mammals', level: 'safe', chance: '★★★☆☆ Keep 100 m away' },
     { name: 'Orca', level: 'caution', chance: '★★☆☆☆ Keep 200 m away' },
   ],
 
@@ -557,17 +556,425 @@ export const GWAII_HAANAS = {
   trailsTag: 'Watchmen Sites',
   trailsTitle: { lead: 'Visit The Haida', highlight: 'Watchmen Sites' },
   trailsNote: {
-    title: 'Radio Ahead And Ask Permission',
-    text: 'Haida Gwaii Watchmen live at these village sites from May to September. Call them on marine VHF channel 6 before you arrive and ask permission to land. No more than 12 people ashore at a time; visits end by 6 pm, last arrival by 4 pm. No camping at Watchmen sites.',
+    title: 'No Formal Trails — Radio Ahead',
+    text: 'Parks Canada says Gwaii Haanas has no established hiking trails: visits are walks on short paths at the Haida village sites, or unmarked travel. Haida Gwaii Watchmen live at these sites from May to September. Call them on marine VHF channel 6 before you arrive and ask permission to land. No more than 12 people ashore at a time; visits end by 6 pm, last arrival by 4 pm. No camping at Watchmen sites.',
   },
   trailsUrl: 'https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit',
   trailsLinkLabel: 'Plan With Parks Canada',
   trails: [
-    { name: 'SG̱ang Gwaay', length: 'Anthony Island', time: 'UNESCO World Heritage Site', area: 'Exposed southwest coast', difficulty: 'Boat Access', level: 'gold' },
-    { name: 'Gandll K’in Gwaay.yaay', length: 'Hotspring Island', time: 'Thermal springs', area: 'Central Gwaii Haanas', difficulty: 'Boat Access', level: 'danger' },
-    { name: 'Hlk’yah GaawGa', length: 'Windy Bay', time: 'Legacy Pole', area: 'Lyell Island', difficulty: 'Boat Access', level: 'safe' },
-    { name: 'T’aanuu Llnagaay', length: 'Tanu Island', time: 'Ancestral village', area: 'Eastern Tanu Island', difficulty: 'Boat Access', level: 'olive' },
-    { name: 'K’uuna Llnagaay', length: 'Skedans', time: 'Ancestral village', area: 'Northeast Louise Island', difficulty: 'Boat Access', level: 'blue' },
+    {
+      "name": "SG̱ang Gwaay",
+      "length": "Anthony Island",
+      "time": "UNESCO World Heritage Site",
+      "area": "Exposed southwest coast",
+      "difficulty": "Boat Access",
+      "level": "gold",
+      "status": {
+        "label": "Watchmen off-season",
+        "level": "caution",
+        "until": "2027-05-01"
+      },
+      "details": {
+        "lead": "SG̱ang Gwaay (Anthony Island) is a UNESCO World Heritage Site village in the exposed southwest corner of Gwaii Haanas. You walk its paths among standing memorial and mortuary poles.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Village paths",
+                "text": "Parks Canada points visitors to the site map for access and trail information. It asks you to stay on the paths, remembering you are walking among these spirits."
+              },
+              {
+                "title": "Heritage",
+                "text": "The village has been a National Historic Site and World Heritage Site since 1981."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Landing",
+                "text": "Boats and kayaks are not permitted in the bay in front of the village. Check in with the Watchmen at the cabin before going on to the site."
+              },
+              {
+                "title": "No camping",
+                "text": "The island is closed to camping under the April 29, 2026 bulletin."
+              },
+              {
+                "title": "Radio the Watchmen",
+                "text": "The Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight, and ask permission before you land. Parks Canada’s 2026 guide says no more than 12 people ashore at once, and visits end by 6 pm."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: SG̱ang Gwaay",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-5"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Gandll K’in Gwaay.yaay",
+      "length": "Hotspring Island",
+      "time": "Thermal springs",
+      "area": "Central Gwaii Haanas",
+      "difficulty": "Boat Access",
+      "level": "danger",
+      "status": {
+        "label": "Watchmen off-season",
+        "level": "caution",
+        "until": "2027-05-01"
+      },
+      "details": {
+        "lead": "G̱andll K’in Gwaay.yaay, “Hotwater Island”, is for soaking rather than walking. Parks Canada lists no trails here.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The springs",
+                "text": "The springs seep from at least 26 small vents, at temperatures from 32 °C to 77 °C."
+              },
+              {
+                "title": "Hot pools",
+                "text": "Parks Canada’s page says the hot pools experience is back, but it dates from 2023. Ask the Watchmen or Parks Canada whether the pools are open."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Hours",
+                "text": "Visiting hours are 8:30 am to 8:30 pm, to reduce disturbance to a colony of Keen’s long-eared bats."
+              },
+              {
+                "title": "Health",
+                "text": "Long soaks can cause heat-related illness. Parks Canada advises against use for pregnant women, toddlers and infants, and people with heart conditions."
+              },
+              {
+                "title": "No camping",
+                "text": "The island is closed to camping under the April 29, 2026 bulletin."
+              },
+              {
+                "title": "Radio the Watchmen",
+                "text": "The Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight, and ask permission before you land. Parks Canada’s 2026 guide says no more than 12 people ashore at once, and visits end by 6 pm."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Hotspring Island",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-4"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Hlk’yah GaawGa",
+      "length": "Windy Bay",
+      "time": "Legacy Pole",
+      "area": "Lyell Island",
+      "difficulty": "Boat Access",
+      "level": "safe",
+      "status": {
+        "label": "Watchmen off-season",
+        "level": "caution",
+        "until": "2027-05-01"
+      },
+      "details": {
+        "lead": "The one named trail in Gwaii Haanas. Parks Canada says a trail at Hlk’yah GaawGa runs along Windy Bay Creek and winds through old-growth western hemlock, red cedar and Sitka spruce.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Old growth",
+                "text": "This is the last intact watershed on Lyell Island. Parks Canada gives no distance or time for the trail."
+              },
+              {
+                "title": "With a Watchman",
+                "text": "If requested, the Watchmen will accompany visitors to the giant Sitka spruce, estimated at 800 to 900 years old, and past several culturally modified trees."
+              },
+              {
+                "title": "Legacy Pole",
+                "text": "The pole raised in 2013 stands at this site."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Radio the Watchmen",
+                "text": "The Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight, and ask permission before you land. Parks Canada’s 2026 guide says no more than 12 people ashore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Treat cultural features with respect, and ask before you photograph people, their homes or cultural sites."
+              },
+              {
+                "title": "Tides and cold",
+                "text": "Tides vary by up to 24 feet (more than 7 m), and hypothermia is a real threat. Parks Canada names Windy Bay among the exposed kayak crossings."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Hlk’yah GaawGa (Windy Bay)",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-3"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "T’aanuu Llnagaay",
+      "length": "Tanu Island",
+      "time": "Ancestral village",
+      "area": "Eastern Tanu Island",
+      "difficulty": "Boat Access",
+      "level": "olive",
+      "status": {
+        "label": "Watchmen off-season",
+        "level": "caution",
+        "until": "2027-05-01"
+      },
+      "details": {
+        "lead": "T’aanuu Llnagaay, “Eelgrass Town”, on Tanu Island. Parks Canada’s 2026 guide lists 25 to 40 longhouses here, and says the hereditary chiefs decided that what remains is left to return to the earth.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Walking the village",
+                "text": "Parks Canada’s photos show trails and a house post at the site. The text describes house depressions and fallen posts, with no distances."
+              },
+              {
+                "title": "Rules still apply",
+                "text": "The site is outside the park reserve boundaries but within the Haida Heritage Site, so all fees, orientation requirements and restrictions apply."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Radio the Watchmen",
+                "text": "The Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight, and ask permission before you land. Parks Canada’s 2026 guide says no more than 12 people ashore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Do not remove or disturb artifacts or remains."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: T’aanuu Llnagaay",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-2"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "K’uuna Llnagaay",
+      "length": "Skedans",
+      "time": "Ancestral village",
+      "area": "Northeast Louise Island",
+      "difficulty": "Boat Access",
+      "level": "blue",
+      "status": {
+        "label": "Watchmen off-season",
+        "level": "caution",
+        "until": "2027-05-01"
+      },
+      "details": {
+        "lead": "K’uuna Llnagaay, “On The Edge Town”, also known as Skedans, on Louise Island. Parks Canada’s 2026 guide lists 26 to 30 longhouses and more than 50 monumental sculptures in the late 1800s.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The village",
+                "text": "The remains of 26 to 30 longhouses mark where this Haida village stood."
+              },
+              {
+                "title": "Rules still apply",
+                "text": "The site is outside the park reserve boundaries but within the Haida Heritage Site, so all fees, orientation requirements and restrictions apply."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Radio the Watchmen",
+                "text": "The Watchmen are on site from May to September. Call them on marine VHF channel 6 when you are within line of sight, and ask permission before you land. Parks Canada’s 2026 guide says no more than 12 people ashore at once, and visits end by 6 pm."
+              },
+              {
+                "title": "Respect",
+                "text": "Do not remove or disturb artifacts or remains."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Now",
+            "text": "Late November is outside the Watchmen season of May to September."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: K’uuna Llnagaay (Skedans)",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-1"
+        },
+        "checked": "November 2026"
+      }
+    },
+    {
+      "name": "Mount Yatza",
+      "length": "719 m summit",
+      "time": "No marked route",
+      "area": "San Christoval Range, Moresby Island",
+      "difficulty": "Unmarked",
+      "level": "danger",
+      "details": {
+        "lead": "Parks Canada says Gwaii Haanas has no established hiking trails. Mount Yatza (719 m) is the highest point in the San Christoval Range, the mountains that run like a spine through Moresby Island.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The range",
+                "text": "Parks Canada describes the San Christoval Range as the spine of Moresby Island, with Yatza at 719 m the highest point."
+              },
+              {
+                "title": "Shorelines",
+                "text": "Parks Canada also says that just wandering the rocky shorelines or sandy beaches can fill the day with wonder."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Be prepared",
+                "text": "Bring a topographic map, compass, VHF marine radio or satellite phone, proper footwear, rain gear and a survival kit. Tell someone your schedule and destination."
+              },
+              {
+                "title": "Alpine",
+                "text": "Conditions in the alpine region are often rugged and slippery. Camp below the tree line to protect the alpine vegetation, and pack out all garbage."
+              },
+              {
+                "title": "Camping rules",
+                "text": "There are no formal campsites. The maximum group size is 12 people on shore at one time, campfires stay below the high tide line, and some areas are closed to camping."
+              },
+              {
+                "title": "No phones",
+                "text": "There is no cell service in Gwaii Haanas. Carry a marine VHF radio or satellite phone. Coast Guard is on VHF channel 16, and Parks Canada’s satellite line is 1-780-852-3100."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Route",
+            "text": "There is no marked or maintained route, so this is for experienced backcountry travellers only."
+          },
+          {
+            "label": "To visit",
+            "text": "Every visitor 17 or older completes the self-guided orientation and scores at least 80% on the quiz. Carry your booking receipt and orientation certificate, saved digitally."
+          },
+          {
+            "label": "Booking",
+            "text": "Reservations for 2027 open February 15, 2027 at 9 am PST. Until then call 1-877-559-8818. Daily fee: adult $29.00, senior $24.50, youth 17 and under free."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking in Gwaii Haanas",
+          "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/activ/randonnee-hiking"
+        },
+        "checked": "November 2026"
+      }
+    }
   ],
 
   gettingThere: [

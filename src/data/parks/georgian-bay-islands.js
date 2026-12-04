@@ -1,8 +1,8 @@
 // Georgian Bay Islands National Park — данные страницы /park/georgian-bay-islands
 //
-// Фото: по просьбе — снимок с карточки (/on/parks/georgian-bay-islands.png):
-// скалы Канадского щита с соснами у воды — похоже на Георгиан-Бей (место не
-// подтверждено). Достопримечательности с иконками, галереи нет.
+// Фото: по просьбе — присланный пользователем снимок с дрона: скалы и сосны у
+// бирюзовой воды (/on/parks/georgian-bay-islands.jpg); место съёмки не
+// подтверждено. Достопримечательности с иконками, галереи нет.
 //
 // ИСТОЧНИКИ И ВЕРИФИКАЦИЯ:
 // - Parks Canada, Georgian Bay Islands (главная): в крупнейшем в мире
@@ -36,7 +36,7 @@
 // - НЕ использовано: цены водного такси, расписание Landmark Cruises,
 //   число мест в кемпинге.
 
-const IMAGE = '/on/parks/georgian-bay-islands.png';
+const IMAGE = '/on/parks/georgian-bay-islands.jpg';
 
 export const GEORGIAN_BAY_ISLANDS = {
   slug: 'georgian-bay-islands',
@@ -91,42 +91,407 @@ export const GEORGIAN_BAY_ISLANDS = {
       icon: '🏝️',
       tag: 'Iconic',
       tagLevel: 'gold',
-      meta: 'The park’s largest island — trails, camping, cabins, and a National Historic Site sharing its long Indigenous history.',
+      meta: 'Bimadinaagogi · Boat access only · Trails, camping, cabins and oTENTiks · National Historic Site',
+      status: {label:'Visitor centre closed',level:'caution',until:'2027-05-31'},
+      details: {
+        "lead": "Beausoleil Island, called Bimadinaagogi by the Anishinaabeg, is where the park’s trails, campground, cabins and oTENTiks are. Parks Canada’s day and overnight visits are all by boat.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Trails",
+                "text": "Six trails run through the north end and six through the south end, from the 0.3 km Portage to the 7.1 km Georgian Trail."
+              },
+              {
+                "title": "Stay overnight",
+                "text": "Cedar Spring Campground has 45 sites. There are also 6 cabins and 4 oTENTiks at Cedar Spring, and 4 couples’ cabins at Christian Beach."
+              },
+              {
+                "title": "History",
+                "text": "Parks Canada says Anishinaabeg used the island for thousands of years. In 1838 Chief John Assance and his community moved here, and by 1855 most had left for Christian Island."
+              },
+              {
+                "title": "Landscape",
+                "text": "The islands sit on the edge of the Canadian Shield. The north has bare, glacier-scraped rock, and the south has thicker soils and hardwood forest."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Day visit",
+                "text": "Landmark Cruises, the official shuttle, runs half-day visits from the Port of Honey Harbour, 1 Delawana Rd. Reservations are required and admission is added at booking. Pets, bikes and canoes are not allowed on board."
+              },
+              {
+                "title": "Overnight",
+                "text": "Cabin and oTENTik bookings include the transfer to the island. Campers must arrange their own boat or a water taxi."
+              },
+              {
+                "title": "Visitor centre",
+                "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+              },
+              {
+                "title": "Boat access",
+                "text": "Park islands are reachable only by boat. Weather on Georgian Bay can change rapidly, and there are no lifeguards at the park’s beaches."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Camping fees",
+            "text": "Cedar Spring unserviced site $31.75 a night, primitive sites $19.50, oTENTik $206.92, rustic cabin $225.17 to $265.84. Reservations cost $11.50 online or $13.50 by phone."
+          },
+          {
+            "label": "Shuttle prices",
+            "text": "Parks Canada’s pages give no shuttle rates, season dates or departure times. Check landmarkcruises.com."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Contact",
+            "text": "Park office 705-526-8907 or 1-888-773-8888, info.gbi-ibg@pc.gc.ca. The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Beausoleil Island National Historic Site",
+          "url": "https://parks.canada.ca/pn-np/on/georg/info/beausoleil"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Fairy Lake Trail',
       icon: '🌲',
       tag: 'Must-Hike',
       tagLevel: 'safe',
-      meta: 'A 2.5 km loop with a quiet lakeside stop — the park calls it a must-hike.',
+      meta: '2.5 km loop · Parks Canada calls it a must-hike · Around Fairy Lake',
+      details: {
+        "lead": "A 2.5 km trail on the north end of Beausoleil Island that Parks Canada lists as a must-hike. The park’s audio tour also guides walkers around the “serene waters of Fairy Lake”.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The trail",
+                "text": "Parks Canada gives 2.5 km and no time or difficulty rating for Fairy."
+              },
+              {
+                "title": "Audio tour",
+                "text": "A self-guided audio tour in the Parks Canada app narrates the stroll around Fairy Lake."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Slippery rock",
+                "text": "Parks Canada says the Chimney Bay trails, including those around Fairy Lake, are more challenging and can be slippery when wet."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. Book the Landmark Cruises shuttle ahead, as spots fill up."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is a threatened species and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada offers a Beausoleil Island trail map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Lookout Trail',
       icon: '🔭',
       tag: 'Viewpoint',
       tagLevel: 'blue',
-      meta: 'Views over Georgian Bay and a platform looking out across the forest canopy.',
+      meta: '1.5 km · South end of the island · Platform above the forest canopy',
+      details: {
+        "lead": "A 1.5 km trail in the south end of Beausoleil Island that leads to a platform above the forest canopy.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The trail",
+                "text": "Parks Canada gives 1.5 km and no time or difficulty rating for Lookout."
+              },
+              {
+                "title": "South end",
+                "text": "The south has thicker soils and hardwood forests, unlike the bare rock of the north."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Plan",
+                "text": "Parks Canada’s pages give no time for this trail, so allow extra time and check the park map."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. Book the Landmark Cruises shuttle ahead, as spots fill up."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is a threatened species and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada offers a Beausoleil Island trail map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Massassauga Trail',
       icon: '🐍',
       tag: 'Wildlife',
       tagLevel: 'danger',
-      meta: 'Rocky shoreline trail named after the local rattlesnake — northern Beausoleil is a key breeding area for snakes, turtles, and amphibians.',
+      meta: '2.0 km · North end of the island · Home to the threatened massasauga rattlesnake',
+      details: {
+        "lead": "A 2.0 km trail in the north end of Beausoleil Island. The massasauga is a threatened species in the park and Ontario’s only venomous snake.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The trail",
+                "text": "Parks Canada gives 2.0 km and no time or difficulty rating for Massasauga."
+              },
+              {
+                "title": "The snake",
+                "text": "The massasauga measures 47 to 76 cm and has a thick body. Parks Canada lists it as threatened."
+              },
+              {
+                "title": "Other species at risk",
+                "text": "Blanding’s turtle is listed as threatened and the eastern foxsnake as endangered."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Never handle snakes",
+                "text": "Do not pick up snakes or any wild animal. This is the most frequent cause of bites."
+              },
+              {
+                "title": "If bitten",
+                "text": "Stay calm and call 911 or tell Parks Canada staff. Do not apply a tourniquet or ice, and do not cut the wound or suck on it. Try to identify the snake, but do not try to catch it."
+              },
+              {
+                "title": "Pets",
+                "text": "Keep pets on a leash. If a pet is bitten, take it to a veterinarian immediately."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "When",
+            "text": "Parks Canada’s pages do not say which months the snakes are active."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: massasauga rattlesnake",
+          "url": "https://parks.canada.ca/pn-np/on/georg/nature/massasauga"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Nokomis In Residence',
       icon: '🪶',
       tag: 'Culture',
       tagLevel: 'purple',
-      meta: 'Learn Anishinaabe culture, traditions, and teachings from a Nokomis (Grandmother) in Residence.',
+      meta: 'Led by an Anishinaabe Elder · Cedar Spring, Beausoleil Island · No additional cost',
+      details: {
+        "lead": "The Nokomis (Grandmother) in Residence program lets visitors, staff and community members learn about Anishinaabe culture, traditions and ways of understanding the world.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "What it offers",
+                "text": "An Anishinaabe Elder leads ceremonies, teachings, sharing circles and cultural activities."
+              },
+              {
+                "title": "Where",
+                "text": "Programs take place at Cedar Spring on Beausoleil Island at no additional cost."
+              },
+              {
+                "title": "Presenters",
+                "text": "Parks Canada names Nokomis Mskokii (Red Earth Woman) and Nokomis Trish Giizgondekwe (Cedar Woman)."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Dates",
+                "text": "The 2026 sessions listed were July 18 and 25 and August 1, 8 and 15, all at 1 pm. Parks Canada says programs run through summer and fall but gives no end date and no 2027 dates."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. Book the Landmark Cruises shuttle ahead, as spots fill up."
+              },
+              {
+                "title": "Visitor centre",
+                "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Context",
+            "text": "Beausoleil Island is called Bimadinaagogi by the Anishinaabeg. The National Historic Site office is at 901 Wye Valley Rd., Midland, 705-527-7200."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Contact",
+            "text": "Park office 705-526-8907 or 1-888-773-8888, info.gbi-ibg@pc.gc.ca. The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Indigenous cultural programs",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/nokomis"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Portage Trail',
       icon: '🌿',
       tag: 'Wetland',
       tagLevel: 'olive',
-      meta: 'A short 0.3 km historic passage across the island’s narrowest point, through a pristine Great Lakes wetland.',
+      meta: '0.3 km · North end of the island · The shortest trail on the park’s list',
+      details: {
+        "lead": "A 0.3 km trail in the north end of Beausoleil Island, the shortest on Parks Canada’s list of trails.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The trail",
+                "text": "Parks Canada gives 0.3 km and no time or difficulty rating for Portage."
+              },
+              {
+                "title": "North end",
+                "text": "Rockview (1.5 km), Dossyonshing (2.5 km), Massassauga (2.0 km), Fairy (2.5 km) and Cambrian (2.0 km) are also in the north."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Pair it",
+                "text": "At 0.3 km it is easy to combine with another north-end trail. Dossyonshing is the one Parks Canada calls more challenging."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. Book the Landmark Cruises shuttle ahead, as spots fill up."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is a threatened species and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada offers a Beausoleil Island trail map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      },
     },
   ],
 
@@ -181,17 +546,860 @@ export const GEORGIAN_BAY_ISLANDS = {
 
   trailsNote: {
     title: 'All Trails Are On Beausoleil Island',
-    text: 'Trails range from short walks to over 7 km. Bikes are allowed on the Huron, Georgian (advanced riders only), and Christian trails. Cell service on the island is limited — download offline maps before you go.',
+    text: 'Parks Canada does not rank trails by popularity, so these cover all 12 trails on its list, starting with the ones it highlights: Fairy (“must-hike”), Lookout and Massasauga. Its pages give lengths only, with no times, elevation or difficulty ratings. Bikes are allowed on the Huron and Christian trails, and the Georgian Trail is for advanced cyclists only.',
   },
 
-  trailsUrl: 'https://www.alltrails.com/parks/canada/ontario/georgian-bay-islands-national-park',
+  trailsUrl: 'https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne',
+  trailsLinkLabel: 'All Trails On Parks Canada',
   trails: [
-    { name: 'Fairy Trail', length: '2.5 km loop', area: 'Northern Beausoleil', difficulty: 'Must-Hike', level: 'safe' },
-    { name: 'Massassauga Trail', length: '2.0 km', area: 'Northern Beausoleil', difficulty: 'Rocky', level: 'caution' },
-    { name: 'Dossyonshing Trail', length: '2.5 km', area: 'Northern Beausoleil', difficulty: 'Challenging', level: 'danger' },
-    { name: 'Lookout Trail', length: '1.5 km', area: 'Southern Beausoleil', difficulty: 'Viewpoint', level: 'blue' },
-    { name: 'Treasure Trail', length: '3.8 km', area: 'Cedar Spring → Tonch Point', difficulty: 'Challenging', level: 'danger' },
-    { name: 'Huron Trail', length: '6.9 km', area: 'Southern Beausoleil · bikes OK', difficulty: 'Long', level: 'gold' },
+    {
+      "name": "Fairy Trail",
+      "length": "2.5 km loop",
+      "area": "Northern Beausoleil",
+      "difficulty": "Must-Hike",
+      "level": "safe",
+      "details": {
+        "lead": "Parks Canada calls it the must-hike loop trail of the island, with the story of Fairy Lake and a chance to rest beside the water.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The loop",
+                "text": "2.5 km. Parks Canada gives no time or difficulty rating."
+              },
+              {
+                "title": "Fairy Lake",
+                "text": "The Parks Canada app’s audio tour narrates the walk around the lake."
+              },
+              {
+                "title": "Extend it",
+                "text": "The 2.0 km Cambrian Trail is described as an excellent extension, running down Little Dog Channel and through pine forest."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "North end",
+                "text": "Parks Canada says north-end trails are more challenging, with exposed bedrock that can become slippery when wet."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is threatened and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Lookout Trail",
+      "length": "1.5 km",
+      "area": "Southern Beausoleil",
+      "difficulty": "Viewpoint",
+      "level": "blue",
+      "details": {
+        "lead": "Parks Canada describes views of Georgian Bay along this trail and a unique platform from which you look into the forest canopy.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Canopy platform",
+                "text": "A viewing platform lets you peer into the forest canopy."
+              },
+              {
+                "title": "The trail",
+                "text": "1.5 km in the south end of the island."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is threatened and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Massassauga Trail",
+      "length": "2.0 km",
+      "area": "Northern Beausoleil",
+      "difficulty": "Rocky",
+      "level": "caution",
+      "details": {
+        "lead": "A rocky trail named for the island’s resident rattlesnake. Parks Canada says it offers great views of the eastern shoreline, and the occasional snake.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Shoreline views",
+                "text": "Great views of the eastern shoreline from a rocky trail."
+              },
+              {
+                "title": "The snake",
+                "text": "The massasauga measures 47 to 76 cm and has a thick body. It is listed as threatened."
+              },
+              {
+                "title": "By bike to the start",
+                "text": "The cycling page suggests riding from Cedar Spring to the start of the Massasauga or Rockview trail."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Never handle snakes",
+                "text": "Do not pick up snakes or any wild animal. If bitten, stay calm and call 911 or tell Parks Canada staff. No tourniquet, ice, cutting or suction."
+              },
+              {
+                "title": "North end",
+                "text": "Parks Canada says north-end trails are more challenging, with exposed bedrock that can become slippery when wet."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Portage Trail",
+      "length": "0.3 km",
+      "area": "Northern Beausoleil",
+      "difficulty": "Wetland",
+      "level": "olive",
+      "details": {
+        "lead": "A historic passage across the narrowest point of the island, which Parks Canada says highlights one of the most pristine wetlands in the Great Lakes.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The wetland",
+                "text": "Parks Canada calls it one of the most pristine wetlands in the Great Lakes."
+              },
+              {
+                "title": "Shortest trail",
+                "text": "At 0.3 km it is the shortest trail on the list."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Combine",
+                "text": "It is short enough to pair with another north-end trail."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is threatened and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Dossyonshing Trail",
+      "length": "2.5 km",
+      "area": "Northern Beausoleil",
+      "difficulty": "Challenging",
+      "level": "danger",
+      "details": {
+        "lead": "A mossy trail that Parks Canada calls one of its more challenging hikes, but worth the view of Long Bay.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Long Bay",
+                "text": "The reward is a view of Long Bay."
+              },
+              {
+                "title": "The trail",
+                "text": "2.5 km, with moss underfoot."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Slippery",
+                "text": "Parks Canada says north-end trails are more challenging and more restrictive for visitors with limited mobility or small children."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Treasure Trail",
+      "length": "3.8 km",
+      "area": "Cedar Spring → Tonch Point",
+      "difficulty": "Challenging",
+      "level": "danger",
+      "details": {
+        "lead": "A narrow trail from Cedar Spring up to Tonch Point, which Parks Canada describes as a more challenging hike.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "The route",
+                "text": "3.8 km from Cedar Spring to Tonch Point."
+              },
+              {
+                "title": "Cedar Spring",
+                "text": "The trail starts at Cedar Spring, in the south end of the island, where the campground and cabins are."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Narrow path",
+                "text": "Parks Canada calls the trail narrow and more challenging."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Huron Trail",
+      "length": "6.9 km",
+      "area": "Southern Beausoleil",
+      "difficulty": "Long · Bikes OK",
+      "level": "gold",
+      "details": {
+        "lead": "The second-longest trail on the list: beech-maple forest in the south, a glacial drumlin, and a hemlock stand at the north end. Bicycles are permitted.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Forest",
+                "text": "The trail passes through beech-maple forest, alongside a glacial drumlin and through a hemlock stand."
+              },
+              {
+                "title": "Cycling",
+                "text": "Parks Canada says the Huron and Christian trails give a very pleasant ride through mature forest."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Bike rental",
+                "text": "Parks Canada says adult-size bikes can be rented at the Cedar Spring Visitor Centre, which is closed until May 2027. Bikes cannot travel on the Landmark shuttle."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: cycling on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/bike-velo"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Georgian Trail",
+      "length": "7.1 km",
+      "area": "Southern Beausoleil",
+      "difficulty": "Advanced cyclists",
+      "level": "danger",
+      "details": {
+        "lead": "The island’s “other side”, with west winds. Bicycles are permitted, but only for advanced cyclists, as the cycling page notes technical, rocky sections.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "West side",
+                "text": "Parks Canada invites you to feel the west wind as you explore the island’s other side."
+              },
+              {
+                "title": "Lighthouse link",
+                "text": "The Rockview Trail connects to the northern part of the Georgian Trail for the historic Brebeuf Lighthouse."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Cyclists",
+                "text": "The Georgian Trail has technical, rocky sections. It is open to advanced cyclists only."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: cycling on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/bike-velo"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Christian Trail",
+      "length": "1.5 km",
+      "area": "Southern Beausoleil",
+      "difficulty": "Bikes OK",
+      "level": "safe",
+      "details": {
+        "lead": "An inner-island trail where Parks Canada says to watch for signs of deer and bears. Bicycles are permitted.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Wildlife signs",
+                "text": "Watch for signs of deer and bears on this inner-island trail."
+              },
+              {
+                "title": "Cycling",
+                "text": "The Huron and Christian trails give a very pleasant ride through mature forest."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Bears",
+                "text": "Black bears live on the island, so store food properly and never feed wildlife."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: cycling on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/bike-velo"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Heritage Loop",
+      "length": "0.6 km loop",
+      "area": "Southern Beausoleil",
+      "difficulty": "Interpretive",
+      "level": "blue",
+      "details": {
+        "lead": "A short interpretive trail that shows the park’s history and passes the Cemetery of the Oak.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "History",
+                "text": "Interpretive stops cover the park’s history."
+              },
+              {
+                "title": "Cemetery of the Oak",
+                "text": "The loop passes the cemetery."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Pair it",
+                "text": "At 0.6 km it is easy to combine with a longer southern trail such as Lookout (1.5 km)."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Cambrian Trail",
+      "length": "2.0 km",
+      "area": "Northern Beausoleil",
+      "difficulty": "Extension",
+      "level": "blue",
+      "details": {
+        "lead": "Parks Canada calls it an excellent extension to the Fairy Trail, running down Little Dog Channel and through pine forest.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Little Dog Channel",
+                "text": "The trail follows the channel and then enters pine forest."
+              },
+              {
+                "title": "With Fairy",
+                "text": "Combine it with the 2.5 km Fairy loop for a longer north-end walk."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "North end",
+                "text": "Parks Canada says north-end trails are more challenging, with exposed bedrock that can become slippery when wet."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Pack",
+                "text": "Parks Canada asks hikers to bring sturdy footwear, drinking water and bug spray."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Rockview Trail",
+      "length": "1.5 km",
+      "area": "Northern Beausoleil",
+      "difficulty": "Rocky",
+      "level": "caution",
+      "details": {
+        "lead": "A rocky trail with views of bay inlets. It connects to the northern part of the Georgian Trail for the historic Brebeuf Lighthouse.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Bay inlets",
+                "text": "Views of bay inlets from a rocky trail."
+              },
+              {
+                "title": "Brebeuf Lighthouse",
+                "text": "Connect to the northern part of the Georgian Trail to see the historic lighthouse."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "North end",
+                "text": "Parks Canada says north-end trails are more challenging, with exposed bedrock that can become slippery when wet."
+              },
+              {
+                "title": "Time",
+                "text": "Parks Canada’s pages give no time or elevation for this trail, so allow extra time."
+              },
+              {
+                "title": "Getting there",
+                "text": "You need a boat to reach the island. The Landmark Cruises shuttle runs half-day visits from the Port of Honey Harbour, requires reservations, and does not allow bikes or pets."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "The eastern massasauga rattlesnake is threatened and Ontario’s only venomous snake. Never pick up a snake, and keep pets on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trail map",
+            "text": "Parks Canada has a Beausoleil Island map as a 5 MB PDF on its hiking page."
+          },
+          {
+            "label": "Park fees",
+            "text": "Daily admission: adult $7.25, senior $6.25, youth free, family or group $15.00. Regular fees apply from September 8, 2026."
+          },
+          {
+            "label": "Visitor centre",
+            "text": "The Cedar Spring Visitor Centre is temporarily closed and reopens in May 2027."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911, or Parks Canada dispatch on 1-877-852-3100. The park is on islands reachable only by boat."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking on Beausoleil Island",
+          "url": "https://parks.canada.ca/pn-np/on/georg/activ/hike-randonne"
+        },
+        "checked": "December 2026"
+      }
+    }
   ],
 
   gettingThere: [

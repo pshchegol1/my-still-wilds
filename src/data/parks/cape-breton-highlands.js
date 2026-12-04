@@ -1009,6 +1009,7 @@ export const CAPE_BRETON_HIGHLANDS = {
     },
     {
       icon: '🎒',
+      iconSrc: '/icons/attractions/beach-thin.svg',
       title: 'Fishing Cove',
       text: 'Eight backcountry campsites in a remote cove — a permit is required.',
       links: [{ label: 'Parks Canada', url: 'https://reservation.pc.gc.ca', level: 'safe' }],
@@ -1041,7 +1042,7 @@ export const CAPE_BRETON_HIGHLANDS = {
       text: '37639 Cabot Trail, Ingonish Beach, NS B0C 1L0',
     },
     {
-      icon: '🌊',
+      icon: '🏖️',
       title: 'Beaches',
       text: 'Strong currents at Black Brook and Ingonish Beach — swim with care.',
     },

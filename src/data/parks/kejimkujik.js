@@ -1,9 +1,8 @@
 // Kejimkujik National Park and National Historic Site — данные страницы
 // /park/kejimkujik
 //
-// Фото: по просьбе — снимок с карточки (/ns/parks/kejimkujik.png): тихое
-// озеро/река с каменистым берегом в смешанном лесу — похоже на Kejimkujik
-// (по виду, точное место не подтверждено). Галереи нет.
+// Фото: снимок пользователя (/ns/parks/kejimkujik.jpg) — синее озеро с
+// каменистым берегом и хвойным лесом под ясным небом. Галереи нет.
 //
 // ИСТОЧНИКИ И ВЕРИФИКАЦИЯ:
 // - Parks Canada, Kejimkujik (главная): юго-запад Новой Шотландии; культура
@@ -36,7 +35,7 @@
 // - НЕ использовано: год Dark Sky и год статуса Historic Site (источники
 //   расходятся/не найдены), длительность походов.
 
-const IMAGE = '/ns/parks/kejimkujik.png';
+const IMAGE = '/ns/parks/kejimkujik.jpg';
 
 export const KEJIMKUJIK = {
   slug: 'kejimkujik',
@@ -91,42 +90,442 @@ export const KEJIMKUJIK = {
       icon: '🪨',
       tag: 'Mi’kmaw Heritage',
       tagLevel: 'purple',
-      meta: 'See Mi’kmaw rock carvings on the shore of Kejimkujik Lake — open only with a guide in summer.',
+      meta: 'Mi’kmaw rock carvings in a restricted area · Guided access only · Tours July to September',
+      status: {label:'Off-season',level:'caution',until:'2027-07-01'},
+      details: {
+        "lead": "The petroglyphs are in a restricted area, and Parks Canada’s guided tours are the only way to see them. Tours run July, August and September.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Experience the Petroglyphs",
+                "text": "A guided hike from the Mi’kmaw Cultural Landscape Monument at Merrymakedge. The 2026 dates were October 3, 4 and 10."
+              },
+              {
+                "title": "Petroglyph Paddle",
+                "text": "A guided canoe programme at $16.25 per person. Registration is required."
+              },
+              {
+                "title": "Heritage",
+                "text": "Parks Canada’s home page highlights Mi’kmaw culture and the waters Mi’kmaw people travelled for thousands of years."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Register ahead",
+                "text": "Register at the Visitor Centre or on 902-682-2772, at least one hour before the start. Cancellation is fully refundable up to 24 hours before."
+              },
+              {
+                "title": "Do not enter alone",
+                "text": "A notice signed April 29, 2026 prohibits entry to the petroglyph sites at Fairy Bay, Peter Point and Eel Weir without authorization."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Season",
+            "text": "Guided experiences run in July and August, with fall programmes in September and October. The hours page says July to September, so check the calendar."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no group size or duration for the July to September tours, and the 2027 dates are not posted yet."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Mi’kmaw culture",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/decouverte-tours/culture"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Paddling The Lakes',
       icon: '🛶',
       tag: 'Iconic',
       tagLevel: 'gold',
-      meta: 'Canoe routes link lakes by portages, some of them centuries old. Equipment rentals are available.',
+      meta: 'Canoe, kayak and paddle board · Jake’s Landing rentals · Portages of 200 and 400 m · Registered campers only in the backcountry',
+      status: {label:'Off-season',level:'caution',until:'2027-05-21'},
+      details: {
+        "lead": "Parks Canada lists self-guided trips from Jake’s Landing of 1 to 2 hours, from the Visitor Centre dock of 90 minutes and to Eel Weir Bridge of 2 to 4 hours.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Rentals and tours",
+                "text": "Whynot Adventure (The Keji Outfitters) rents canoes and runs guided tours, with pickup at Jake’s Landing. Book 24 hours ahead."
+              },
+              {
+                "title": "Portages",
+                "text": "A 200 m portage from Eel Weir to George Lake, and 400 m from the Big Dam parking lot to Big Dam Lake."
+              },
+              {
+                "title": "Backcountry",
+                "text": "Backcountry campsites are for registered campers only."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Gear",
+                "text": "Each person needs a properly fitting PFD. Each boat needs a bailer, a whistle and a 15 m buoyant rope."
+              },
+              {
+                "title": "Wind",
+                "text": "Wind on Kejimkujik Lake is often strongest at mid-day, so paddle early morning or late afternoon."
+              },
+              {
+                "title": "No buoys",
+                "text": "Navigation buoys will no longer be on Kejimkujik Lake. Carry a map, compass or GPS."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Season",
+            "text": "Camping and overnight stays are not permitted from October 31 to Victoria Day, and the Visitor Centre is closed. Rentals follow the outfitter’s schedule."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no day-paddling permit rules and no rental prices."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Canoe, kayak and SUP",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/cano-kayak"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Dark-Sky Preserve',
       icon: '🌌',
       tag: 'Stargazing',
       tagLevel: 'blue',
-      meta: 'Nova Scotia’s only dark-sky preserve — the Milky Way over the lakes on clear nights.',
+      meta: 'Designated in 2010 · Sky Circle and Merrymakedge Beach · Red light only at night programmes',
+      details: {
+        "lead": "Parks Canada says Kejimkujik is Nova Scotia’s only dark-sky preserve. Its dark-sky page gives the designation date as 2010, by the Royal Astronomical Society of Canada.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Sky Circle",
+                "text": "A stargazing spot reached on foot or by bike."
+              },
+              {
+                "title": "Merrymakedge Beach",
+                "text": "Another stargazing spot, when the Main Parkway is clear."
+              },
+              {
+                "title": "Programmes",
+                "text": "An annual Dark Sky Weekend with the RASC, and occasional night canoe trips and night hikes."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Kit rental",
+                "text": "A dark-sky kit with binoculars, a star finder and a red light rents for $12.00 per day at the Visitor Centre, June to October."
+              },
+              {
+                "title": "Icy roads",
+                "text": "Parks Canada suggests the Visitor Centre when roads are icy or snowy."
+              },
+              {
+                "title": "Red light",
+                "text": "Use red light only, at night programmes."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Winter",
+            "text": "The Main Parkway is gated beyond Mill Falls Road when there is snow, and trails are not maintained from November 1 to Victoria Day weekend."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s page does not give the date of the next Dark Sky Weekend, and the kit rental is only offered June to October."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Dark-sky preserve",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/reserve-etoile-sky-preserve"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Hemlocks & Hardwoods',
       icon: '🌲',
       tag: 'Old Forest',
       tagLevel: 'olive',
-      meta: 'A 5 km loop with boardwalks through a stand of hemlocks around 300 years old.',
+      meta: '5 km loop, easy · Hemlocks about 300 years old · Boardwalk over sensitive roots · No bikes',
+      details: {
+        "lead": "Parks Canada lists Hemlocks and Hardwoods as an easy 5 km loop. It passes 300-year-old hemlocks, among Nova Scotia’s oldest trees.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Old hemlocks",
+                "text": "Hemlocks about 300 years old."
+              },
+              {
+                "title": "Boardwalk",
+                "text": "A hemlock boardwalk crosses sensitive roots."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "No bikes",
+                "text": "Bicycles and e-bikes are banned on this trail under a notice signed April 13, 2026."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend most services are closed and trails are not maintained or patrolled. They may be washed out, flooded or have downed trees. The Visitor Centre and washrooms are closed."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no time for the loop and do not mention the hemlock woolly adelgid."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Mill Falls',
       icon: '💧',
+      iconSrc: '/icons/attractions/waterfall-thin.svg',
       tag: 'Easy Walk',
       tagLevel: 'safe',
-      meta: 'A short trail along the Mersey River to the Mill Falls viewing area.',
+      meta: '1.3 km one way, about 20 minutes · Easy · Falls in spring · Behind the Visitor Centre',
+      details: {
+        "lead": "Parks Canada’s Mill Falls trail page lists 1.3 km one way, about 20 minutes, rated easy, with 31 m of elevation gain. The hiking list says 2 km return.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Mill Falls",
+                "text": "The falls run in spring. A picnic shelter stays open year-round."
+              },
+              {
+                "title": "Mersey River",
+                "text": "The trail follows the Mersey River downstream from behind the Visitor Centre."
+              },
+              {
+                "title": "Links",
+                "text": "A pedestrian bridge leads to the Beech Grove and Ukme’k trails."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Shared with bikes",
+                "text": "The trail is shared with bicycles. Dogs must be on a leash."
+              },
+              {
+                "title": "Firewood",
+                "text": "Firewood at the Mill Falls shelter is by donation to Friends of Keji. No kindling is provided."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailheads",
+            "text": "Behind the Visitor Centre at 3005 Main Parkway, at the picnic shelter via the first gravel road on the right, or down a 28-step staircase."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend most services are closed and trails are not maintained or patrolled. They may be washed out, flooded or have downed trees. The Visitor Centre and washrooms are closed."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Mill Falls Trail",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking/mill-falls"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Kejimkujik Seaside',
       icon: '🏖️',
       tag: 'Atlantic Coast',
       tagLevel: 'danger',
-      meta: 'White sand, turquoise water, and seals on the rocks at Port Joli — about 93 km from the inland park.',
+      meta: 'Port Joli, 93 km from the inland park · Harbour Rocks 2.8 km · Seals · Beach closed in plover nesting season',
+      status: {label:'Winter access',level:'caution',until:'2027-05-21'},
+      details: {
+        "lead": "Seaside is a day-use area at Port Joli with free admission. Parks Canada gives its distance from the inland park as 93 km on one page and 99 km on another.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Harbour Rocks",
+                "text": "An easy 2.8 km one-way trail to St. Catherine’s River Beach, with a viewing scope for grey and harbour seals."
+              },
+              {
+                "title": "Port Joli Head",
+                "text": "A difficult 4.4 km loop."
+              },
+              {
+                "title": "Piping plovers",
+                "text": "Staff close St. Catherine’s River Beach to the public during the nesting season. No dates are given."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Rogue waves",
+                "text": "Rogue waves can wash across the headlands, so keep back from the water’s edge."
+              },
+              {
+                "title": "Leash and rules",
+                "text": "Dogs must be on a leash. Bicycles, drones, smoking and soft-shell clam harvest are prohibited under notices signed in 2026."
+              },
+              {
+                "title": "Winter access",
+                "text": "The access road and parking are not plowed in winter, and seasonal gates may add distance to the trailheads."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Address",
+            "text": "1188 St Catherines River Road, Port Joli NS. Camping is at Thomas Raddall Provincial Park nearby."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada lists Seaside admission as free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m. in winter), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October. National information line 1-888-773-8888."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada lists 1-800-565-2224. Seaside is remote, so expect a long wait."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Seaside",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/visit/seaside-bord-de-mer"
+        },
+        "checked": "December 2026"
+      },
     },
   ],
 

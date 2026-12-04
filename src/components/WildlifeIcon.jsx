@@ -1,4 +1,5 @@
 import { PawPrint } from 'lucide-react';
+import { GLYPH_FILES } from '../data/wildlifeGlyphFiles';
 
 // Глифы животных в стиле lucide: viewBox 24x24, только обводка.
 // Ключ приходит из данных провинции (wildlife.items[].icon).
@@ -62,37 +63,6 @@ const GLYPHS = {
   ),
 };
 
-// Готовые иконки-картинки из public/icons/wildlife/.
-// Цвет у них свой, поэтому style с цветом на них не влияет.
-const GLYPH_FILES = {
-  orca: '/icons/wildlife/orca.svg',
-  eagle: '/icons/wildlife/eagle.png',
-  wolf: '/icons/wildlife/wolf.png',
-  grizzly: '/icons/wildlife/grizzly.png',
-  cougar: '/icons/wildlife/cougar.svg',
-  elk: '/icons/wildlife/elk.svg',
-  bison: '/icons/wildlife/bison.svg',
-  'river-otter': '/icons/wildlife/river-otter.svg',
-  'white-tail-deer': '/icons/wildlife/white-tail-deer.svg',
-  'beluga-whale': '/icons/wildlife/beluga-whale.svg',
-  'pilot-whale': '/icons/wildlife/pilot-whale.svg',
-  caribou: '/icons/wildlife/caribou.svg',
-  'snowy-owl': '/icons/wildlife/snowy-owl.svg',
-  'atlantic-salmon': '/icons/wildlife/atlantic-salmon.svg',
-  'bison-manitoba': '/icons/wildlife/bison-manitoba.svg',
-  'harbour-seal': '/icons/wildlife/harbour-seal.svg',
-  lobster: '/icons/wildlife/lobster.svg',
-  moose: '/icons/wildlife/moose.svg',
-  osprey: '/icons/wildlife/osprey.svg',
-  'mountain-goat': '/icons/wildlife/mountain-goat.svg',
-  'bighorn-sheep': '/icons/wildlife/bighorn-sheep.svg',
-  'tufted-puffin': '/icons/wildlife/tufted-puffin.png',
-  dolphin: '/icons/wildlife/dolphin.png',
-  'sea-lion': '/icons/wildlife/sea-lion.png',
-  whale: '/icons/wildlife/whale.png',
-  crab: '/icons/wildlife/crab.png',
-  octopus: '/icons/wildlife/octopus.png',
-};
 
 export default function WildlifeIcon({ name, className = '', style }) {
   const file = GLYPH_FILES[name];

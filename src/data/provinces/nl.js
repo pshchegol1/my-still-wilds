@@ -187,7 +187,7 @@ export const NL = {
   wildlife: {
     tag: 'Local Wildlife',
     items: [
-      { name: 'Humpback Whale', icon: 'orca', risk: 'Safe To Watch', level: 'safe' },
+      { name: 'Humpback Whale', icon: 'baleen-whale', risk: 'Safe To Watch', level: 'safe' },
       { name: 'Caribou', icon: 'caribou', risk: 'Safe', level: 'safe' },
       { name: 'Bald Eagle', icon: 'eagle', risk: 'Safe To Watch', level: 'safe' },
       { name: 'Harp Seal', icon: 'harbour-seal', risk: 'Safe To Watch', level: 'safe' },

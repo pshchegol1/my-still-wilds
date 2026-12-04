@@ -133,7 +133,7 @@ export const BC = {
         name: 'Gulf Islands',
         area: '36 km²',
         rating: '4.6',
-        image: '/bc/parks/gulf-islands.png',
+        image: '/bc/parks/gulf-islands.jpg',
         slug: 'gulf-islands',
       },
     ],

@@ -126,7 +126,7 @@ export const NU = {
     tag: 'Local Wildlife',
     items: [
       { name: 'Ringed Seal', icon: 'harbour-seal', risk: 'Safe', level: 'safe' },
-      { name: 'Narwhal', icon: 'orca', risk: 'Safe To Watch', level: 'safe' },
+      { name: 'Narwhal', icon: 'baleen-whale', risk: 'Safe To Watch', level: 'safe' },
       { name: 'Caribou', icon: 'caribou', risk: 'Safe', level: 'safe' },
       { name: 'Snowy Owl', icon: 'snowy-owl', risk: 'Safe To Watch', level: 'safe' },
       { name: 'Polar Bear', icon: 'grizzly', risk: 'Dangerous', level: 'danger' },

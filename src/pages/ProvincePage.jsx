@@ -18,6 +18,7 @@ import {
   Users,
 } from 'lucide-react';
 import WildlifeIcon from '../components/WildlifeIcon';
+import { wildlifeTint } from '../utils/wildlifeTint';
 import BackgroundVideo from '../components/BackgroundVideo';
 import TripSearchForm from '../components/TripSearchForm';
 import { useScrollProgress } from '../hooks/useScrollProgress';
@@ -607,12 +608,7 @@ export default function ProvincePage({ province }) {
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
             {wildlife.items.map((animal) => {
               const risk = RISK_STYLES[animal.level] ?? RISK_STYLES.safe;
-              const tintMap = {
-                safe: '56, 161, 105',
-                caution: '224, 184, 74',
-                danger: '224, 138, 74',
-              };
-              const glassTint = tintMap[animal.level] ?? tintMap.safe;
+              const glassTint = wildlifeTint(animal.icon, animal.level);
               const slug = slugify(animal.name);
               const hasDetail = Boolean(getAnimalDetail(slug));
               return (

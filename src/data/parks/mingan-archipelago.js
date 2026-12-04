@@ -1,10 +1,9 @@
 // Mingan Archipelago National Park Reserve — данные страницы
 // /park/mingan-archipelago
 //
-// Фото: по просьбе — снимок с карточки (/qc/parks/mingan-archipelago.png).
-// ВНИМАНИЕ: на снимке бирюзовая бухта с галечным пляжем и скалами в
-// хвойном лесу — это узнаваемая Indian Head Cove / The Grotto на Bruce
-// Peninsula (Онтарио), а не Mingan. Сказано пользователю, предложена замена.
+// Фото: снимок пользователя (/qc/parks/mingan-archipelago.jpg) — известняковые
+// скальные монолиты на берегу и синее море. Исходник 1392×768, увеличен
+// вдвое (2784×1536) с шумоподавлением и резкостью.
 // Достопримечательности с иконками, галереи нет.
 //
 // ИСТОЧНИКИ И ВЕРИФИКАЦИЯ:
@@ -31,7 +30,7 @@
 //   «reserve» — из-за неурегулированных прав инну.
 // - НЕ использовано: число монолитов, даты сезона, названия троп.
 
-const IMAGE = '/qc/parks/mingan-archipelago.png';
+const IMAGE = '/qc/parks/mingan-archipelago.jpg';
 
 export const MINGAN_ARCHIPELAGO = {
   slug: 'mingan-archipelago',
@@ -86,42 +85,462 @@ export const MINGAN_ARCHIPELAGO = {
       icon: '🗿',
       tag: 'Iconic',
       tagLevel: 'gold',
-      meta: 'One of the best-known islands for monoliths — reached by sea excursion from Havre-Saint-Pierre.',
+      meta: 'Monoliths and 465-million-year-old fossils · Sea excursion from Havre-Saint-Pierre with a Parks Canada presenter · Climbing prohibited',
+      status: {label:'Off-season',level:'caution',until:'2027-06-01'},
+      details: {
+        "lead": "Niapiskau is one of the islands on the Quarry and Niapiskau sea excursion from Havre-Saint-Pierre, with a Parks Canada heritage presenter on both islands.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Monoliths",
+                "text": "Limestone monoliths shaped by the sea. Parks Canada calls the rock sedimentary."
+              },
+              {
+                "title": "Fossils",
+                "text": "Parks Canada describes the island’s fossils as 465 million years old."
+              },
+              {
+                "title": "Guided visit",
+                "text": "A Parks Canada presenter guides the visit. Its fee page lists $7.50 per person for Niapiskau, Quarry, Nue or Perroquets."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              },
+              {
+                "title": "Closed area",
+                "text": "The Niapiskau south barrens are closed year-round, except the shoreline."
+              },
+              {
+                "title": "Campground",
+                "text": "Anse du Noroît Campground was listed as closed until July 3, 2026, which has passed. Check its status before you plan a stay."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "The islands are reached only by boat. From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages give no trail length for Niapiskau, nor trip durations and prices for the Havre-Saint-Pierre tours."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Quarry Island',
       icon: '🪨',
       tag: 'Monoliths',
       tagLevel: 'danger',
-      meta: 'Monoliths and varied habitats, with trails along the shore — another classic sea excursion.',
+      meta: 'Monoliths on the Quarry and Niapiskau excursion · Shore and cliff trails · Part of the cliff trail closed in 2026',
+      status: {label:'Off-season',level:'caution',until:'2027-06-01'},
+      details: {
+        "lead": "Quarry is the other stop on the Quarry and Niapiskau sea excursion from Havre-Saint-Pierre, with a Parks Canada heritage presenter on both islands.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Monoliths",
+                "text": "The island is known for monoliths along the shore."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $11.00 per person for a guided visit to Quarry alone, and $7.50 for the Niapiskau, Quarry, Nue or Perroquets visit."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              },
+              {
+                "title": "Cliff trail",
+                "text": "A June 2026 bulletin closed part of the Sentier des Falaises on Quarry because of defoliating insects. Check whether it has reopened."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "The islands are reached only by boat. From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no trail names or lengths for Quarry apart from the Sentier des Falaises, and do not say if the closure was lifted."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Bulletins",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/securite-safety/bulletins"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Île aux Perroquets',
       icon: '🐧',
+      iconSrc: '/icons/attractions/penguin-thin.svg',
       tag: 'Seabirds',
       tagLevel: 'safe',
-      meta: 'A lighthouse station and seabird colonies, including Atlantic puffins — boats leave from Longue-Pointe-de-Mingan.',
+      meta: 'Hundreds of Atlantic puffins and razorbills · Lighthouse station · Boats from Longue-Pointe-de-Mingan',
+      status: {label:'Off-season',level:'caution',until:'2027-06-01'},
+      details: {
+        "lead": "The Île aux Perroquets and Île Nue excursion leaves Longue-Pointe-de-Mingan. Parks Canada says Atlantic puffins and razorbills nest here in their hundreds.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Seabirds",
+                "text": "Atlantic puffins and razorbills. Black guillemots and common murres are named near Petite Île au Marteau."
+              },
+              {
+                "title": "Lighthouse",
+                "text": "Parks Canada mentions lighthouse keepers from 1888 on this tour."
+              },
+              {
+                "title": "Tour length",
+                "text": "Excursions du Phare runs tours of 3 h 30 or 6 hours. Loiselle runs 3 h 30 tours. A tour with a stop on La Grande Île lasts over 5 hours."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Colony areas",
+                "text": "Seabird nesting islands such as Île aux Goélands are closed May 1 to August 15, and some cormorant colonies are closed year-round."
+              },
+              {
+                "title": "Daily expedition",
+                "text": "Noryak Aventures runs a daily expedition to Île aux Perroquets and La Grande Île."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "The islands are reached only by boat. From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Guided fee",
+            "text": "Parks Canada lists $7.50 per person for a guided visit."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no lighthouse access rules or trail details for the island."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Île Nue',
       icon: '🏝️',
       tag: 'History',
       tagLevel: 'purple',
-      meta: 'A low, open island with monoliths, history, and arctic-alpine plants.',
+      meta: 'Visited on the Perroquets excursion · Seals near the boat · Centre of the island closed except trails and shoreline',
+      status: {label:'Off-season',level:'caution',until:'2027-06-01'},
+      details: {
+        "lead": "Île Nue is the second stop on the Île aux Perroquets excursion from Longue-Pointe-de-Mingan. Parks Canada notes curious seals close to the boat near the island.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Seals",
+                "text": "Seals frolic close to the boat near Île Nue."
+              },
+              {
+                "title": "Lighthouse keepers",
+                "text": "The excursion page mentions lighthouse keepers since 1888."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $7.50 per person for a guided visit."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Closed area",
+                "text": "Under the area closure issued June 11, 2026, the centre of Île Nue is closed year-round, except the trails and shoreline."
+              },
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "The islands are reached only by boat. From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no history beyond the 1888 lighthouse line and no access rules apart from the closure. The island’s arctic-alpine plants are not confirmed: Parks Canada places them on Île du Fantôme."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Bulletins",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/securite-safety/bulletins"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Whales & Seals',
       icon: '🐋',
+      iconSrc: '/icons/attractions/whale-thin.svg',
       tag: 'Marine Life',
       tagLevel: 'blue',
-      meta: 'Humpback, fin, and minke whales feed in the area; grey, harbour, and harp seals rest on the rocks.',
+      meta: 'Whale and seal sightings from the excursions · Species not named by Parks Canada · Water 4 to 6°C',
+      status: {label:'Off-season',level:'caution',until:'2027-06-01'},
+      details: {
+        "lead": "Parks Canada’s excursion page describes whales spraying a plume of water and curious seals close to the boat, but does not name species, give a season or set viewing distances.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Whales",
+                "text": "Wikipedia lists humpback, fin and minke whales. Parks Canada’s pages read here do not name species."
+              },
+              {
+                "title": "Seals",
+                "text": "Wikipedia lists grey, harbour and harp seals. Parks Canada notes seals near Île Nue."
+              },
+              {
+                "title": "Seabirds",
+                "text": "Parks Canada names puffins and razorbills on Île aux Perroquets. Wikipedia adds tern and eider colonies."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Cold water",
+                "text": "The water is usually between 4 and 6°C, which matters for kayakers."
+              },
+              {
+                "title": "Kayaking",
+                "text": "Avoid landing under cliffs, plan by the tides, and carry a radar reflector, as kayaks may not show on radar."
+              },
+              {
+                "title": "Currents",
+                "text": "Parks Canada points to the Mingan Atlas of Currents for hourly current checks."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "The islands are reached only by boat. From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no whale-watching distances or best months. Parks Canada has a page on observing without disturbing that was not read."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Ôasis Pods',
       icon: '🥚',
       tag: 'Unique Stay',
       tagLevel: 'olive',
-      meta: 'Teardrop-shaped Parks Canada lodgings — a memorable way to spend a night on the islands.',
+      meta: 'Six tear-drop units on Île du Havre and La Grande Île · Mid-June to mid-September · Two adults and two children',
+      status: {label:'Off-season',level:'caution',until:'2027-06-15'},
+      details: {
+        "lead": "Parks Canada’s Ôasis units are tear-drop “duplex” units on Île du Havre (Havre au Sauvage, 4 sites) and La Grande Île (Havre à Petit-Henri, 2 sites). The page says six.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Locations",
+                "text": "Havre au Sauvage on Île du Havre and Havre à Petit-Henri on La Grande Île."
+              },
+              {
+                "title": "Capacity",
+                "text": "Two adults and two children per unit."
+              },
+              {
+                "title": "Season",
+                "text": "Open mid-June to mid-September. Call 418-538-3285 or write to mingan@pc.gc.ca for exact dates."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Bring water",
+                "text": "Bring 2 L of water per person per day, plus enough for 2 extra days."
+              },
+              {
+                "title": "Inside rules",
+                "text": "No cooking, candles or smoking inside the units."
+              },
+              {
+                "title": "Havre au Sauvage",
+                "text": "The page said there was no commercial boat service for 2025. Access was by Anse des Noyés and a 2.7 km hike, but the Anse des Noyés trail was closed by the June 2026 bulletin."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Reservations",
+            "text": "Book at reservation.pc.gc.ca or 1-877-737-3783. A camping permit is mandatory and sold only at the Havre-Saint-Pierre and Longue-Pointe-de-Mingan centres."
+          },
+          {
+            "label": "Times",
+            "text": "Access from 3:00 p.m., departure by 11:00 a.m., quiet hours 11 p.m. to 7 a.m."
+          },
+          {
+            "label": "Fee",
+            "text": "Parks Canada’s June 2025 fee page lists $147.50 per night for an oTENTik or an Ôasis. It does not state the year."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Ôasis",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/camping/oasis"
+        },
+        "checked": "December 2026"
+      },
     },
   ],
 
@@ -176,7 +595,7 @@ export const MINGAN_ARCHIPELAGO = {
 
   trailsNote: {
     title: 'The Park Is Islands — Book A Boat First',
-    text: 'There are more than 80 km of trails spread over 9+ islands, but every one of them starts with a boat ride. Weather can cancel crossings at short notice, so leave a spare day in your plans. The Gulf is cold all summer — dress for the water, not the air.',
+    text: 'Parks Canada says there are more than 80 km of trails across more than 9 islands, and every one of them starts with a boat ride. It does not name or measure them, nor rank them by popularity, so this list starts with the best-known excursion islands. Boats run from June to September and depend on weather, so confirm with the operator.',
   },
 
   trailsUrl: 'https://parks.canada.ca/pn-np/qc/mingan/activ/randonnee-hiking',
@@ -184,10 +603,527 @@ export const MINGAN_ARCHIPELAGO = {
   trailsTag: 'Island Walks',
   trailsTitle: { lead: 'Best', highlight: 'Islands To Walk' },
   trails: [
-    { name: 'Niapiskau Island', length: 'Monolith trails', area: 'From Havre-Saint-Pierre', difficulty: 'By boat', level: 'blue' },
-    { name: 'Quarry Island', length: 'Shore & forest trails', area: 'From Havre-Saint-Pierre', difficulty: 'By boat', level: 'blue' },
-    { name: 'Île aux Perroquets', length: 'Lighthouse station', area: 'From Longue-Pointe-de-Mingan', difficulty: 'By boat', level: 'blue' },
-    { name: 'Île Nue', length: 'Monoliths & arctic-alpine plants', area: 'Sea excursion', difficulty: 'By boat', level: 'blue' },
+    {
+      "name": "Niapiskau Island",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Guided sea excursion",
+      "area": "From Havre-Saint-Pierre",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "One of two stops on the Quarry and Niapiskau excursion, with a Parks Canada heritage presenter on both islands.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Monoliths",
+                "text": "Limestone monoliths shaped by the sea."
+              },
+              {
+                "title": "Fossils",
+                "text": "Parks Canada describes the island’s fossils as 465 million years old."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $7.50 per person for a guided visit."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              },
+              {
+                "title": "Closed area",
+                "text": "The Niapiskau south barrens are closed year-round, except the shoreline."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no trail names or lengths for this island, only “over 80 km of trails on more than 9 islands” for the park."
+          },
+          {
+            "label": "Boat access",
+            "text": "From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Quarry Island",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Guided sea excursion",
+      "area": "From Havre-Saint-Pierre",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "The other stop on the Quarry and Niapiskau excursion, known for monoliths along the shore.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Monoliths",
+                "text": "Monoliths and shoreline walking on a guided visit."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $11.00 per person for Quarry alone, or $7.50 for the Niapiskau, Quarry, Nue or Perroquets visit."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              },
+              {
+                "title": "Cliff trail",
+                "text": "A June 2026 bulletin closed part of the Sentier des Falaises on Quarry because of defoliating insects. Check whether it has reopened."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: bulletins",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/securite-safety/bulletins"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Île aux Perroquets",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Sea excursion",
+      "time": "3 h 30 to 6 hours",
+      "area": "From Longue-Pointe-de-Mingan",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "The Île aux Perroquets and Île Nue excursion leaves Longue-Pointe-de-Mingan. Parks Canada says Atlantic puffins and razorbills nest here in their hundreds.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Puffins and razorbills",
+                "text": "Hundreds of Atlantic puffins and razorbills."
+              },
+              {
+                "title": "Lighthouse",
+                "text": "The excursion page mentions lighthouse keepers from 1888."
+              },
+              {
+                "title": "Tour length",
+                "text": "Excursions du Phare runs 3 h 30 or 6 hour tours, and Loiselle runs 3 h 30 tours."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Nesting areas",
+                "text": "Seabird nesting islands such as Île aux Goélands are closed May 1 to August 15."
+              },
+              {
+                "title": "Daily expedition",
+                "text": "Noryak Aventures runs a daily expedition to Île aux Perroquets and La Grande Île."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no trail names or lengths for this island, only “over 80 km of trails on more than 9 islands” for the park."
+          },
+          {
+            "label": "Boat access",
+            "text": "From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Île Nue",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Sea excursion stop",
+      "area": "From Longue-Pointe-de-Mingan",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "The second stop on the Île aux Perroquets excursion. Parks Canada notes curious seals close to the boat near the island.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Seals",
+                "text": "Seals frolic close to the boat near Île Nue."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $7.50 per person for a guided visit."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Closed area",
+                "text": "The centre of Île Nue is closed year-round under the area closure issued June 11, 2026, except the trails and shoreline."
+              },
+              {
+                "title": "Do not climb",
+                "text": "Parks Canada says climbing the monoliths is dangerous and prohibited, because the rock is very crumbly."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no trail names or lengths for this island, only “over 80 km of trails on more than 9 islands” for the park."
+          },
+          {
+            "label": "Boat access",
+            "text": "From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: bulletins",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/securite-safety/bulletins"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Île du Fantôme",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Maintained trail",
+      "area": "From Havre-Saint-Pierre",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "The Île du Fantôme and Niapiskau excursion has a maintained trail with arctic-alpine plants, normally found in mountainous areas or beyond the 56th parallel.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Arctic-alpine plants",
+                "text": "Plants seen on the trail are normally found in mountains or beyond the 56th parallel."
+              },
+              {
+                "title": "Plant diversity",
+                "text": "Parks Canada counts over 490 vascular plant species in the park."
+              },
+              {
+                "title": "Guided fee",
+                "text": "Parks Canada lists $4.50 per person for a guided visit to Fantôme."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Reopened",
+                "text": "The June 2026 area closure bulletin lists Île du Fantôme among the areas that reopened."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada does not name the Mingan thistle on the pages read here, nor give the trail’s length."
+          },
+          {
+            "label": "Boat access",
+            "text": "From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "La Grande Île",
+      "status": {
+        "label": "Off-season",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "Sea excursion stop",
+      "area": "From Longue-Pointe-de-Mingan",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "A tour of Île aux Perroquets with a stop on La Grande Île lasts over 5 hours. Noryak Aventures also runs a daily expedition to Île aux Perroquets and La Grande Île.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Ôasis units",
+                "text": "Two Ôasis units stand at Havre à Petit-Henri on La Grande Île, bookable mid-June to mid-September."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Closed area",
+                "text": "The La Grande Île southwest barrens are closed year-round, except the shoreline."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no trail names or lengths for this island, only “over 80 km of trails on more than 9 islands” for the park."
+          },
+          {
+            "label": "Boat access",
+            "text": "From Longue-Pointe-de-Mingan: Excursions du Phare (418-949-2302) and Les Entreprises Touristiques Loiselle (418-949-2307). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: sea excursions",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/mer-sea"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Île du Havre",
+      "status": {
+        "label": "Partly closed",
+        "level": "caution",
+        "until": "2027-06-01"
+      },
+      "length": "2.7 km hike",
+      "area": "Anse des Noyés",
+      "difficulty": "By boat",
+      "level": "blue",
+      "details": {
+        "lead": "Île du Havre has four Ôasis units at Havre au Sauvage. Parks Canada’s Ôasis page gave access from Anse des Noyés by a 2.7 km hike.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Havre au Sauvage",
+                "text": "Four Ôasis units, bookable mid-June to mid-September."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Closures",
+                "text": "The June 2026 bulletin closed the Anse des Noyés campground and trail because of defoliating insects. Check whether it has reopened."
+              },
+              {
+                "title": "No boat service",
+                "text": "The Ôasis page said there was no commercial boat service to Havre au Sauvage for 2025."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Boat access",
+            "text": "From Havre-Saint-Pierre: Services Maritimes Boréale (418-538-2865) and Noryak Aventures (418-949-2707). Prices are not on Parks Canada’s pages."
+          },
+          {
+            "label": "Season",
+            "text": "Both visitor centres are closed for the 2026 season. Most boat operators run from June to September, and Parks Canada says to contact them to verify, because the park does not vouch for them."
+          },
+          {
+            "label": "Admission",
+            "text": "Parks Canada’s fee page, dated June 2025 and with no year shown, lists daily adult $7.25, senior $6.25, family or group $15.00, youth free. Confirm 2026 and 2027 rates."
+          },
+          {
+            "label": "Contact",
+            "text": "Havre-Saint-Pierre centre 418-538-3285, Longue-Pointe-de-Mingan centre 418-949-2126, toll-free 1-888-773-8888, information@pc.gc.ca. Both centres are closed for the season."
+          },
+          {
+            "label": "Emergency",
+            "text": "Parks Canada’s safety page gives dispatch as 1-888-762-1422 and says to file a sail plan with the Coast Guard on VHF channel 16 (or *16 by cell). Water is usually 4 to 6°C."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Ôasis",
+          "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/camping/oasis"
+        },
+        "checked": "December 2026"
+      }
+    }
   ],
 
   gettingThere: [

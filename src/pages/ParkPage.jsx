@@ -28,6 +28,7 @@ import TrailCard from '../components/TrailCard';
 import { activeStatus } from '../utils/status';
 import WildlifeIcon from '../components/WildlifeIcon';
 import { parkAnimalIconKey } from '../data/parkAnimalIcons';
+import { wildlifeTint } from '../utils/wildlifeTint';
 import { parkIconSrc } from '../data/parkIcons';
 import CommunitySection from '../community/CommunitySection';
 import './ParkPage.css';
@@ -68,9 +69,10 @@ function TagLabel({ children }) {
 
 // Иконка из данных парка: тонкая линейная (как на страницах городов и
 // провинций); если для эмодзи подходящей нет, остаётся сам эмодзи.
+// iconSrc — готовый путь к иконке (перекрывает подбор по эмодзи).
 // size — класс размера (h-… w-…), color — цвет линии.
-function ParkIcon({ emoji, size = 'h-8 w-8', color, className = '' }) {
-  const src = parkIconSrc(emoji);
+function ParkIcon({ emoji, iconSrc, size = 'h-8 w-8', color, className = '' }) {
+  const src = iconSrc || parkIconSrc(emoji);
   if (!src) return <span className={className}>{emoji}</span>;
   return (
     <span
@@ -340,7 +342,7 @@ export default function ParkPage({ park }) {
                     {...cardProps}
                     className={`glass glass--sm relative rounded-2xl p-5${hasDetails ? ' nb-card-attr block w-full cursor-pointer text-left' : ''}`}
                   >
-                    <ParkIcon emoji={attr.icon} size="h-9 w-9" color={style.text} className="text-3xl" />
+                    <ParkIcon emoji={attr.icon} iconSrc={attr.iconSrc} size="h-9 w-9" color={style.text} className="text-3xl" />
                     <div className="mt-3 flex flex-wrap gap-2">
                       <span
                         className="type-tag inline-block rounded-full border px-2.5 py-0.5 text-[12px] tracking-[0.12em]"
@@ -409,7 +411,11 @@ export default function ParkPage({ park }) {
             {park.wildlife.map((animal) => {
               const style = PARK_STYLES[animal.level] ?? PARK_STYLES.safe;
               return (
-                <div key={animal.name} className="glass glass--sm rounded-2xl p-4 text-center">
+                <div
+                  key={animal.name}
+                  className="glass glass--sm rounded-2xl p-4 text-center"
+                  style={{ '--glass-tint': wildlifeTint(parkAnimalIconKey(animal.name), animal.level) }}
+                >
                   {/* Свои иконки животных (как на странице провинции); без иконки — лапа */}
                   <div className="mb-2 flex h-20 items-center justify-center">
                     <WildlifeIcon name={parkAnimalIconKey(animal.name)} style={{ color: style.text }} />
@@ -620,7 +626,7 @@ export default function ParkPage({ park }) {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
             {park.stay.map((option) => (
               <div key={option.title} className="glass glass--sm rounded-2xl p-5">
-                <ParkIcon emoji={option.icon} size="h-9 w-9" color={PARK_STYLES.gold.text} className="text-3xl" />
+                <ParkIcon emoji={option.icon} iconSrc={option.iconSrc} size="h-9 w-9" color={PARK_STYLES.gold.text} className="text-3xl" />
                 <p className="type-stat mt-3 text-sm text-white">{option.title}</p>
                 <p className="mt-2 text-xs leading-relaxed text-gray-500">{option.text}</p>
                 {option.links?.length > 0 && (

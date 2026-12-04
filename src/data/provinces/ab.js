@@ -134,7 +134,7 @@ export const AB = {
         name: 'Waterton Lakes',
         area: '505 km²',
         rating: '4.7',
-        image: '/ab/parks/waterton-lakes.png',
+        image: '/ab/parks/waterton-lakes.jpg',
         slug: 'waterton-lakes',
       },
       {
