@@ -69,11 +69,11 @@
   height: 28px;
   border-radius: 50%;
   background: #0b1626;
-  border: 1.5px solid var(--sw-ember);
+  border: 1.5px solid var(--handle-ring, var(--sw-ember));
   transform: translate(-50%, -50%);
   opacity: 0;
   cursor: grab;
-  box-shadow: 0 0 0 4px rgba(217, 107, 50, 0.25);
+  box-shadow: 0 0 0 4px var(--handle-glow, rgba(217, 107, 50, 0.25));
   outline: none;
 }
 .dc-ruler__paw:active { cursor: grabbing; }

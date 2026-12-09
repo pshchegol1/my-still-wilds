@@ -6,8 +6,10 @@ export const BLACK_BEAR = {
   shortName: 'Bear',
   tag: 'Dangerous Animal',
   level: 'danger',
+  pawTrail: true,
   image: '/wildlife/Black Bear/Rectangle 205.png',
-  heroVideo: '/wildlife/Black Bear/14832707 3840 2160 25Fps.mp4',
+  distanceImage: '/wildlife/Black Bear/black-bear-distance.jpg',
+  heroVideo: '/wildlife/Black Bear/16034657 3840 2160 60Fps.mp4',
   distanceIcon: '/wildlife/Black Bear/e0670bd0-ca79-4802-8974-a4eb6f956768 1.png',
   description:
     'The most common bear in Canada — found in every province and territory. Despite being smaller than the grizzly, the black bear is still a powerful predator that demands deep respect and careful behaviour.',
@@ -38,7 +40,8 @@ export const BLACK_BEAR = {
     left: {
       name: 'Black Bear',
       accent: '#488CDC',
-      imageOffset: '10%',
+      imageOffset: '21%',
+      imageDrop: '40px',
       image: '/wildlife/Black Bear/e0670bd0-ca79-4802-8974-a4eb6f956768 1.png',
       rows: [
         { label: 'Shoulder hump', value: 'No hump', valueColor: '#6ee7a1' },
@@ -53,6 +56,8 @@ export const BLACK_BEAR = {
     },
     right: {
       name: 'Grizzly Bear',
+      imageOffset: '21%',
+      imageDrop: '40px',
       image: '/wildlife/Black Bear/Дизайн без названия (7) 1.png',
       rows: [
         { label: 'Shoulder hump', value: 'Prominent hump' },

@@ -224,8 +224,8 @@ export const PARKS_DATA = {
 
 export const PARK_STATS = [
   { label: "National Parks", value: "48", icon: "Trees" },
-  { label: "Protected Nature", value: "340K km²", icon: "Shield" },
-  { label: "Annual Visitors", value: "25M", icon: "Users" },
+  { label: "Protected Nature", value: "343K km²", icon: "Shield" },
+  { label: "Banff Visitors (2022–23)", value: "4.1M", icon: "Users" },
   { label: "Oldest Park (Banff)", value: "1885", icon: "Calendar" },
 ];
 
@@ -237,6 +237,7 @@ export const FOOTER_LINKS = [
       { label: "National park", href: "#parks", icon: "game-icons_mountains.svg" },
       { label: "Nature & Trails", href: "#parks", icon: "ph_tree-evergreen-thin.svg" },
       { label: "Wildlife", href: "#wildlife", icon: "game-icons_flat-paw-print.svg" },
+      { label: "Totem Poles", href: "/totem-poles", icon: "attractions/totem-pole-thin.svg" },
       { label: "Cities", href: "#provinces", icon: "healthicons_city-outline.svg" },
       { label: "Interactive Map", href: "#provinces", icon: "ph_map-trifold-thin.svg" },
     ],

@@ -24,13 +24,22 @@
 //   на странице прямо сказано "farther is better".
 //
 // МЕДИА:
+// - Шапка теперь — только фото (muskox-poster.jpg), видео по просьбе
+//   убрано из данных (heroVideo не задан). Прежний muskox-hero.mp4 лежит
+//   на диске, не используется.
 // - muskox-hero.mp4 — "Muskox (Ovibos moschatus) in Norway", автор указан
 //   на Commons как "liver Reik" (источник — Vimeo), CC BY 3.0 — дикие
 //   овцебыки национального парка Доврефьель-Суннальсфьелла (Норвегия;
 //   популяция завезена туда в XX веке, но живёт на воле). Фрагмент 54-74 с.
-// - muskox-hero.jpg — USFWS / Katrina Liebich, public domain, бык у реки
-//   Каннинг, Arctic NWR (Аляска).
-// - Галерея:
+// - Картинка шапки (запасная/постер) — muskox-poster.jpg: фото трёх
+//   овцебыков на тундровом склоне, присланное пользователем; автор,
+//   лицензия и место съёмки не проверены, подписи нет. Прежний
+//   muskox-hero.jpg (USFWS / Katrina Liebich, public domain, бык у реки
+//   Каннинг, Arctic NWR) оставлен на диске, не используется.
+// - Галерея сейчас — три фото от пользователя (muskox-gallery-1..3.jpg):
+//   бык у реки, два овцебыка на тундре, лежащий бык. Автор, лицензия и место
+//   съёмки не проверены, подписей нет. Прежние файлы ниже оставлены на диске,
+//   не используются:
 //   * muskox-aulavik.jpg — Paul Gierszewski, CC BY-SA 4.0, стадо в
 //     Aulavik NP, остров Банкс (Канада, 2022);
 //   * muskox-herd.jpg — USFWS, public domain, стадо выстроилось линией,
@@ -45,10 +54,13 @@ export const MUSK_OX = {
   shortNamePlural: 'Muskoxen',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
-  image: '/wildlife/Muskox/muskox-hero.jpg',
-  heroVideo: '/wildlife/Muskox/muskox-hero.mp4',
-  heroCredit: 'Photo: Katrina Liebich / USFWS · Public domain · Arctic NWR, Alaska',
-  heroVideoCredit: 'Video: liver Reik / Wikimedia Commons · CC BY 3.0 · Dovrefjell NP, Norway',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как у оленей)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-muskox-left.png',
+    right: '/icons/wildlife/paw-print-muskox-right.png',
+  },
+  image: '/wildlife/Muskox/muskox-poster.jpg',
   description:
     "An Ice Age survivor wrapped in wool about eight times warmer than sheep's. Muskoxen face Arctic blizzards — and wolves — by standing their ground in a tight circle, horns out. They are not aggressive, but a pressured herd or a lone bull can charge, so give them plenty of room.",
 
@@ -79,36 +91,42 @@ export const MUSK_OX = {
     cards: [
       {
         title: 'The Defensive Circle',
+        image: '/wildlife/Muskox/muskox-circle.png',
         icon: 'UsersThreeIcon',
         description:
           'Threatened by wolves, adults form a tight ring facing outward with calves pressed in the middle. Bulls or cows burst out to charge the attackers.',
       },
       {
         title: 'Qiviut — Warmest Wool',
+        image: '/wildlife/Muskox/muskox-qiviut.png',
         icon: 'Wind',
         description:
           'Their soft underwool, qiviut, is stronger than sheep’s wool, about eight times warmer, and finer than cashmere — under the longest hair of any North American mammal.',
       },
       {
         title: 'Armoured Heads',
+        image: '/wildlife/Muskox/muskox-heads.png',
         icon: 'ShieldCheck',
         description:
           'A bull’s horns join in a solid “boss” of horn and bone up to 10 cm thick across the forehead — his armour for head-on clashes.',
       },
       {
         title: 'Late-Summer Rut',
+        image: '/wildlife/Muskox/muskox-rut.png',
         icon: 'Flame',
         description:
           'In late summer, bulls bellow and fight for control of a herd. This is when a lone bull is most likely to be short-tempered.',
       },
       {
         title: 'Digging For Winter Food',
+        image: '/wildlife/Muskox/muskox-digging.png',
         icon: 'ArrowDown',
         description:
           'In winter, muskoxen paw craters through the snow to reach willows, grasses, and sedges.',
       },
       {
         title: 'Saved From Extinction',
+        image: '/wildlife/Muskox/muskox-saved.png',
         icon: 'AlertTriangle',
         description:
           'Hunting for meat and hides drove muskoxen to the brink. Canada protected them in 1917, and herds slowly recovered — today most live on Banks and Victoria islands.',
@@ -221,9 +239,9 @@ export const MUSK_OX = {
   ],
 
   gallery: [
-    { src: '/wildlife/Muskox/muskox-aulavik.jpg', credit: 'Paul Gierszewski · CC BY-SA 4.0 · Aulavik NP, Banks Island' },
-    { src: '/wildlife/Muskox/muskox-herd.jpg', credit: 'USFWS · Public domain · Arctic NWR, Alaska' },
-    { src: '/wildlife/Muskox/muskox-victoria.jpg', credit: 'Ansgar Walk · CC BY-SA 3.0 · Victoria Island, Nunavut' },
+    '/wildlife/Muskox/muskox-gallery-1.jpg',
+    '/wildlife/Muskox/muskox-gallery-2.jpg',
+    '/wildlife/Muskox/muskox-gallery-3.jpg',
   ],
 };
 

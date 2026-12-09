@@ -35,11 +35,18 @@
 //   диких животных; отдельной официальной цифры для свиней не нашла.
 //
 // МЕДИА:
+// - 12587014_3840_2160_25fps.mp4 / boar-poster.jpg (кадр из него же) —
+//   видео предоставлено владельцем сайта (кабан роет землю у дерева);
+//   автор, лицензия и место съёмки не проверены, подписи не заданы.
+//   Прежнее видео больше не используется (файлы оставлены на диске):
 // - boar-hero.mp4 / boar-hero.jpg — "Sus scrofa-wild boars-Bulgaria-4",
 //   фотоловушка в природном парке Витоша (Болгария), Neli St Ivanova /
 //   Сдружение за дива природа, Wikimedia Commons, CC BY-SA 4.0. Дикие
 //   кабаны в лесу (это Европа, не Канада — канадских свободных видео не
 //   нашла). Обрезана нижняя полоса с датой; постер — кадр из того же видео.
+// - Галерея — boar-gallery-1..3.jpg: фото предоставлены владельцем сайта;
+//   автор и место съёмки не проверены, подписей нет (кадр 1 — тот же, что
+//   в карточке дистанции). Прежняя галерея ниже больше не используется:
 // - Галерея — USDA APHIS, public domain, одичавшие свиньи в США (те же
 //   гибриды, что и в Канаде):
 //   * boar-sounder.jpg — группа у грязевой лужи, Havasu NWR (Аризона);
@@ -53,10 +60,15 @@ export const WILD_BOAR = {
   shortName: 'Wild Pig',
   tag: 'Caution — Invasive Species',
   level: 'caution',
-  image: '/wildlife/Wild Boar/boar-hero.jpg',
-  heroVideo: '/wildlife/Wild Boar/boar-hero.mp4',
-  heroCredit: 'Neli St Ivanova / Wikimedia Commons · CC BY-SA 4.0 · Vitosha, Bulgaria',
-  heroVideoCredit: 'Video: Neli St Ivanova / Wikimedia Commons · CC BY-SA 4.0 · Vitosha, Bulgaria',
+  pawTrail: true,
+  pawTrailRgb: '176, 142, 108', // землисто-коричневые следы копыт
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-boar-left.png',
+    right: '/icons/wildlife/paw-print-boar-right.png',
+  },
+  image: '/wildlife/Wild Boar/boar-poster.jpg',
+  distanceImage: '/wildlife/Wild Boar/boar-distance.jpg', // карточка «How Close Is Too Close?» (фото от владельца сайта, автор не указан)
+  heroVideo: '/wildlife/Wild Boar/12587014_3840_2160_25fps.mp4',
   description:
     "Canada has no native pigs. Escaped Eurasian wild boar, feral domestic pigs, and their hybrids now roam the Prairies — the most destructive large mammal in the country. If you see one, keep your distance, don't hunt it, and report it.",
 
@@ -87,36 +99,42 @@ export const WILD_BOAR = {
     cards: [
       {
         title: 'Not Native To Canada',
+        image: '/wildlife/Wild Boar/boar-not-native.png',
         icon: 'AlertTriangle',
         description:
           'Wild pigs were brought in for farming and hunting. Escapees and their hybrids with domestic pigs adapted to the wild and are now established in Alberta, Saskatchewan, and Manitoba.',
       },
       {
         title: 'Built For Canadian Winters',
+        image: '/wildlife/Wild Boar/boar-winters.png',
         icon: 'Wind',
         description:
           'Wild pigs survive cold Canadian winters with thick, bristly coats. The largest pig handled in Saskatchewan weighed about 290 kg.',
       },
       {
         title: 'Populations Explode Fast',
+        image: '/wildlife/Wild Boar/boar-populations.png',
         icon: 'Users',
         description:
           'Females can breed in their first year and have two litters a year of 10-12 piglets, with at least half surviving. A few escapees can become hundreds in just a few years.',
       },
       {
         title: 'Live In Groups Called Sounders',
+        image: '/wildlife/Wild Boar/boar-sounders.png',
         icon: 'UsersThreeIcon',
         description:
           'Sows and piglets travel together in sounders. Striped piglets mean a protective mother is close by — the most dangerous situation to walk into.',
       },
       {
         title: 'Mostly Active At Night',
+        image: '/wildlife/Wild Boar/boar-night.png',
         icon: 'Moon',
         description:
           'Wild pigs hide in dense cover near water and farmland by day and forage after dark, which is why most are seen on trail cameras rather than in person.',
       },
       {
         title: 'Tear Up Land And Spread Disease',
+        image: '/wildlife/Wild Boar/boar-rooting-damage.png',
         icon: 'Skull',
         description:
           'Rooting destroys crops, native plants, and ground-nesting bird habitat. They can carry diseases that affect livestock, wildlife, and people, including E. coli and hepatitis E.',
@@ -256,9 +274,9 @@ export const WILD_BOAR = {
   ],
 
   gallery: [
-    { src: '/wildlife/Wild Boar/boar-sounder.jpg', credit: 'USDA APHIS · Public domain · Feral swine sounder' },
-    { src: '/wildlife/Wild Boar/boar-trailcam.jpg', credit: 'USDA APHIS · Public domain · Trail camera' },
-    { src: '/wildlife/Wild Boar/boar-rooting.jpg', credit: 'USDA APHIS · Public domain · Rooting damage' },
+    '/wildlife/Wild Boar/boar-gallery-1.jpg',
+    '/wildlife/Wild Boar/boar-gallery-2.jpg',
+    '/wildlife/Wild Boar/boar-gallery-3.jpg',
   ],
 };
 

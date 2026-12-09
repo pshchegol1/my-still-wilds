@@ -29,6 +29,11 @@
 //   общеизвестно, в тексте сформулировано осторожно.
 //
 // МЕДИА:
+// - Шапка сейчас — видео от пользователя 16750457_3840_2160_60fps.mp4
+//   (белый козёл пасётся в контровом свете среди кустарника и елей, ~6 с,
+//   3840x2160) и goat-poster.jpg — кадр из него (~1.9 с). Автор, лицензия,
+//   место съёмки и вид животного не проверены, подписи не заданы. Прежние
+//   файлы ниже оставлены на диске, не используются.
 // - goat-hero.mp4 — "YohoNationalpark-Oreamnos americanus-Schneeziege",
 //   Hedwig Storch, Wikimedia Commons, CC BY-SA 3.0 — дикий козёл на скале,
 //   Yoho NP, BC. ИСХОДНИК 720x576 (старое DV-видео) — сделала деинтерлейс и
@@ -36,7 +41,11 @@
 //   диких горных козлов не нашла.
 // - goat-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, самка с козлёнком у
 //   Radium Hot Springs, BC.
-// - Галерея:
+// - Галерея сейчас — три фото от пользователя (goat-gallery-1..3.jpg): козёл
+//   на заснеженной скале, козёл на каменистой вершине над долиной, козёл
+//   пасётся на камнях у озера. Автор, лицензия и место съёмки не проверены,
+//   подписей нет; по фону фото 2 и 3 могут быть сняты не в Канаде (США).
+//   Прежние файлы ниже оставлены на диске, не используются:
 //   * goat-radium.jpg — Charles J. Sharp, CC BY-SA 4.0, Radium, BC;
 //   * goat-kid.jpg — Charles J. Sharp, CC BY-SA 4.0, козлёнок, Radium, BC;
 //   * goat-meadow.jpg — Glacier NP (Монтана, США), NPS, public domain.
@@ -48,10 +57,14 @@ export const MOUNTAIN_GOAT = {
   shortName: 'Mountain Goat',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
-  image: '/wildlife/Mountain Goat/goat-hero.jpg',
-  heroVideo: '/wildlife/Mountain Goat/goat-hero.mp4',
-  heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Radium Hot Springs, BC',
-  heroVideoCredit: 'Video: Hedwig Storch / Wikimedia Commons · CC BY-SA 3.0 · Yoho NP, BC',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как у оленей)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-goat-left.png',
+    right: '/icons/wildlife/paw-print-goat-right.png',
+  },
+  image: '/wildlife/Mountain Goat/goat-poster.jpg',
+  heroVideo: '/wildlife/Mountain Goat/16750457_3840_2160_60fps.mp4',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The white climber of the Rockies and Coast Mountains, at home on cliffs where nothing can follow. About half of all mountain goats live in British Columbia. They are calm, but they crave salt — and goats that learn to seek it from hikers and highways can become bold and dangerous.",
@@ -83,36 +96,42 @@ export const MOUNTAIN_GOAT = {
     cards: [
       {
         title: 'Built For Sheer Rock',
+        image: '/wildlife/Mountain Goat/goat-rock.png',
         icon: 'ArrowDown',
         description:
           'Mountain goats live on steep cliffs and ledges where wolves, cougars, and bears struggle to follow — their main defence against predators.',
       },
       {
         title: 'Double Coat For -50°C',
+        image: '/wildlife/Mountain Goat/goat-coat.png',
         icon: 'Wind',
         description:
           'A thick woolly undercoat under guard hairs up to 20 cm long lets them survive winter storms at temperatures as low as -50°C.',
       },
       {
         title: 'Horns On Both Sexes',
+        image: '/wildlife/Mountain Goat/goat-horns.png',
         icon: 'ShieldCheck',
         description:
           'Males and females both grow short, sharp black horns made of keratin that keep growing their whole life.',
       },
       {
         title: 'Salt Seekers',
+        image: '/wildlife/Mountain Goat/goat-salt.png',
         icon: 'AlertTriangle',
         description:
           'Goats need minerals. In spring and summer some come down to lick salt from highway shoulders — and some learn to seek salt from hikers’ urine and sweaty gear.',
       },
       {
         title: 'Kids On The Cliffs',
+        image: '/wildlife/Mountain Goat/goat-kids.png',
         icon: 'Calendar',
         description:
           'Kids are usually born in late May or early June, most often one at a time, sometimes twins.',
       },
       {
         title: 'Not A True Goat',
+        image: '/wildlife/Mountain Goat/goat-antelope.png',
         icon: 'Compass',
         description:
           'Despite the name, the mountain goat belongs to its own genus — a North American relative of goat-antelopes, not of farm goats.',
@@ -225,9 +244,9 @@ export const MOUNTAIN_GOAT = {
   ],
 
   gallery: [
-    { src: '/wildlife/Mountain Goat/goat-radium.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Radium, BC' },
-    { src: '/wildlife/Mountain Goat/goat-kid.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Radium, BC' },
-    { src: '/wildlife/Mountain Goat/goat-meadow.jpg', credit: 'NPS · Public domain · Glacier NP, Montana' },
+    '/wildlife/Mountain Goat/goat-gallery-1.jpg',
+    '/wildlife/Mountain Goat/goat-gallery-2.jpg',
+    '/wildlife/Mountain Goat/goat-gallery-3.jpg',
   ],
 };
 

@@ -7,8 +7,8 @@ const EMBER = '242, 132, 66';
 const GOLD = '224, 184, 74';
 const FOREST = '56, 161, 105';
 
-const ORANGE_ICONS = new Set(['grizzly', 'cougar', 'coyote', 'massasauga']);
-const GOLD_ICONS = new Set(['wolf', 'orca', 'mule-deer', 'whooping-crane', 'elk', 'bison', 'bison-manitoba', 'moose', 'wolverine']);
+const ORANGE_ICONS = new Set(['grizzly', 'cougar', 'coyote', 'massasauga', 'rattlesnake', 'polar-bear']);
+const GOLD_ICONS = new Set(['wolf', 'orca', 'mule-deer', 'whooping-crane', 'elk', 'bison', 'bison-manitoba', 'moose', 'wolverine', 'horse']);
 const BY_LEVEL = { safe: FOREST, caution: GOLD, danger: EMBER };
 
 export function wildlifeTint(iconKey, level) {

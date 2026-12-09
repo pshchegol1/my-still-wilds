@@ -6,7 +6,7 @@ export const GROS_MORNE = {
   shortName: 'Gros Morne',
   province: 'Newfoundland and Labrador',
   tag: 'UNESCO World Heritage · Est. 1973',
-  heroImage: '/parks/gros-morne.jpg',
+  heroImage: '/nl/parks/gros-morne.jpg',
   description:
     "Where the ocean meets ancient mountains — Gros Morne is a geological wonder that helped reshape our understanding of plate tectonics. Towering fjord-like lakes, dramatic coastal cliffs, and some of the Earth's oldest exposed rock.",
 
@@ -44,7 +44,7 @@ export const GROS_MORNE = {
   attractions: [
     {
       name: 'Western Brook Pond',
-      image: '/nl/parks/gros-morne.png',
+      icon: '🚤',
       tag: 'Iconic',
       tagLevel: 'blue',
       meta: 'Landlocked fjord · 2-hour boat tour · Waterfalls from 2,000 ft',
@@ -946,7 +946,7 @@ export const GROS_MORNE = {
   ],
 
   gallery: [
-    '/parks/gros-morne.jpg',
+    '/nl/parks/gros-morne.jpg',
     '/nl/parks/gros-morne.png',
   ],
 };

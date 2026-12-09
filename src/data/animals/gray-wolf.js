@@ -9,6 +9,13 @@ export const GRAY_WOLF = {
   shortNamePlural: 'Wolves',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  // следы волка вместо медвежьих (рисунок пользователя)
+  pawTrail: true,
+  pawTrailRgb: '240, 200, 60', // жёлтые следы
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-wolf-left.png',
+    right: '/icons/wildlife/paw-print-wolf-right.png',
+  },
   image: '/wildlife/grey-wolf.jpg',
   heroVideo: '/wildlife/Gray Wolf/16871503-uhd_3840_2160_30fps.mp4',
   distanceIcon: '/icons/wildlife/wolf.png',

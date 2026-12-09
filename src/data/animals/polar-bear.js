@@ -54,6 +54,9 @@ export const POLAR_BEAR = {
   tag: 'Most Dangerous Animal',
   level: 'danger',
   image: '/wildlife/Polar Bear/polar-bear-hero.jpg',
+  distanceImage: '/wildlife/Polar Bear/polar-bear-distance.jpg',
+  pawTrail: true,
+  pawTrailRgb: '96, 170, 255', // синие следы (по умолчанию — тёплые, как у гризли)
   heroVideo: '/wildlife/Polar Bear/polar bear.mp4',
   heroCredit: 'Photo: Rituraj Phukan / Wikimedia Commons · CC BY 4.0 · Churchill, Manitoba',
   starryBackground: true,

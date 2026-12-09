@@ -1,8 +1,8 @@
 // Grasslands National Park — данные страницы /park/grasslands
 //
-// Фото: по просьбе — снимок с карточки (/sk/parks/grasslands.png): бизоны
-// лежат в сухой прерии — похоже на стадо Grasslands (по виду, точное место
-// не подтверждено). По краям снимка — белые пятна-артефакты. Галереи нет.
+// Фото: снимок пользователя (/sk/parks/grasslands.jpg) — луговые собачки
+// у норы в сухой прерии; точное место не подтверждено.
+// Галереи нет.
 //
 // ИСТОЧНИКИ И ВЕРИФИКАЦИЯ:
 // - Parks Canada, Grasslands (главная): юг Саскачевана; окаменелости
@@ -37,7 +37,7 @@
 // - НЕ использовано: точная дистанция до бизонов в метрах (не найдена),
 //   «самое тёмное небо в Канаде».
 
-const IMAGE = '/sk/parks/grasslands.png';
+const IMAGE = '/sk/parks/grasslands.jpg';
 
 export const GRASSLANDS = {
   slug: 'grasslands',
@@ -92,42 +92,524 @@ export const GRASSLANDS = {
       icon: '🐿️',
       tag: 'Only In Canada',
       tagLevel: 'gold',
-      meta: 'The only black-tailed prairie dog colonies in Canada live in and around the park — watch them pop up from their burrows.',
+      meta: 'About 25 colonies in and around the West Block · Top Dogtown Trail · Pets not allowed',
+      details: {
+        "lead": "Parks Canada says Grasslands and the neighbouring land are the only place in Canada where black-tailed prairie dogs live in the wild. There are some 25 colonies in and around the park.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Top Dogtown Trail",
+                "text": "A 750 m hard-surfaced loop of about 20 minutes, easy, from Ecotour pull-off #2."
+              },
+              {
+                "title": "Telescopes",
+                "text": "Viewing telescopes stand at Stop 2 and Stop 7 on the Ecotour road."
+              },
+              {
+                "title": "Burrowing owls",
+                "text": "Look for endangered burrowing owls at dawn and dusk from the Ecotour road within the towns."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Go early",
+                "text": "Prairie dogs are active by day and forage in the first two hours after sunrise."
+              },
+              {
+                "title": "No pets",
+                "text": "All prairie dog towns are closed to household pets, in an order from May 20, 2026 that lasts until further notice. Dogs elsewhere must be on a leash."
+              },
+              {
+                "title": "Owl rules",
+                "text": "Stay on designated roads and trails, keep at least 100 m from burrowing owls and limit viewing to 15 minutes per colony."
+              },
+              {
+                "title": "Plague risk",
+                "text": "Fleas on prairie dog colonies could spread sylvatic plague, which was first recorded in the park in 2010."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Colonies",
+            "text": "Colonies range from 0.55 to 171.56 hectares. Parks Canada roughly estimates 17,000 to 23,000 animals, after a decline between 2007 and 2013. The first colony was found six miles north of Val Marie in 1927."
+          },
+          {
+            "label": "Wording",
+            "text": "The wildlife index says “the only remaining black-tailed prairie dog colonies in Canada”, and the species page says the only place in Canada where they live in the wild."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here name no individual colonies, give no viewing distance for prairie dogs and no no-feeding rule specific to them. Whether they are visible in winter is not stated."
+          },
+          {
+            "label": "Winter",
+            "text": "The park is open year-round, but the Visitor Centre in Val Marie and the Rock Creek reception are closed from mid-October to April 30, and front-country camping is closed. The Frenchman Valley and Rock Creek day-use areas stay open."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: black-tailed prairie dog",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/nature/faune-wildlife/Chien_de_prairie-prairie_dog"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Ecotour Scenic Drive',
       icon: '🚗',
       tag: 'West Block',
       tagLevel: 'blue',
-      meta: 'A self-guided drive through the West Block’s landscapes, history, and conservation stories.',
+      meta: '20 km self-guided drive through the Frenchman River Valley · 1–3 hours · Fuel up first',
+      details: {
+        "lead": "The Ecotour is a 20 km self-guided driving tour through the Frenchman River Valley in the West Block. Parks Canada gives 1 to 3 hours, and says it usually takes about 2.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Numbered pull-offs",
+                "text": "Information panels line the road. Trailheads sit at pull-off #2 (Top Dogtown), #3 (Timbergulch) and #6 (Larson)."
+              },
+              {
+                "title": "Wildlife on the way",
+                "text": "Prairie dog colonies and bison country border the road, with telescopes at Stop 2 and Stop 7."
+              },
+              {
+                "title": "Day-use areas",
+                "text": "Picnic day-use areas lie along the route."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "80 km round trip",
+                "text": "The drive is about 80 km round trip to Val Marie, so fill the tank first. Parks Canada says services are limited."
+              },
+              {
+                "title": "Roads when wet",
+                "text": "Roads in the park can become impassable when wet."
+              },
+              {
+                "title": "Stay on the road",
+                "text": "Vehicles must stay on public roads and designated pull-offs."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, also when hiking, cycling or with pets. In a vehicle, stay inside, drive slowly and do not honk."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Brochure",
+            "text": "Pick up the self-guided brochure from the Visitor Centre, which is closed until April 30. Fees can be paid at the Ecotour North Entrance kiosk."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no road surface, no season dates for the drive, no RV or trailer advice and no road-closure notice. Cell service in the park is limited."
+          },
+          {
+            "label": "Snakes",
+            "text": "Prairie rattlesnakes live here. Parks Canada recommends sturdy ankle-high footwear and snake gaiters, and insect repellent with DEET."
+          },
+          {
+            "title": "Bring water",
+            "text": "Parks Canada says to bring at least 4 litres per person per day, because surface water is too salty to drink."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Ecotour Scenic Drive",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/ecocircuit-ecotour"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: '70 Mile Butte',
       icon: '⛰️',
       tag: 'Sunset Hike',
       tagLevel: 'danger',
-      meta: 'A favourite West Block hike to a high butte above the open prairie — popular at sunset.',
+      meta: '2 km loop · 1–2 hours · Difficult · Switchbacks with views of the Frenchman River Valley',
+      details: {
+        "lead": "Parks Canada rates 70 Mile Butte difficult: a well-graded 2 km loop with short steep sections and switchbacks, and breath-taking views of the Frenchman River Valley.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Valley views",
+                "text": "Breath-taking views of the Frenchman River Valley."
+              },
+              {
+                "title": "Interpretive panels",
+                "text": "Panels along the way explain the landscape."
+              },
+              {
+                "title": "Longer trails",
+                "text": "The Bearpaw Sea Trail (10 km one way, difficult) branches from it."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Mud after rain",
+                "text": "The trail becomes quite muddy after rain, so let it dry before using it."
+              },
+              {
+                "title": "Stay on the trail",
+                "text": "The December 3, 2026 conditions note says to stay on designated trails and viewpoints."
+              },
+              {
+                "title": "Bring water",
+                "text": "Parks Canada says to bring at least 4 litres per person per day, because surface water is too salty to drink."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, also when hiking, cycling or with pets. In a vehicle, stay inside, drive slowly and do not honk."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Trailhead",
+            "text": "The trail branches from the Eagle Butte Trail, which starts from a gate at the parking area. A self-serve fee kiosk is at 70 Mile Butte."
+          },
+          {
+            "label": "Conflict",
+            "text": "Parks Canada gives 2 km on both its trail page and hiking list. The “about 4.2 km” on this site came from a third-party source and was not confirmed."
+          },
+          {
+            "label": "Not found",
+            "text": "The page gives no elevation gain and no safe-distance guidance for this trail beyond the general rules."
+          },
+          {
+            "label": "Winter",
+            "text": "The park is open year-round, but the Visitor Centre in Val Marie and the Rock Creek reception are closed from mid-October to April 30, and front-country camping is closed. The Frenchman Valley and Rock Creek day-use areas stay open."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: 70 Mile Butte Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/70_mile"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Badlands Parkway',
       icon: '🏜️',
       tag: 'East Block',
       tagLevel: 'olive',
-      meta: 'An 11 km scenic drive along the rim of the East Block badlands.',
+      meta: '11 km single-lane paved road · 20 pull-offs · Open May 1 to October 31',
+      status: {label:'Closed to vehicles',level:'closed',until:'2027-05-01'},
+      details: {
+        "lead": "The Badlands Parkway in the East Block is an 11 km single-lane paved road designed for two-way traffic, with 20 pull-offs and six viewpoints over the badlands.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Six viewpoints",
+                "text": "Twenty pull-offs and six unique viewpoints look out over the badlands."
+              },
+              {
+                "title": "Dawn and dusk wildlife",
+                "text": "Watch for wildlife at dawn and dusk. Snakes and lizards may bask on the road."
+              },
+              {
+                "title": "Camp nearby",
+                "text": "The parkway is for daytime visits only. Camp at Rock Creek Campground or in the backcountry."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Trailers",
+                "text": "Park trailers at the designated trailer parking before driving the parkway."
+              },
+              {
+                "title": "Stay on the road",
+                "text": "Staying on the road avoids getting stuck or starting a wildfire from hot exhaust."
+              },
+              {
+                "title": "Weather",
+                "text": "Be prepared for strong wind and rain, and travel at the speed limit or less."
+              },
+              {
+                "title": "Washrooms",
+                "text": "Washrooms are at Rock Creek, nearby."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Winter",
+            "text": "The parkway is closed to vehicles from November 1, but stays open to foot traffic. It is not snow-cleared. The badge date uses the May 1 opening of 2026 as an estimate for 2027."
+          },
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no speed limit figure, no fuel details and no cell-coverage information for the parkway."
+          },
+          {
+            "title": "Bring water",
+            "text": "Parks Canada says to bring at least 4 litres per person per day, because surface water is too salty to drink."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Badlands Parkway",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/badlands"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Dark-Sky Preserve',
       icon: '🌌',
       tag: 'Stargazing',
       tagLevel: 'purple',
-      meta: 'Designated in 2009 — the Milky Way stretches from horizon to horizon over the open prairie.',
+      meta: 'Parks Canada Dark Sky Preserve · Frenchman Valley Campground · Beyond the Big Dipper program',
+      status: {label:'Campgrounds closed',level:'caution',until:'2027-05-01'},
+      details: {
+        "lead": "Parks Canada says the park received the designation of a Dark Sky Preserve and calls it one of the largest and darkest in Canada, and one of the best places to observe deep sky objects.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Frenchman Valley",
+                "text": "The astronomy page names the Frenchman Valley Campground as a night-viewing location in the preserve."
+              },
+              {
+                "title": "Beyond the Big Dipper",
+                "text": "A program where experienced astronomers set up their telescopes. Parks Canada lists no dates."
+              },
+              {
+                "title": "Open sky",
+                "text": "Parks Canada calls the preserve one of the best places to observe deep sky objects."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Camping closed in winter",
+                "text": "Front-country camping is closed. The Frenchman Valley Day Use Area (Coulee Centre, vault toilet) stays open."
+              },
+              {
+                "title": "2027 reservations",
+                "text": "The 2027 reservation launch is Friday, January 29 at 8 a.m. CT, at reservation.pc.gc.ca or 1-877-737-3783."
+              },
+              {
+                "title": "Prairie fire",
+                "text": "If you see smoke, report it to 911 immediately."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no designation year (this site shows 2009), do not name the Royal Astronomical Society of Canada, and list no dates for dark-sky events. The events calendar was not read."
+          },
+          {
+            "label": "Winter",
+            "text": "The park is open year-round, but the Visitor Centre in Val Marie and the Rock Creek reception are closed from mid-October to April 30, and front-country camping is closed. The Frenchman Valley and Rock Creek day-use areas stay open."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: astronomy",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/astronomie-astronomy"
+        },
+        "checked": "December 2026"
+      },
     },
     {
       name: 'Tipi Rings & Fossils',
       icon: '🦕',
       tag: 'Deep History',
       tagLevel: 'safe',
-      meta: 'Dinosaur fossils, the mass-extinction boundary, tipi rings, and bison drive lanes — look, but leave everything in place.',
+      meta: 'Over 20,000 tipi rings · Bison drive lanes · Fossil Fever dig program',
+      details: {
+        "lead": "Parks Canada lists dinosaur fossils, the mass extinction boundary, hearth sites, tipi rings, bison drive lanes and cellar depressions set among the living prairie. It calls the park one of the largest concentrations of undisturbed precontact cultural resources in Canada.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Over 20,000 tipi rings",
+                "text": "Parks Canada says more than 20,000 tipi rings have been found in the park."
+              },
+              {
+                "title": "Long Indigenous history",
+                "text": "Habitation dates back 10,000 years. The A’aninin, Nakoda, Nehiyawak, Niitsitapi, Dakota and Lakota are named, and Métis presence is shown in the Pinto Horse Buttes."
+              },
+              {
+                "title": "Sitting Bull",
+                "text": "After the Battle of Little Big Horn, Sitting Bull and 4,000 Lakota Sioux sought sanctuary here."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Fossil Fever",
+                "text": "A five-day event where small groups join paleontologists from the Royal Saskatchewan Museum on a day’s dig. Parks Canada lists no dates."
+              },
+              {
+                "title": "Guided programs",
+                "text": "Guided hikes with interpreters cover paleontology and history. Programs are delivered in English."
+              },
+              {
+                "title": "Look, don’t touch",
+                "text": "Parks Canada’s pages read here state no rule on touching or removing fossils or artifacts, so leave everything where you find it."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s pages read here give no explanation of the mass extinction boundary, no cellar locations, no Killdeer Badlands fossil history (the 1874 dinosaur find is not stated) and no site directions."
+          },
+          {
+            "label": "History",
+            "text": "A 1965 study picked the Killdeer Badlands and Frenchman River area as most suitable. An agreement was signed on June 19, 1981, and the park was proclaimed on February 19, 2001."
+          },
+          {
+            "label": "Winter",
+            "text": "The park is open year-round, but the Visitor Centre in Val Marie and the Rock Creek reception are closed from mid-October to April 30, and front-country camping is closed. The Frenchman Valley and Rock Creek day-use areas stay open."
+          },
+          {
+            "label": "Fire ban",
+            "text": "A fire ban has been in effect since July 30, 2026 across both blocks until further notice. It bans all open fires, with narrow exceptions for propane fire pits, stoves and lanterns at designated campsites and cooking shelters."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. During the winter closure you can pay by phone or at self-serve kiosks at 70 Mile Butte, the Ecotour North Entrance, the Frenchman Valley Coulee Centre and Rock Creek. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257 (winter questions Monday to Friday), Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca. P.O. Box 150, Val Marie SK S0N 2T0."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. West Block RCMP in Ponteix 306-625-6400; East Block RCMP in Assiniboia 306-642-7110."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: culture and history",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/culture"
+        },
+        "checked": "December 2026"
+      },
     },
   ],
 
@@ -182,17 +664,644 @@ export const GRASSLANDS = {
 
   trailsNote: {
     title: 'Bring All Your Water',
-    text: 'All surface water in the park — ponds, creeks, and rivers — is generally salty and unfit to drink. Carry plenty of your own. This is a prairie wilderness with few services: watch for bison, rattlesnakes, wildfires, and storms.',
+    text: 'Parks Canada does not rank its trails by popularity, so this list starts with the short West Block walks, then the longer prairie, coulee and badlands routes. Surface water is too salty to drink, so carry at least 4 litres per person per day. Keep 100 m from bison, listen for rattlesnakes and check trail and road conditions with park staff. Shorter trails not listed here: Riverwalk (3 km), Larson (1.5 km), Rock Creek (1 km), Creek to Peak (1.5 km). Longer ones: Broken Hills (11 km), Bearpaw Sea (10 km), and the very difficult Otter Basin Route (15 km).',
   },
 
   trailsUrl: 'https://www.parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking',
   trailsLinkLabel: 'Hiking On Parks Canada',
   trails: [
-    { name: '70 Mile Butte', length: '~4.2 km', area: 'West Block', difficulty: 'Easy' },
-    { name: 'Two Trees', length: '~3.9 km', area: 'West Block', difficulty: 'Easy' },
-    { name: 'Badlands Parkway', length: '11 km drive', area: 'East Block', difficulty: 'Scenic drive', level: 'blue' },
-    { name: 'Valley of 1000 Devils', length: '~11–12 km', area: 'East Block', difficulty: 'Hard' },
-    { name: 'Backcountry', length: 'Your own route', area: 'Both blocks', difficulty: 'Experienced', level: 'caution' },
+    {
+      "name": "Eagle Butte Trail",
+      "length": "2 km loop",
+      "time": "1 hour",
+      "area": "West Block",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "A well-graded, surfaced trail that climbs gently around Eagle Butte, suitable for all levels. Parks Canada recommends it for wildflowers and soaring birds of prey.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Wildflowers",
+                "text": "May to early July is peak season for flower blooms."
+              },
+              {
+                "title": "Birds of prey",
+                "text": "A good place to watch soaring raptors."
+              },
+              {
+                "title": "Interpretive panels",
+                "text": "Panels describe prairie vegetation, human history and the geology."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Trailhead",
+                "text": "A gate at the parking area. The 70 Mile Butte Trail branches from this trail."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, the length of a football field. Take extra care in May and June when cows guard newborn calves, and in July and August during breeding season."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page gives no directions to the parking area, no season or closure details, and no bike rules. The page was last modified in September 2023."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Eagle Butte Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/eagle"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "70 Mile Butte Trail",
+      "length": "2 km loop",
+      "time": "1–2 hours",
+      "area": "West Block",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "Breath-taking views of the Frenchman River Valley for a smaller time commitment. Well-graded with short, steep sections and switchbacks: challenging but worth the effort.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Valley views",
+                "text": "Views over the Frenchman River Valley."
+              },
+              {
+                "title": "Longer trails",
+                "text": "The 10 km Bearpaw Sea Trail branches from it."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Mud after rain",
+                "text": "The trail becomes quite muddy after rain, so allow time for it to dry before using it."
+              },
+              {
+                "title": "Trailhead",
+                "text": "It branches from the Eagle Butte Trail."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, the length of a football field. Take extra care in May and June when cows guard newborn calves, and in July and August during breeding season."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page gives no directions, season or closure details. The page was last modified in September 2023."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: 70 Mile Butte Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/70_mile"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Top Dogtown Trail",
+      "length": "750 m loop",
+      "time": "20 minutes",
+      "area": "West Block",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "A short loop from Ecotour pull-off #2 into a black-tailed prairie dog colony. Parks Canada lists it as easy and about 20 minutes.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Prairie dog colony",
+                "text": "Parks Canada calls Grasslands the only place in Canada where black-tailed prairie dogs live in the wild."
+              },
+              {
+                "title": "Viewing scope",
+                "text": "A telescope stands at Ecotour Stop 2."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "No pets",
+                "text": "All prairie dog towns are closed to household pets in an order from May 20, 2026 that lasts until further notice."
+              },
+              {
+                "title": "Stay on the trail",
+                "text": "Stay on designated trails and viewpoints, as the conditions page says."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page itself was not read, only the hiking list. It gave the trailhead, length, time and difficulty."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: prairie dog wildlife page",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/nature/faune-wildlife/Chien_de_prairie-prairie_dog"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Two Trees Trail",
+      "length": "4 km loop",
+      "time": "1–2 hours",
+      "area": "West Block",
+      "difficulty": "Moderate",
+      "level": "caution",
+      "details": {
+        "lead": "An introduction to prairie grasslands for visitors short on time. Look for cultural features at your feet and songbirds such as Sprague’s pipits overhead.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Sprague’s pipits",
+                "text": "Parks Canada suggests keeping an eye skyward for songbirds such as Sprague’s pipits."
+              },
+              {
+                "title": "Viewing scope",
+                "text": "A scope at the end looks far beyond the trail, toward Three Sisters on the horizon."
+              },
+              {
+                "title": "Cultural features",
+                "text": "Seek out cultural features at your feet."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Trailhead",
+                "text": "Two Trees Day Use Area. The Riverwalk Trail starts from the same place."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, the length of a football field. Take extra care in May and June when cows guard newborn calves, and in July and August during breeding season."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Conflict",
+            "text": "Parks Canada gives 4 km on both its list and trail page. The “~3.9 km” previously shown on this site was not confirmed."
+          },
+          {
+            "label": "Not found",
+            "text": "The trail page gives no directions, season or closure details. The page was last modified in November 2022."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Two Trees Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/deux_arbres-two_trees"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Three Sisters Trail",
+      "length": "8 km return",
+      "time": "2–3 hours",
+      "area": "West Block",
+      "difficulty": "Moderate",
+      "level": "caution",
+      "details": {
+        "lead": "An old vehicle trail through open grassland to the Saskatchewan Natural History monument, which marks the start of the first black-tailed prairie dog sanctuary in Canada.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Prairie dog monument",
+                "text": "The colony still surrounds the monument."
+              },
+              {
+                "title": "River valley view",
+                "text": "A view of the river valley comes before the monument."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Trailhead",
+                "text": "Access is from the Rosefield Grid."
+              },
+              {
+                "title": "No pets",
+                "text": "Pets are not permitted on prairie dog colonies."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, the length of a football field. Take extra care in May and June when cows guard newborn calves, and in July and August during breeding season."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page gives no directions to the Rosefield Grid, no season or closure details and no bike rules. The page was last modified in October 2023."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Three Sisters Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/trois_soeurs-_three_sisters"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Timbergulch Trail",
+      "length": "15 km loop",
+      "time": "5–6 hours",
+      "area": "West Block",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "One of the most challenging trails in the park. It crosses three prominent coulee bottoms where bison tend to linger. Be prepared for exposure, wind, unstable footing and “feeling small” in a big landscape.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Bison country",
+                "text": "The coulee bottoms are inviting habitat for bison."
+              },
+              {
+                "title": "Big landscape",
+                "text": "Open grassland and wind, with no shelter along the way."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Markers knocked down",
+                "text": "Bison occasionally scratch on the trail markers and knock them down. Watch your surroundings and use your orienteering skills."
+              },
+              {
+                "title": "Trailhead",
+                "text": "Ecotour pull-off #3."
+              },
+              {
+                "title": "Bison: 100 m",
+                "text": "Keep at least 100 m from bison, the length of a football field. Take extra care in May and June when cows guard newborn calves, and in July and August during breeding season."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page gives no directions or season details. The page was last modified in October 2023."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Timbergulch Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/timbergulch"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Valley of 1000 Devils Trail",
+      "length": "10 km return",
+      "time": "3–4 hours",
+      "area": "East Block",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "A trail through coulees and upland mixed grass prairie, across the basin of Hellfire Creek and on to the gateway of the badlands, with clay buttes, steep-sided drainages and a photo spot.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Badlands gateway",
+                "text": "Explore clay buttes and steep-sided drainages at the end."
+              },
+              {
+                "title": "Hellfire Creek",
+                "text": "The trail crosses the creek basin before the badlands."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Heat in the badlands",
+                "text": "Clay soils absorb heat and there are no cooling winds. Plan to hike in the early morning or early evening and be ready for extreme heat."
+              },
+              {
+                "title": "Red Buttes",
+                "text": "The Red Buttes Trail continues northwest from this trail."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Conflict",
+            "text": "The list gives the trailhead as northwest off Rock Creek Trail, while the trail page says west across the Rock Creek bridge. The page was last modified in August 2025."
+          },
+          {
+            "label": "Not found",
+            "text": "The trail page gives no season or closure details."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Valley of 1000 Devils Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/dvls"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Red Buttes Trail",
+      "length": "16 km return",
+      "time": "5–7 hours",
+      "area": "East Block",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "A long route to buttes turned red by oxidized iron carbonate, through challenging creek bottoms and past cattle fence lines. Parks Canada says the destination view is ample reward.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Red buttes",
+                "text": "The buttes are turned red by oxidized iron carbonate activity."
+              },
+              {
+                "title": "Creek bottoms",
+                "text": "The route crosses challenging creek bottoms."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Cattle and gates",
+                "text": "You may see cattle grazing in this area. Be mindful of gates and fences."
+              },
+              {
+                "title": "Trailhead",
+                "text": "Northwest off the Valley of 1000 Devils Trail."
+              },
+              {
+                "title": "Rattlesnakes",
+                "text": "Do not wear headphones so you can hear a rattle. Wear ankle-covering boots and long, loose pants."
+              },
+              {
+                "title": "Bring water",
+                "text": "Bring at least 4 litres per person per day. Surface water is too salty to drink. Potable water is at the Frenchman Valley and Rock Creek campgrounds."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The trail page gives no season or closure details and no bike rules. The page was last modified in February 2024."
+          },
+          {
+            "label": "Conditions",
+            "text": "The trail conditions page (comment dated December 3, 2026) lists variable winter conditions and says to stay on designated trails and viewpoints. It shows no trail closures. A fire ban has been in effect since July 30, 2026 until further notice."
+          },
+          {
+            "label": "Admission",
+            "text": "Daily admission: adult $7.25, senior $6.25, family or group $15.00, youth 17 and under free. The fee page is dated June 2025 and does not label its prices by year."
+          },
+          {
+            "label": "Contact",
+            "text": "Visitor Centre in Val Marie 1-877-345-2257, Rock Creek Campground Reception 1-306-750-0937, infopnprairies-grasslandsnpinfo@pc.gc.ca."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 (cell coverage is limited) or Parks Canada Dispatch at 1-877-852-3100. If you see smoke, report it to 911 immediately."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Red Buttes Trail",
+          "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/buttes_rouges-red_buttes"
+        },
+        "checked": "December 2026"
+      }
+    }
   ],
 
   gettingThere: [

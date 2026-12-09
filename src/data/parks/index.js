@@ -24,6 +24,10 @@ import { FUNDY } from './fundy.js';
 import { CAPE_BRETON_HIGHLANDS } from './cape-breton-highlands.js';
 import { KEJIMKUJIK } from './kejimkujik.js';
 import { TERRA_NOVA } from './terra-nova.js';
+import { MEALY_MOUNTAINS } from './mealy-mountains.js';
+import { ROUGE } from './rouge.js';
+import { PITUAMKEK } from './pituamkek.js';
+import { SABLE_ISLAND } from './sable-island.js';
 import { PRINCE_ALBERT } from './prince-albert.js';
 import { GRASSLANDS } from './grasslands.js';
 import { RIDING_MOUNTAIN } from './riding-mountain.js';
@@ -40,6 +44,9 @@ import { SIRMILIK } from './sirmilik.js';
 import { QUTTINIRPAAQ } from './quttinirpaaq.js';
 import { TORNGAT_MOUNTAINS } from './torngat-mountains.js';
 import { NAATSIHCHOH } from './naatsihchoh.js';
+import { QAUSUITTUQ } from './qausuittuq.js';
+import { UKKUSIKSALIK } from './ukkusiksalik.js';
+import { THAIDENE_NENE } from './thaidene-nene.js';
 
 const PARKS = {
   banff: BANFF,
@@ -68,6 +75,10 @@ const PARKS = {
   'cape-breton-highlands': CAPE_BRETON_HIGHLANDS,
   'kejimkujik': KEJIMKUJIK,
   'terra-nova': TERRA_NOVA,
+  'mealy-mountains': MEALY_MOUNTAINS,
+  'rouge': ROUGE,
+  'pituamkek': PITUAMKEK,
+  'sable-island': SABLE_ISLAND,
   'prince-albert': PRINCE_ALBERT,
   'grasslands': GRASSLANDS,
   'riding-mountain': RIDING_MOUNTAIN,
@@ -84,6 +95,9 @@ const PARKS = {
   'quttinirpaaq': QUTTINIRPAAQ,
   'torngat-mountains': TORNGAT_MOUNTAINS,
   'naatsihchoh': NAATSIHCHOH,
+  'qausuittuq': QAUSUITTUQ,
+  'ukkusiksalik': UKKUSIKSALIK,
+  'thaidene-nene': THAIDENE_NENE,
 };
 
 export function getParkDetail(slug) {

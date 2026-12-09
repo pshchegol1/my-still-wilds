@@ -1,4 +1,6 @@
 import SiteFooter from '../components/SiteFooter';
+import PawTrail from '../components/PawTrail';
+import { neverFeedIconSrc } from '../data/neverFeedIcons';
 import TwinkleStars from '../components/TwinkleStars';
 import SectionTag from '../components/SectionTag';
 import SiteNav from '../components/SiteNav';
@@ -224,13 +226,16 @@ export default function AnimalPage({ animal }) {
 
   return (
     <div
-      className="animal-page min-h-screen bg-sw-bg text-sw-text selection:bg-white/20 selection:text-white"
+      className={`animal-page min-h-screen bg-sw-bg text-sw-text selection:bg-white/20 selection:text-white${animal.pawTrail ? ' isolate' : ''}`}
       style={{ '--accent': risk.text }}
     >
       {/* Мерцающие звёзды на всю страницу (опционально) — видео/фото в
           шапке остаются поверх как обычно, звёзды видны в секциях ниже,
           где раньше был просто сплошной тёмный фон. Первый child в DOM,
           без z-index — значит рисуется под всем, что идёт дальше. */}
+      {/* Следы лап (опционально, animal.pawTrail): слой под содержимым, корень изолирован */}
+      {animal.pawTrail && <PawTrail rgb={animal.pawTrailRgb} prints={animal.pawTrailPrints} peak={animal.pawTrailPeak} />}
+
       {animal.starryBackground && (
         <div className="pointer-events-none fixed inset-0 overflow-hidden">
           <TwinkleStars stars={PAGE_STARS} kinds={PAGE_STAR_KINDS} />
@@ -321,7 +326,7 @@ export default function AnimalPage({ animal }) {
       {/* Плавающая панель Quick Facts — наполовину поверх видео */}
       <div className="pointer-events-none relative z-10 mx-auto mt-6 max-w-[1180px] px-6 md:-mt-64">
         <div
-          className="glass glass--sm pointer-events-auto ml-auto w-full max-w-md space-y-5 rounded-2xl p-6 shadow-[0_20px_60px_rgba(0,0,0,0.55)] md:max-w-lg md:p-7"
+          className="glass glass--sm pointer-events-auto ml-auto w-full max-w-md space-y-4 rounded-2xl p-5 shadow-[0_20px_60px_rgba(0,0,0,0.55)]"
           style={{
             ...(factsAccent.rgb ? { '--glass-tint': factsAccent.rgb } : null),
             // Сдвигает панель правее за счёт отрицательного margin —
@@ -331,12 +336,12 @@ export default function AnimalPage({ animal }) {
           }}
         >
           <p className="type-tag text-[12px] tracking-[0.14em] text-gray-400">Quick Facts</p>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3">
             {animal.quickFacts.map((fact) => (
-              <div key={fact.label} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
+              <div key={fact.label} className="rounded-lg border border-white/10 bg-white/[0.03] p-3">
                 <p className="type-tag text-[12px] tracking-[0.1em] text-gray-500">{fact.label}</p>
                 <p
-                  className="type-stat mt-1.5 text-base text-white"
+                  className="type-stat mt-1 text-sm text-white"
                   style={fact.label === 'Speed' ? { color: factsAccent.text } : undefined}
                 >
                   {fact.value}
@@ -345,7 +350,7 @@ export default function AnimalPage({ animal }) {
             ))}
           </div>
           <div
-            className="flex items-start gap-2.5 rounded-xl border px-4 py-3 text-xs leading-relaxed"
+            className="flex items-start gap-2.5 rounded-lg border px-3 py-2.5 text-xs leading-relaxed"
             style={{ color: factsAccent.text, borderColor: factsAccent.border, background: factsAccent.bg }}
           >
             <AlertTriangle className="h-4 w-4 shrink-0" />
@@ -382,7 +387,14 @@ export default function AnimalPage({ animal }) {
                 {animal.behaviorSection.cards.map((card) => {
                   const Icon = RULE_ITEM_ICONS[card.icon] ?? Users;
                   return (
-                    <div key={card.title} className="glass glass--sm rounded-2xl p-6 text-center" style={{ '--glass-tint': '72, 140, 220' }}>
+                    <div
+                      key={card.title}
+                      className="glass glass--sm rounded-2xl p-6 text-center"
+                      style={{
+                        '--glass-tint': animal.behaviorSection.cardTint ?? '72, 140, 220',
+                        ...(animal.behaviorSection.cardBorder ? { borderColor: animal.behaviorSection.cardBorder } : null),
+                      }}
+                    >
                       <span
                         className="mx-auto mb-4 flex h-36 w-36 items-center justify-center"
                         style={{ color: animal.behaviorSection.accent }}
@@ -428,6 +440,22 @@ export default function AnimalPage({ animal }) {
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                 {animal.hazardSection.tips.map((tip) => (
                   <div key={tip.title} className="glass glass--sm rounded-2xl p-5 text-center">
+                    {tip.image && (
+                      <img
+                        src={tip.image}
+                        alt=""
+                        loading="lazy"
+                        className="mx-auto mb-3 block h-14 w-20 object-contain"
+                        style={tip.imageWidth ? { width: tip.imageWidth } : undefined}
+                      />
+                    )}
+                    {tip.iconSrc && (
+                      <span
+                        className="icon-mask mx-auto mb-3 block h-10 w-10"
+                        style={{ '--icon-src': `url("${tip.iconSrc}")`, color: risk.text }}
+                        aria-hidden="true"
+                      />
+                    )}
                     <p className="type-stat text-sm text-white">{tip.title}</p>
                     <p className="mt-2 text-xs leading-relaxed text-gray-500">{tip.text}</p>
                   </div>
@@ -465,7 +493,13 @@ export default function AnimalPage({ animal }) {
                           слева направо в тон карточки, чтобы строки читались поверх. */}
                       <div
                         className="pointer-events-none absolute inset-y-0 flex w-[60%] items-center justify-center py-8"
-                        style={{ right: side.imageOffset ?? '4%' }}
+                        style={{
+                          right: side.imageOffset ?? '4%',
+                          transform:
+                            [side.imageDrop && `translateY(${side.imageDrop})`, side.imageScale && `scale(${side.imageScale})`]
+                              .filter(Boolean)
+                              .join(' ') || undefined,
+                        }}
                       >
                         <img loading="lazy"
                           src={side.image}
@@ -473,7 +507,10 @@ export default function AnimalPage({ animal }) {
                           className="h-full w-full object-cover object-center opacity-95"
                         />
                       </div>
-                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b1424] via-[#0b1424]/60 to-transparent" />
+                      <div
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b1424] via-[#0b1424]/60 to-transparent"
+                        style={side.overlayOpacity != null ? { opacity: side.overlayOpacity } : undefined}
+                      />
 
                       <div className="relative z-10">
                         <p className="type-stat mb-4 text-lg text-white">{side.name}</p>
@@ -534,7 +571,7 @@ export default function AnimalPage({ animal }) {
           {distanceRuler ? (
             <DistanceCard
               key={animal.slug}
-              image={animal.image}
+              image={animal.distanceImage ?? animal.image}
               name={animal.name}
               badge={animal.tag}
               location={getAnimalLocation(animal.slug)}
@@ -543,6 +580,7 @@ export default function AnimalPage({ animal }) {
               styles={risk}
               zoneStyles={RISK_STYLES}
               accent={risk.text}
+              handle={animal.distanceHandle}
             />
           ) : (
             <div
@@ -706,7 +744,9 @@ export default function AnimalPage({ animal }) {
           </div>
 
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            {animal.neverFeed.items.map((item) => (
+            {animal.neverFeed.items.map((item) => {
+              const iconSrc = item.iconSrc ?? neverFeedIconSrc(item.icon);
+              return (
               <div
                 key={item.name}
                 className="glass glass--sm relative flex flex-col items-center rounded-2xl p-4 text-center"
@@ -716,7 +756,14 @@ export default function AnimalPage({ animal }) {
                   className={`absolute right-3 top-3 h-4 w-4 ${factsAccent.rgb ? '' : 'text-sw-ember-light/70'}`}
                   style={factsAccent.rgb ? { color: factsAccent.text } : undefined}
                 />
-                {item.icon.startsWith('/') ? (
+                {iconSrc ? (
+                  // Тонкая линейная иконка в стиле сайта: форма из SVG, цвет — акцент страницы
+                  <span
+                    className="icon-mask mb-2 h-9 w-9"
+                    style={{ '--icon-src': `url('${iconSrc}')`, color: factsAccent.rgb ? factsAccent.text : '#f0b98a' }}
+                    aria-hidden="true"
+                  />
+                ) : item.icon.startsWith('/') ? (
                   <img loading="lazy" src={item.icon} alt="" className="mb-2 h-9 w-9" />
                 ) : (
                   // Нет готовой PNG-иконки под этот пункт — символ эмодзи
@@ -726,7 +773,8 @@ export default function AnimalPage({ animal }) {
                 <p className="type-stat text-xs text-white">{item.name}</p>
                 <p className="mt-2 text-[13px] leading-relaxed text-gray-500">{item.description}</p>
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -745,7 +793,7 @@ export default function AnimalPage({ animal }) {
           </h2>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {animal.spotParks.map((park) => {
+            {animal.spotParks.map((park, parkIdx) => {
               // park.level — явный цвет точки (safe/caution/danger), если
               // задан; иначе как раньше угадываем по первому слову season.
               const dotColor = park.level
@@ -761,9 +809,9 @@ export default function AnimalPage({ animal }) {
                 className="glass glass--sm rounded-2xl p-5"
                 style={factsAccent.rgb ? { '--glass-tint': factsAccent.rgb } : undefined}
               >
-                <span className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5">
+                <span className="mb-3 flex h-10 w-10 items-center justify-center">
                   <span
-                    className="icon-mask h-4 w-4"
+                    className="icon-mask h-9 w-9"
                     style={{ '--icon-src': "url('/icons/icon-mountains.svg')", backgroundColor: animal.parksTagAccent ?? RISK_STYLES.safe.text }}
                     aria-hidden="true"
                   />
@@ -772,8 +820,13 @@ export default function AnimalPage({ animal }) {
                 <p className="type-stat mt-1 text-sm text-white">{park.name}</p>
                 <p className="mt-2 flex items-center gap-2 text-[12px] text-gray-500">
                   <span
-                    className="h-1.5 w-1.5 shrink-0 rounded-full"
-                    style={{ backgroundColor: dotColor, boxShadow: `0 0 6px 1px ${dotColor}` }}
+                    className="ap-blink-dot h-1.5 w-1.5 shrink-0 rounded-full"
+                    style={{
+                      backgroundColor: dotColor,
+                      boxShadow: `0 0 6px 1px ${dotColor}`,
+                      '--blink-color': dotColor,
+                      animationDelay: `${(parkIdx * 0.35).toFixed(2)}s`,
+                    }}
                   />
                   {park.season}
                 </p>
@@ -837,7 +890,7 @@ export default function AnimalPage({ animal }) {
                       Tailwind text-4xl/text-6xl по порядку в CSS — только
                       инлайн-стиль гарантированно выигрывает. */}
                   <p
-                    className="type-tag font-black tracking-[0.14em]"
+                    className="ap-blink-title type-tag font-black tracking-[0.14em]"
                     style={{ color: risk.text, textShadow: `0 0 12px ${risk.text}, 0 0 28px ${risk.solid}`, fontSize: 'clamp(0.9rem, 0.8rem + 0.3vw, 1.125rem)' }}
                   >
                     {animal.bearSprayTitle ?? 'Always Carry Bear Spray'}

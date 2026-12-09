@@ -36,22 +36,28 @@
 //   незаметный хвост — ICWDM / Wikipedia (вторичные источники).
 //
 // МЕДИА:
-// - muledeer-hero.mp4 — "Mule Deer foraging at Okanagan Mountain
-//   Provincial Park", Extemporalist, CC0 — BC; видно белое "зеркало" и
-//   хвост с чёрным кончиком. Атрибуция не обязательна, но указана.
-// - muledeer-hero.jpg — "Mule Deer 2", Jakub Fryš, CC BY-SA 4.0 — Banff NP.
+// - Шапка — видео от пользователя: "12511459 1920 1080 30Fps.mp4" (самец с
+//   рогами крупным планом в осенних кустах, ~10 с); автор, лицензия и место
+//   съёмки не проверены, подписи не заданы. muledeer-poster.jpg — кадр из
+//   этого видео (~3 с). Прежние файлы оставлены на диске, не используются:
+//   * muledeer-hero.mp4 — Extemporalist, CC0, Okanagan Mountain PP, BC;
+//   * muledeer-hero.jpg — "Mule Deer 2", Jakub Fryš, CC BY-SA 4.0, Banff NP.
 // - Карточка (muledeer-card.jpg) — "Mule Deer 3", Jakub Fryš, CC BY-SA 4.0.
-// - Галерея:
-//   * muledeer-stotting.jpg — Steven Fine, CC BY-SA 4.0 — прыжок
-//     "stotting", Pahranagat NWR, Невада (США);
-//   * muledeer-fawn.jpg — David Whelan, CC0 — самка с оленёнком,
-//     Writing-on-Stone, Альберта;
-//   * muledeer-clearwater.jpg — Eddie Carle, GFDL / CC BY-SA 3.0 — самка
-//     в летней рыжей шерсти, Clearwater Pass, Banff NP, 2006.
-// - muledeer-rump.jpg — кадр из того же видео (Extemporalist, CC0) для
-//   блока сравнения: видно белое зеркало и чёрный кончик хвоста.
-// - compare-elk.jpg — 'Bull Elk Stag', Wilson Hui, CC BY 2.0 — бык вапити
-//   у Maligne Canyon, Jasper NP (видны тёмная шея, светлое зеркало, рога).
+// - Галерея — три фото от пользователя (muledeer-gallery-1..3.jpg): два
+//   самца в бархатных рогах в траве, крупный план самки с большими ушами,
+//   самка в кустарнике. Автор, лицензия и место съёмки не проверены, подписи
+//   не заданы. Фото 1 и 3 по виду больше похожи на белохвостых оленей (не на
+//   мулы-оленей) — пользователь предупреждён. Прежние фото оставлены на диске,
+//   не используются: muledeer-stotting.jpg (Steven Fine, CC BY-SA 4.0,
+//   Невада), muledeer-fawn.jpg (David Whelan, CC0, Writing-on-Stone),
+//   muledeer-clearwater.jpg (Eddie Carle, CC BY-SA 3.0, Clearwater Pass).
+// - Блок сравнения (Mule Deer vs Elk) — два вырезанных фото от пользователя:
+//   muledeer-compare.png (самка мулы-оленя) и elk-compare.png (бык вапити);
+//   исходники на белом фоне с серой тенью; фон вырезан в прозрачность, тень
+//   оставлена мягкой полупрозрачной чёрной. Автор, лицензия и
+//   место съёмки не проверены, подписей нет. Прежние файлы оставлены на
+//   диске, не используются: muledeer-rump.jpg (кадр из видео Extemporalist,
+//   CC0) и compare-elk.jpg ('Bull Elk Stag', Wilson Hui, CC BY 2.0).
 // - Отклонено: "Mule deer in Calgary" — оленя кормят с руки шишкой.
 
 export const MULE_DEER = {
@@ -61,10 +67,14 @@ export const MULE_DEER = {
   shortNamePlural: 'Mule Deer',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
-  image: '/wildlife/Mule Deer/muledeer-hero.jpg',
-  heroVideo: '/wildlife/Mule Deer/muledeer-hero.mp4',
-  heroCredit: 'Photo: Jakub Fryš / Wikimedia Commons · CC BY-SA 4.0 · Banff NP',
-  heroVideoCredit: 'Video: Extemporalist / Wikimedia Commons · CC0 · Okanagan Mountain PP, BC',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как у белохвостого оленя)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-deer-left.png',
+    right: '/icons/wildlife/paw-print-deer-right.png',
+  },
+  image: '/wildlife/Mule Deer/muledeer-poster.jpg',
+  heroVideo: '/wildlife/Mule Deer/12511459 1920 1080 30Fps.mp4',
   description:
     "The big-eared deer of the West. Mule deer roam the prairies, foothills, and mountain valleys of Alberta and BC — and even wander through towns like Banff and Waterton. Look for huge ears, a bright white rump, and a thin rope-like tail with a black tip.",
 
@@ -95,36 +105,42 @@ export const MULE_DEER = {
     cards: [
       {
         title: 'Named For Their Ears',
+        image: '/wildlife/Mule Deer/muledeer-ears.png',
         icon: 'Ear',
         description:
           'Their mule-like ears are usually 20–25 cm long, often with dark edges.',
       },
       {
         title: 'The Pogo-Stick Bounce',
+        image: '/wildlife/Mule Deer/muledeer-bounce.png',
         icon: 'RunningFigure',
         description:
           'When startled, mule deer “stot” — springing off all four feet at once, like a pogo stick.',
       },
       {
         title: 'Black-Tipped Tail',
+        image: '/wildlife/Mule Deer/muledeer-tail.png',
         icon: 'Eye',
         description:
           'A thin, rope-like tail with a black tip, set against a big bright-white rump patch.',
       },
       {
         title: 'Forked Antlers',
+        image: '/wildlife/Mule Deer/muledeer-antlers.png',
         icon: 'ShieldCheck',
         description:
           'A buck’s antlers fork into a Y — and each fork splits again.',
       },
       {
         title: 'Browsers, Not Grazers',
+        image: '/wildlife/Mule Deer/muledeer-browse.png',
         icon: 'Footprints',
         description:
           'They prefer leaves, twigs, and shrubs over grass. In winter they rely on sagebrush and Douglas-fir twigs.',
       },
       {
         title: 'At Home In Town',
+        image: '/wildlife/Mule Deer/muledeer-town.png',
         icon: 'AlertTriangle',
         description:
           'In Waterton, Banff, and towns like Okotoks, deer feel safe from predators — and can lose their fear of people.',
@@ -142,7 +158,10 @@ export const MULE_DEER = {
     actionLabel: 'Most defensive',
     left: {
       name: 'Mule Deer',
-      image: '/wildlife/Mule Deer/muledeer-rump.jpg',
+      imageOffset: '24%',
+      imageDrop: '40px',
+      imageScale: 1.12,
+      image: '/wildlife/Mule Deer/muledeer-compare.png',
       rows: [
         { label: 'Size', value: 'Much smaller' },
         { label: 'Ears', value: 'Huge — 20–25 cm' },
@@ -156,7 +175,11 @@ export const MULE_DEER = {
     },
     right: {
       name: 'Elk (Wapiti)',
-      image: '/wildlife/Mule Deer/compare-elk.jpg',
+      imageOffset: '26%',
+      imageDrop: '14px',
+      imageScale: 1.35,
+      overlayOpacity: 0.45, // ослабляем тёмный градиент слева — мордка быка была затемнена
+      image: '/wildlife/Mule Deer/elk-compare.png',
       rows: [
         { label: 'Size', value: 'Bulls ~1.5 m, 300+ kg' },
         { label: 'Antlers', value: 'Huge — up to 1.2 m+' },
@@ -275,9 +298,9 @@ export const MULE_DEER = {
   ],
 
   gallery: [
-    { src: '/wildlife/Mule Deer/muledeer-stotting.jpg', credit: 'Steven Fine · CC BY-SA 4.0 · Nevada (stotting)' },
-    { src: '/wildlife/Mule Deer/muledeer-fawn.jpg', credit: 'David Whelan · CC0 · Writing-on-Stone, Alberta' },
-    { src: '/wildlife/Mule Deer/muledeer-clearwater.jpg', credit: 'Eddie Carle · CC BY-SA 3.0 · Clearwater Pass, Banff NP' },
+    '/wildlife/Mule Deer/muledeer-gallery-1.jpg',
+    '/wildlife/Mule Deer/muledeer-gallery-2.jpg',
+    '/wildlife/Mule Deer/muledeer-gallery-3.jpg',
   ],
 };
 

@@ -53,6 +53,12 @@ export const COUGAR = {
   shortNamePlural: 'Cougars',
   tag: 'Most Dangerous Animal',
   level: 'danger',
+  // следы пумы вместо медвежьих (рисунок пользователя)
+  pawTrail: true,
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-cougar-left.png',
+    right: '/icons/wildlife/paw-print-cougar-right.png',
+  },
   image: '/wildlife/Cougar/cougar-hero.jpg',
   heroVideo: '/wildlife/Cougar/cougar-hero.mp4',
   // Видео кадрировано так, что морда кугуара оказывалась ровно под

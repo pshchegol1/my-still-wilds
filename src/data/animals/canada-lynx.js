@@ -36,6 +36,9 @@
 //     крупными чёткими пятнами, — а не канадская (серый мех, пятна едва
 //     заметны); пользователь об этом предупреждён. Прежнее видео — дикая
 //     канадская рысь с фотоловушки USFWS (Kenai NWR) — заменено.
+//   * lynx-gallery-1..3.jpg — фото предоставлены владельцем сайта (галерея);
+//     автор и место съёмки не проверены, подписей нет. На кадрах, похоже,
+//     евразийская рысь (Lynx lynx) в вольере/зоопарке, а не канадская.
 //   * lynx-nahanni.jpg — рысь переплывает реку North Nahanni, горы
 //     Маккензи, Северо-Западные территории; автор Mike Beauregard,
 //     CC BY 2.0 (требует подписи).
@@ -51,6 +54,12 @@ export const CANADA_LYNX = {
   shortNamePlural: 'Lynx',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  pawTrail: true,
+  pawTrailRgb: '200, 178, 140', // серо-палевые следы
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-lynx-left.png',
+    right: '/icons/wildlife/paw-print-lynx-right.png',
+  },
   image: '/wildlife/Canada Lynx/lynx-hero.jpg',
   heroVideo: '/wildlife/Canada Lynx/lynx-hero.mp4',
   description:
@@ -83,36 +92,42 @@ export const CANADA_LYNX = {
     cards: [
       {
         title: 'Built-In Snowshoes',
+        image: '/wildlife/Canada Lynx/lynx-snowshoes.png',
         icon: 'Footprints',
         description:
           'Long legs and huge, fur-covered paws spread the lynx\'s weight across the snow, letting it hunt in deep powder where heavier predators sink in.',
       },
       {
         title: 'The Hare Specialist',
+        image: '/wildlife/Canada Lynx/lynx-hare.png',
         icon: 'PawPrint',
         description:
           'About three-quarters of a lynx\'s winter diet is snowshoe hare — up to 200 hares a year. When hares are scarce, it turns to voles, squirrels, and grouse.',
       },
       {
         title: 'The 10-Year Cycle',
+        image: '/wildlife/Canada Lynx/lynx-cycle.png',
         icon: 'Calendar',
         description:
           'Lynx numbers peak roughly every ten years, just after the snowshoe hare peaks, then crash when the hares do. Two centuries of Hudson\'s Bay Company fur records trace this rhythm.',
       },
       {
         title: 'Ambush At Night',
+        image: '/wildlife/Canada Lynx/lynx-night.png',
         icon: 'Moon',
         description:
           'Lynx hunt mostly at night, relying on sharp eyesight and hearing more than smell. They often wait silently beside a hare trail before pouncing.',
       },
       {
         title: 'Shy And Rarely Seen',
+        image: '/wildlife/Canada Lynx/lynx-shy.png',
         icon: 'EyeOff',
         description:
           'Most people who live in lynx country never see one. When they do, the lynx usually watches briefly, then slips back into the trees.',
       },
       {
         title: 'Endangered In Nova Scotia',
+        image: '/wildlife/Canada Lynx/lynx-nova-scotia.png',
         icon: 'AlertTriangle',
         description:
           'Across Canada the lynx is secure, but in Nova Scotia it survives only in the Cape Breton highlands and is listed as endangered. Logging is the main threat to its habitat.',
@@ -252,9 +267,9 @@ export const CANADA_LYNX = {
   ],
 
   gallery: [
-    { src: '/wildlife/Canada Lynx/lynx-nahanni.jpg', credit: 'Mike Beauregard · CC BY 2.0 · North Nahanni River, NWT' },
-    { src: '/wildlife/Canada Lynx/lynx-kuskokwim.jpg', credit: 'USFWS · Public domain · Kuskokwim River, Alaska' },
-    { src: '/wildlife/Canada Lynx/lynx-moss.jpg', credit: 'USFWS · Public domain · Kenai NWR' },
+    '/wildlife/Canada Lynx/lynx-gallery-1.jpg',
+    '/wildlife/Canada Lynx/lynx-gallery-2.jpg',
+    '/wildlife/Canada Lynx/lynx-gallery-3.jpg',
   ],
 };
 

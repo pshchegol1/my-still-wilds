@@ -22,6 +22,11 @@ import './Atmosphere.css';
 // елей разной высоты едут с разной скоростью, у кромки светятся светлячки
 // цвета текущего раздела. Горы уже есть на главной, поэтому парку — лес.
 //
+// variant="wildlife" — вместо гор «плавающая энергия» (страница животных):
+// мягкие светящиеся сферы и текучие линии цвета раздела плывут за страницей
+// тремя планами. Цвет по категории: опасные — оранжевый, осторожно —
+// золотой, безопасные — зелёный.
+//
 // variant="city" — тот же слой, но вместо гор силуэт города: три плана
 // зданий с антеннами и светящимися окнами цвета текущего раздела (страницы
 // городов). liftFrom сдвигает начало подъёма силуэта: на странице города
@@ -160,6 +165,36 @@ function makeForest(seed, baseY, minH, maxH, minW, maxW) {
   return { d };
 }
 
+
+
+// Плавающая энергия (страница животных): мягкие светящиеся сферы и тонкие
+// текучие линии цвета раздела. Три плана едут при прокрутке с разной скоростью
+// и поднимаются из-за нижнего края. Положение и ритм заданы заранее
+// (одинаково при каждой загрузке); анимация — на CSS.
+const orb = (i, n, minS, maxS, seed) => {
+  const r = (k) => ((i * 7919 + k * 104729 + seed * 1299709) % 1000) / 1000;
+  return {
+    left: ((i + 0.15 + r(1) * 0.7) / n) * 100,
+    top: 8 + r(2) * 84,
+    size: minS + r(3) * (maxS - minS),
+    dur: 14 + r(4) * 16,
+    delay: -r(5) * 20,
+    dx: (r(6) - 0.5) * 120,
+    dy: 40 + r(7) * 70,
+  };
+};
+const ENERGY_LAYERS = [
+  { key: 'back', shift: 6, rise: 1, orbs: Array.from({ length: 6 }, (_, i) => orb(i, 6, 240, 360, 1)), wisps: 1 },
+  { key: 'mid', shift: 14, rise: 0.75, orbs: Array.from({ length: 7 }, (_, i) => orb(i, 7, 110, 190, 2)), wisps: 2 },
+  { key: 'front', shift: 26, rise: 0.5, orbs: Array.from({ length: 10 }, (_, i) => orb(i, 10, 22, 56, 3)), wisps: 0 },
+];
+// Текучие линии: плавные волны через весь экран; пунктир «течёт» по линии
+const WISPS = [
+  'M-40 560C180 420 300 700 560 540S900 330 1240 470',
+  'M-40 300C220 160 380 420 640 270S980 120 1240 250',
+  'M-40 700C200 600 360 780 620 660S960 560 1240 640',
+];
+
 const FORESTS = [
   { key: 'back', ...makeForest(5, 245, 55, 150, 16, 28), fill: 'url(#atmo-glow-back)', shift: 6, rise: 1 },
   { key: 'mid', ...makeForest(17, 272, 48, 120, 15, 26), fill: 'url(#atmo-glow-mid)', shift: 14, rise: 0.75 },
@@ -211,6 +246,7 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
   const layers = useMemo(() => {
     if (isProvince) return PROVINCE_LAYERS;
     if (variant === 'city') return SKYLINES;
+    if (variant === 'wildlife') return ENERGY_LAYERS;
     return variant === 'forest' ? FORESTS : RIDGES;
   }, [isProvince, variant]);
   const [theme, setTheme] = useState('hero');
@@ -268,13 +304,14 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
 
   return (
     <div
-      className={`atmosphere${variant === 'city' ? ' atmosphere--city' : ''}${variant === 'forest' ? ' atmosphere--forest' : ''}${isProvince ? ' atmosphere--province' : ''}`}
+      className={`atmosphere${variant === 'city' ? ' atmosphere--city' : ''}${variant === 'forest' ? ' atmosphere--forest' : ''}${variant === 'wildlife' ? ' atmosphere--wildlife' : ''}${isProvince ? ' atmosphere--province' : ''}`}
       data-theme={theme}
       aria-hidden="true"
     >
       <div className="atmosphere__aurora atmosphere__aurora--provinces" />
       <div className="atmosphere__aurora atmosphere__aurora--wildlife" />
       <div className="atmosphere__aurora atmosphere__aurora--parks" />
+      <div className="atmosphere__aurora atmosphere__aurora--caution" />
       <div className="atmosphere__aurora atmosphere__aurora--newsletter" />
 
       {/* Градиенты вершин: цвет раздела вверху гор, тёмная подошва внизу */}
@@ -316,7 +353,7 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
         </div>
       )}
 
-      {!isProvince && (
+      {!isProvince && variant !== 'wildlife' && (
       <div className="atmosphere__ridges">
         {layers.map((r) => (
           <svg
@@ -348,6 +385,41 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
           </svg>
         ))}
       </div>
+      )}
+
+      {variant === 'wildlife' && (
+        <div className="atmosphere__energy">
+          {layers.map((r) => (
+            <div
+              key={r.key}
+              ref={(el) => { layerRefs.current[r.key] = el; }}
+              className={`atmosphere__energy-layer atmosphere__energy-layer--${r.key}`}
+            >
+              {r.orbs.map((o, i) => (
+                <span
+                  key={i}
+                  className="atmosphere__orb"
+                  style={{
+                    left: `${o.left.toFixed(1)}%`,
+                    top: `${o.top.toFixed(1)}%`,
+                    width: o.size,
+                    height: o.size,
+                    animationDuration: `${o.dur.toFixed(1)}s`,
+                    animationDelay: `${o.delay.toFixed(1)}s`,
+                    '--ox': `${o.dx.toFixed(0)}px`,
+                    '--oy': `-${o.dy.toFixed(0)}px`,
+                  }}
+                />
+              ))}
+              {WISPS.slice(0, r.wisps).map((d, i) => (
+                <svg key={i} className="atmosphere__wisp" viewBox="0 0 1200 800" preserveAspectRatio="none">
+                  <path d={d} className="atmosphere__wisp-glow" vectorEffect="non-scaling-stroke" />
+                  <path d={d} className="atmosphere__wisp-line" vectorEffect="non-scaling-stroke" style={{ animationDelay: `-${i * 7}s` }} />
+                </svg>
+              ))}
+            </div>
+          ))}
+        </div>
       )}
 
       {variant === 'forest' && (

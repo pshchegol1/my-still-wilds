@@ -34,14 +34,21 @@
 // МЕДИА:
 // - caribou-hero.jpg — "Mountain-type Woodland Caribou", ThartmannWiki,
 //   Wikimedia Commons, CC BY-SA 4.0, Jasper NP, Альберта — дикий, Канада.
+// - 13280173 3840 2160 25Fps.mp4 — видео предоставлено владельцем сайта
+//   (северный олень у фьорда, снег; кадр 1920x1080); автор, лицензия и место
+//   съёмки не проверены, подписи не заданы. Похоже на европейского северного
+//   оленя (reindeer), а не на канадского карибу — пользователь предупреждён.
+//   Прежнее видео больше не используется (файл оставлен на диске):
 // - caribou-hero.mp4 — "Caribou (Rangifer tarandus)", U.S. Fish and
 //   Wildlife Service, public domain, тундра, США (вероятно Аляска; точное
 //   место в описании не указано) — дикие быки, атрибуция не нужна.
-// - Галерея:
-//   * caribou-denali.jpg — NPS / Daniel A. Leifheit, public domain, Denali;
-//   * caribou-winter.jpg — USFWS Alaska, public domain, Western Arctic
-//     Herd, Selawik NWR;
-//   * caribou-river.jpg — Danielle Brigida, CC BY 2.0, Arctic NWR.
+// - Галерея — три фото, присланные пользователем (caribou-gallery-1..3.jpg):
+//   олени на снегу у фьорда, олень лёжа в лесу, стадо сверху на снегу.
+//   Автор, лицензия и место съёмки не проверены, подписи не заданы. Первое и
+//   третье похожи на европейских северных оленей (Норвегия?), не на канадских
+//   карибу — пользователь предупреждён. Прежние фото (caribou-denali /
+//   -winter / -river, NPS, USFWS, Danielle Brigida CC BY 2.0) оставлены на
+//   диске, но больше не используются.
 
 export const CARIBOU = {
   slug: 'caribou',
@@ -49,12 +56,20 @@ export const CARIBOU = {
   shortName: 'Caribou',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
+  pawTrail: true,
+  pawTrailRgb: '196, 184, 158', // светло-серые, как зимний мех
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-caribou-left.png',
+    right: '/icons/wildlife/paw-print-caribou-right.png',
+  },
   image: '/wildlife/Caribou/caribou-hero.jpg',
-  heroVideo: '/wildlife/Caribou/caribou-hero.mp4',
+  heroVideo: '/wildlife/Caribou/13280173 3840 2160 25Fps.mp4',
+  // Олень в видео стоял справа и уходил под Quick Facts — зеркалим шапку
+  // (видео и заставку), чтобы он оказался слева. Применяется как transform.
+  heroZoomPan: 'scaleX(-1)',
+  heroObjectPosition: '100% 60%',
   heroCredit: 'Photo: ThartmannWiki / Wikimedia Commons · CC BY-SA 4.0 · Jasper NP',
   distanceIcon: '/icons/wildlife/caribou.svg',
-  // Стадо в видео в нижней трети кадра — без сдвига уходит под Quick Facts.
-  heroObjectPosition: 'center 100%',
   description:
     "The animal on Canada's quarter — a deer built for snow and tundra, where even the females grow antlers. Caribou are calm and rarely a danger to people, but many herds are now at risk, and in places like Jasper your distance and your route can decide whether they survive.",
 
@@ -85,36 +100,42 @@ export const CARIBOU = {
     cards: [
       {
         title: 'Antlers On Both Sexes',
+        image: '/wildlife/Caribou/caribou-antlers.png',
         icon: 'ShieldCheck',
         description:
           'Caribou are the only deer where most females grow antlers too. Bulls drop theirs after the fall rut, while pregnant cows keep them through winter to defend feeding spots.',
       },
       {
         title: 'Hooves Like Snowshoes',
+        image: '/wildlife/Caribou/caribou-hooves.png',
         icon: 'Footprints',
         description:
           'Huge, concave hooves spread their weight on snow and muskeg, grip ice, work as paddles when swimming, and act as shovels for digging out food.',
       },
       {
         title: 'Lichen Eaters',
+        image: '/wildlife/Caribou/caribou-lichen.png',
         icon: 'Wind',
         description:
           'In winter caribou smell lichen under the snow and dig craters to reach it. In summer they switch to sedges, willow shoots, flowers, and mushrooms.',
       },
       {
         title: 'Epic Migrations',
+        image: '/wildlife/Caribou/caribou-migrations.png',
         icon: 'Compass',
         description:
           'Barren-ground herds walk hundreds of kilometres between winter forests and tundra calving grounds, while some woodland caribou move only a few kilometres a year.',
       },
       {
         title: 'Calves On The Move In Hours',
+        image: '/wildlife/Caribou/caribou-calves.png',
         icon: 'Calendar',
         description:
           'Most calves are born within about 10 days in late May or early June. A newborn can follow its mother within a few hours — a key defence against predators.',
       },
       {
         title: 'Many Herds In Decline',
+        image: '/wildlife/Caribou/caribou-decline.png',
         icon: 'AlertTriangle',
         description:
           'Habitat fragmentation, predators using roads and packed trails, and a changing climate have hit caribou hard. Some southern mountain herds have already disappeared.',
@@ -254,9 +275,9 @@ export const CARIBOU = {
   ],
 
   gallery: [
-    { src: '/wildlife/Caribou/caribou-denali.jpg', credit: 'NPS / Daniel A. Leifheit · Public domain · Denali NP' },
-    { src: '/wildlife/Caribou/caribou-winter.jpg', credit: 'USFWS Alaska · Public domain · Western Arctic Herd' },
-    { src: '/wildlife/Caribou/caribou-river.jpg', credit: 'Danielle Brigida · CC BY 2.0 · Arctic NWR' },
+    '/wildlife/Caribou/caribou-gallery-1.jpg',
+    '/wildlife/Caribou/caribou-gallery-2.jpg',
+    '/wildlife/Caribou/caribou-gallery-3.jpg',
   ],
 };
 

@@ -25,17 +25,16 @@
 //   ~59 кг (до 104 кг). Подвиды отличаются, поэтому в Quick Facts — "до".
 //
 // МЕДИА:
-// - sheep-hero.mp4 — "Bighorn Sheep Zion", Fredlyfish4, Wikimedia Commons,
-//   CC BY-SA 3.0, Zion NP (Юта, США). ВНИМАНИЕ: это пустынный подвид
-//   (desert bighorn), не скалистый канадский; исходник 1076x606, увеличен
-//   до 1280. Свободного видео канадских баранов не нашла.
-// - sheep-hero.jpg — "Bighorn Sheep", Philipp Haupt, CC BY 2.0 — два
-//   барана, Banff NP.
-// - Галерея (все Канада):
-//   * sheep-ram-radium.jpg — Charles J. Sharp, CC BY-SA 4.0, баран у
-//     дороги, Radium / Kootenay NP;
-//   * sheep-jasper.jpg — Thomas Fuhrmann, CC BY-SA 4.0, Jasper NP;
-//   * sheep-lamb.jpg — Charles J. Sharp, CC BY-SA 4.0, ягнёнок, Radium.
+// - 19907702-Hd 1920 1080 30Fps.mp4 — видео шапки от пользователя (автор,
+//   лицензия, место и вид не проверены; на кадре баран с закрученными
+//   рогами — возможно муфлон). sheep-poster.jpg — кадр из него (4 с).
+//   Старые sheep-hero.mp4/jpg не используются; кредиты шапки убраны.
+// - Галерея — три фото от пользователя (sheep-gallery-1..3.jpg): самка с
+//   ягнёнком на склоне, баран на скалах (похоже на вольер/зоопарк:
+//   искусственные камни, линяющая шерсть), баран в профиль. Автор,
+//   лицензия и место съёмки не проверены, подписей нет. Прежние файлы
+//   sheep-ram-radium/jasper/lamb.jpg (Charles J. Sharp, Thomas Fuhrmann,
+//   CC BY-SA 4.0) остались на диске, не используются.
 
 export const BIGHORN_SHEEP = {
   slug: 'bighorn-sheep',
@@ -43,10 +42,15 @@ export const BIGHORN_SHEEP = {
   shortName: 'Bighorn',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
-  image: '/wildlife/Bighorn Sheep/sheep-hero.jpg',
-  heroVideo: '/wildlife/Bighorn Sheep/sheep-hero.mp4',
-  heroCredit: 'Photo: Philipp Haupt / Wikimedia Commons · CC BY 2.0 · Banff NP',
-  heroVideoCredit: 'Video: Fredlyfish4 / Wikimedia Commons · CC BY-SA 3.0 · Zion NP, Utah',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как у оленей)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-goat-left.png',
+    right: '/icons/wildlife/paw-print-goat-right.png',
+  },
+  image: '/wildlife/Bighorn Sheep/sheep-poster.jpg',
+  heroVideo: '/wildlife/Bighorn Sheep/19907702-Hd 1920 1080 30Fps.mp4',
+  heroObjectPosition: 'center 0%',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The curl-horned icon of the Rockies, famous for the crack of rams clashing in the fall. Bighorns are calm and easy to spot along mountain highways — which is exactly the problem: drawn to road salt, they are hit by cars every year.",
@@ -78,36 +82,42 @@ export const BIGHORN_SHEEP = {
     cards: [
       {
         title: 'Horns That Tell Their Age',
+        image: '/wildlife/Bighorn Sheep/sheep-horns.png',
         icon: 'ShieldCheck',
         description:
           'Horns are never shed — they grow a little every year. Rams carry massive curls, ewes short spiky horns, and the growth rings show roughly how old a sheep is.',
       },
       {
         title: 'The Fall Clash',
+        image: '/wildlife/Bighorn Sheep/sheep-clash.png',
         icon: 'Flame',
         description:
           'During the fall rut, rams settle who is dominant by crashing their horns together — again and again until the weaker one gives up.',
       },
       {
         title: 'Never Far From A Cliff',
+        image: '/wildlife/Bighorn Sheep/sheep-cliff.png',
         icon: 'ArrowDown',
         description:
           'Bighorns graze on grassy slopes and alpine meadows but always stay close to rocky ledges, where they can escape predators.',
       },
       {
         title: 'Herds Change With The Seasons',
+        image: '/wildlife/Bighorn Sheep/sheep-herds.png',
         icon: 'UsersThreeIcon',
         description:
           'Rams and ewes gather in mixed herds in winter, then split into separate ram and ewe-and-lamb groups for the summer.',
       },
       {
         title: 'Drawn To Road Salt',
+        image: '/wildlife/Bighorn Sheep/sheep-salt.png',
         icon: 'Car',
         description:
           'Salt and de-icing brine on highways pull sheep onto the road. Near Radium Hot Springs, an average of almost 10 bighorns a year were killed by vehicles from 2001 to 2020.',
       },
       {
         title: 'Seasonal Travellers',
+        image: '/wildlife/Bighorn Sheep/sheep-travel.png',
         icon: 'Compass',
         description:
           'Many herds move between low grassy winter range and high alpine summer pastures, crossing roads and valleys along the way.',
@@ -220,9 +230,9 @@ export const BIGHORN_SHEEP = {
   ],
 
   gallery: [
-    { src: '/wildlife/Bighorn Sheep/sheep-ram-radium.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Radium, Kootenay NP' },
-    { src: '/wildlife/Bighorn Sheep/sheep-jasper.jpg', credit: 'Thomas Fuhrmann · CC BY-SA 4.0 · Jasper NP' },
-    { src: '/wildlife/Bighorn Sheep/sheep-lamb.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Radium, BC' },
+    '/wildlife/Bighorn Sheep/sheep-gallery-1.jpg',
+    '/wildlife/Bighorn Sheep/sheep-gallery-2.jpg',
+    '/wildlife/Bighorn Sheep/sheep-gallery-3.jpg',
   ],
 };
 

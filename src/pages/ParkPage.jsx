@@ -127,6 +127,7 @@ export default function ParkPage({ park }) {
           alt={park.name}
           brightness={1.05}
           className="absolute inset-0 h-full w-full object-cover object-center"
+          style={park.heroPosition ? { objectPosition: park.heroPosition } : undefined}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-sw-bg via-sw-bg/40 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-r from-sw-bg/70 via-sw-bg/10 to-transparent" />
@@ -666,7 +667,7 @@ export default function ParkPage({ park }) {
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 {park.practical.map((tip) => (
                   <div key={tip.title} className="glass glass--sm rounded-2xl p-5 text-center">
-                    <ParkIcon emoji={tip.icon} size="h-8 w-8" color={PARK_STYLES.safe.text} className="mx-auto text-2xl" />
+                    <ParkIcon emoji={tip.icon} iconSrc={tip.iconSrc} size="h-8 w-8" color={PARK_STYLES.safe.text} className="mx-auto text-2xl" />
                     <p className="type-stat mt-3 text-xs text-white">{tip.title}</p>
                     {tip.lines ? (
                       tip.lines.map((line, idx) => (

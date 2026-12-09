@@ -43,13 +43,15 @@
 //   * heroImage/постер — Wikimedia Commons, "5 orcas in johnstone
 //     strait.jpg", автор Winky (Vancouver, Canada), CC BY 2.0 — стая
 //     спинных плавников в проливе Джонстон, БК.
-//   * orca-victoria.jpg (галерея) — Wikimedia Commons, "Bull Killer Whale
+//   * orca-victoria.jpg (в галерее больше не используется) — Wikimedia Commons, "Bull Killer Whale
 //     near Victoria BC.JPG", автор Kevstan, CC BY-SA 3.0 — самец с высоким
 //     спинным плавником у Виктории, БК; на фоне видны лодки наблюдателей
 //     на безопасной дистанции.
-//   * orca-telegraph-cove.jpg (галерея) — Wikimedia Commons, автор
+//   * orca-telegraph-cove.jpg (в галерее больше не используется) — Wikimedia Commons, автор
 //     Buiobuione, CC BY-SA 4.0 — плавник и фонтан у Telegraph Cove,
 //     о. Ванкувер.
+//   * orca-gallery-1..3.jpg, orca-distance.jpg — фото предоставлены
+//     владельцем сайта; автор и место съёмки не указаны.
 //   * heroVideo — Pexels, "Killer Whales Swimming Underwater", автор
 //     Zlatin Georgiev, лицензия Pexels (атрибуция не обязательна) —
 //     подводные кадры стаи в открытой воде, без признаков аквариума/
@@ -61,7 +63,16 @@ export const ORCA = {
   shortName: 'Orca',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  pawTrail: true,
+  pawTrailRgb: '96, 170, 255',
+  pawTrailPeak: 0.18,
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-orca-left.png',
+    right: '/icons/wildlife/paw-print-orca-right.png',
+  },
   image: '/wildlife/ORCA/orca-hero.jpg',
+  distanceImage: '/wildlife/ORCA/orca-distance.jpg',
+  distanceHandle: { icon: '/icons/icon-orca-tail.svg', word: 'tail', ring: '#488CDC', glow: 'rgba(72, 140, 220, 0.25)' },
   heroVideo: '/wildlife/ORCA/orca-hero.mp4',
   heroCredit: 'Photo: Winky / Wikimedia Commons · CC BY 2.0 · Johnstone Strait, BC',
   description:
@@ -94,36 +105,42 @@ export const ORCA = {
     cards: [
       {
         title: 'Three Distinct Types In BC',
+        image: '/wildlife/ORCA/orca-types.png',
         icon: 'Compass',
         description:
           "BC's waters hold three genetically and behaviourally distinct orca populations: fish-eating Residents, marine-mammal-hunting Bigg's (Transients), and the rarely seen Offshores. They do not interbreed, despite sharing the same coastline.",
       },
       {
         title: 'Highly Intelligent And Social',
+        image: '/wildlife/ORCA/orca-social.png',
         icon: 'Users',
         description:
           'Orcas live in tight matrilineal pods led by the oldest females, often for 90 years or more. Each pod has its own unique vocal dialect, passed down through generations like a cultural tradition.',
       },
       {
         title: 'No Confirmed Wild Attack On A Human',
+        image: '/wildlife/ORCA/orca-no-attacks.png',
         icon: 'ShieldCheck',
         description:
           'Despite being an apex predator capable of hunting sharks and whales, no wild orca has ever been confirmed to fatally attack a human. All known fatal incidents have involved orcas held in captivity.',
       },
       {
         title: 'Southern Residents Are Critically Endangered',
+        image: '/wildlife/ORCA/orca-endangered.png',
         icon: 'AlertTriangle',
         description:
           'Only around 75 Southern Resident orcas remain, struggling with a shortage of their preferred prey, Chinook salmon. Every individual loss is a significant blow to the population\'s survival.',
       },
       {
         title: 'Boat Noise Disrupts Hunting',
+        image: '/wildlife/ORCA/orca-boat-noise.png',
         icon: 'Volume2',
         description:
           'Orcas hunt and communicate using echolocation. Engine noise from boat traffic can drown this out, making it harder for whales to find food — a major reason behind BC\'s mandatory viewing distances.',
       },
       {
         title: 'Strong, Fast Swimmers',
+        image: '/wildlife/ORCA/orca-swimmers.png',
         icon: 'Wind',
         description:
           'Orcas can burst to speeds over 55 km/h and dive hundreds of metres, but spend most of their time cruising slowly as a pod, surfacing to breathe every few minutes.',
@@ -265,9 +282,9 @@ export const ORCA = {
   ],
 
   gallery: [
-    { src: '/wildlife/ORCA/orca-hero.jpg', credit: 'Winky · CC BY 2.0 · Johnstone Strait, BC' },
-    { src: '/wildlife/ORCA/orca-victoria.jpg', credit: 'Kevstan · CC BY-SA 3.0 · Near Victoria, BC' },
-    { src: '/wildlife/ORCA/orca-telegraph-cove.jpg', credit: 'Buiobuione · CC BY-SA 4.0 · Telegraph Cove, BC' },
+    '/wildlife/ORCA/orca-gallery-1.jpg',
+    '/wildlife/ORCA/orca-gallery-2.jpg',
+    '/wildlife/ORCA/orca-gallery-3.jpg',
   ],
 };
 

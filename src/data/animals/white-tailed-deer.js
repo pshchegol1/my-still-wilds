@@ -30,18 +30,23 @@
 //   лосей, карибу и т.п. (100 м — для медведей, волков, кугуаров).
 //
 // МЕДИА:
-// - deer-hero.mp4 — "White-tailed Deer in Rock Creek", Katja Schulz,
-//   Wikimedia Commons, CC BY 2.0, Rock Creek Park, Вашингтон (США) —
-//   дикие олени в реке (городской парк, без ограждений); первые 20 секунд.
-// - deer-hero.jpg — "Female white-tailed deer", GregOberski, CC BY-SA 4.0,
-//   Forks of the Credit Provincial Park, Онтарио.
-// - Галерея (все — Канада):
-//   * deer-buck.jpg — Ryan Hodnett, CC BY-SA 4.0, Kilally Meadows,
-//     London, Онтарио (самец в бархатных рогах);
-//   * deer-fawn.jpg — Mélanie Plante, CC BY 2.0, Parc national du Bic,
-//     Квебек (оленёнок; маленькое разрешение 1024 px — только галерея);
-//   * deer-gatineau.jpg — Padraic (User:Padraic), CC BY-SA 3.0, Gatineau Park,
-//     Квебек, ноябрь 2007.
+// - Шапка — видео от пользователя: "15448729 3840 2160 60Fps.mp4" (три оленя
+//   в кустарнике, кадр 1920x1080, ~10 с); автор, лицензия и место съёмки не
+//   проверены, подписи не заданы. По внешности (крупные уши, чёрный кончик
+//   хвоста, белый зад) это скорее МУЛЫ-ОЛЕНИ (mule deer), а не белохвостые —
+//   пользователь предупреждён. deer-poster.jpg — кадр из этого видео (~6 с).
+//   Прежние файлы оставлены на диске, но не используются:
+//   * deer-hero.mp4 — Katja Schulz, CC BY 2.0, Rock Creek Park (США);
+//   * deer-hero.jpg — GregOberski, CC BY-SA 4.0, Forks of the Credit PP.
+// - Галерея — три фото, присланные пользователем (deer-gallery-1..3.jpg):
+//   самец крупным планом с рогами, самка в сухой траве (оглядывается), самка
+//   в лесу (облизывается). Автор, лицензия и место съёмки не проверены,
+//   подписи не заданы; место съёмки неизвестно (растительность на 2-3 фото
+//   похожа на юг США, не на Канаду) — пользователь предупреждён. Прежние фото
+//   оставлены на диске, но не используются:
+//   * deer-buck.jpg — Ryan Hodnett, CC BY-SA 4.0, London, Онтарио;
+//   * deer-fawn.jpg — Mélanie Plante, CC BY 2.0, Parc national du Bic, Квебек;
+//   * deer-gatineau.jpg — Padraic, CC BY-SA 3.0, Gatineau Park, Квебек.
 
 export const WHITE_TAILED_DEER = {
   slug: 'white-tailed-deer',
@@ -50,10 +55,19 @@ export const WHITE_TAILED_DEER = {
   shortNamePlural: 'Deer',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
-  image: '/wildlife/White-tail Deer/deer-hero.jpg',
-  heroVideo: '/wildlife/White-tail Deer/deer-hero.mp4',
-  heroCredit: 'Photo: GregOberski / Wikimedia Commons · CC BY-SA 4.0 · Forks of the Credit PP, Ontario',
-  heroVideoCredit: 'Video: Katja Schulz / Wikimedia Commons · CC BY 2.0',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как рисунок и акцент сайта)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-deer-left.png',
+    right: '/icons/wildlife/paw-print-deer-right.png',
+  },
+  image: '/wildlife/White-tail Deer/deer-poster.jpg',
+  heroVideo: '/wildlife/White-tail Deer/15448729 3840 2160 60Fps.mp4',
+  // Олени в кадре стоят в центре-слева и уходили под заголовок — тянем кадр
+  // вниз (object-position упирается в край), а дальше поднимаем сдвигом +
+  // зумом 1.1: 5% высоты сдвига ровно компенсирует край от зума.
+  heroObjectPosition: 'center 100%',
+  heroZoomPan: 'translateY(-5%) scale(1.1)',
   distanceIcon: '/icons/wildlife/white-tail-deer.svg',
   // Длинное имя на 64px заезжает под панель Quick Facts.
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
@@ -87,36 +101,42 @@ export const WHITE_TAILED_DEER = {
     cards: [
       {
         title: 'The White Flag',
+        image: '/wildlife/White-tail Deer/deer-white-flag.png',
         icon: 'Eye',
         description:
           'When alarmed, a white-tail raises its tail straight up, flashing the white underside as it bounds away — a warning signal to other deer.',
       },
       {
         title: 'Antlers Grown Every Year',
+        image: '/wildlife/White-tail Deer/deer-antlers.png',
         icon: 'Calendar',
         description:
           'Bucks grow new antlers in velvet from spring to late summer, rub them clean in fall, and usually shed them in January.',
       },
       {
         title: 'Fawns Left Alone On Purpose',
+        image: '/wildlife/White-tail Deer/deer-fawn-alone.png',
         icon: 'EyeOff',
         description:
           'Spotted fawns are born in late May or early June. The doe leaves them hidden for hours and returns to nurse — a fawn alone is almost never abandoned.',
       },
       {
         title: 'Protective Mothers',
+        image: '/wildlife/White-tail Deer/deer-mothers.png',
         icon: 'ShieldCheck',
         description:
           'In June and early July, does guarding fawns may charge dogs — and sometimes people — striking with their sharp front hooves.',
       },
       {
         title: 'The November Rut',
+        image: '/wildlife/White-tail Deer/deer-rut.png',
         icon: 'Flame',
         description:
           'During the breeding season, bucks travel constantly, spar with rivals, and are far less cautious — on trails and on roads.',
       },
       {
         title: 'Winter Deer Yards',
+        image: '/wildlife/White-tail Deer/deer-yards.png',
         icon: 'Wind',
         description:
           'When snow gets deep, deer gather in sheltered "yards" with food and cover. Snow deeper than about 40 cm makes moving and feeding hard.',
@@ -256,9 +276,9 @@ export const WHITE_TAILED_DEER = {
   ],
 
   gallery: [
-    { src: '/wildlife/White-tail Deer/deer-buck.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · London, Ontario' },
-    { src: '/wildlife/White-tail Deer/deer-fawn.jpg', credit: 'Mélanie Plante · CC BY 2.0 · Parc du Bic, Quebec' },
-    { src: '/wildlife/White-tail Deer/deer-gatineau.jpg', credit: 'Padraic / Wikimedia Commons · CC BY-SA 3.0 · Gatineau Park, Quebec' },
+    '/wildlife/White-tail Deer/deer-gallery-1.jpg',
+    '/wildlife/White-tail Deer/deer-gallery-2.jpg',
+    '/wildlife/White-tail Deer/deer-gallery-3.jpg',
   ],
 };
 

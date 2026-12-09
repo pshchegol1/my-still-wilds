@@ -1,0 +1,37 @@
+/* Следы лап: фиксированный слой под содержимым страницы */
+.paw-trail {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.paw-trail__print {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 96px;
+  height: 120px;
+  opacity: 0;
+  visibility: hidden;
+  will-change: transform, opacity;
+  color: rgb(var(--paw-rgb));
+  filter: drop-shadow(0 0 12px rgba(var(--paw-rgb), 0.3));
+}
+.paw-trail__shape {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: currentColor;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
+}
+/* рисунок можно подменить через --paw-left / --paw-right (prop prints у PawTrail) */
+.paw-trail__shape--left {
+  -webkit-mask-image: var(--paw-left, url('/icons/wildlife/paw-print-left.png'));
+  mask-image: var(--paw-left, url('/icons/wildlife/paw-print-left.png'));
+}
+.paw-trail__shape--right {
+  -webkit-mask-image: var(--paw-right, url('/icons/wildlife/paw-print-right.png'));
+  mask-image: var(--paw-right, url('/icons/wildlife/paw-print-right.png'));
+}

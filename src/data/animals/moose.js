@@ -56,7 +56,15 @@ export const MOOSE = {
   shortNamePlural: 'Moose',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  // следы копыт лося вместо медвежьих лап (рисунок пользователя)
+  pawTrail: true,
+  pawTrailRgb: '224, 184, 74',
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-moose-left.png',
+    right: '/icons/wildlife/paw-print-moose-right.png',
+  },
   image: '/wildlife/Moose/moose-hero.jpg',
+  distanceImage: '/wildlife/Moose/moose-distance.jpg',
   heroVideo: '/wildlife/Moose/moose-hero.mp4',
   heroCredit: 'Photo: Rrburke / Wikimedia Commons · CC BY-SA 3.0 · Algonquin Provincial Park',
   description:
@@ -86,40 +94,43 @@ export const MOOSE = {
     title: 'More Dangerous Than',
     highlight: 'They Look',
     accent: '#9ab973',
+    // цвета карточек — из палитры иконок: приглушённый лесной зелёный и золото ободка
+    cardTint: '104, 138, 88',
+    cardBorder: 'rgba(181, 150, 79, 0.38)',
     cards: [
       {
         title: 'Injure More People Than Bears',
-        image: '/wildlife/Moose/Ellipse 89.png',
+        image: '/wildlife/Moose/moose-chase.png',
         description:
           'In Canada, moose injure far more people annually than bears. Their size and unpredictability make them extremely dangerous. A kick from a moose hoof can kill a person instantly. Never underestimate a moose because it is not a predator.',
       },
       {
         title: 'Biggest Road Hazard In Canada',
-        image: '/wildlife/Moose/Ellipse 90.png',
+        image: '/wildlife/Moose/moose-road-hazard.png',
         description:
           'Moose are the most dangerous wildlife hazard on Canadian roads — especially in Newfoundland, Ontario, and Alberta. Their legs are long enough that a collision sends their body through the windshield. Drive slowly at dawn and dusk in moose territory.',
       },
       {
         title: 'Cow With Calves Is Extremely Dangerous',
-        image: '/wildlife/Moose/Ellipse 92.png',
+        image: '/wildlife/Moose/moose-cow-calf.png',
         description:
           'A mother moose protecting her calves will charge without hesitation or warning. Spring and early summer are the most dangerous times. If you see a calf, the mother is extremely close. Back away immediately and put a large tree between you and her.',
       },
       {
         title: 'Rut Season — October To November',
-        image: '/wildlife/Moose/Ellipse 91.png',
+        image: '/wildlife/Moose/moose-rut.png',
         description:
           'Bull moose during rut season are highly aggressive and unpredictable. They will charge vehicles, people, and other animals. Antlers can span 1.8 metres. A charging bull moose during rut is extremely dangerous — give maximum distance.',
       },
       {
         title: 'They Blend Into Forest',
-        image: '/wildlife/Moose/Ellipse 93.png',
+        image: '/wildlife/Moose/moose-forest.png',
         description:
           'Despite being enormous, moose are surprisingly difficult to spot in dense forest. Their dark brown coat blends with shadows and tree trunks. You can walk to within metres of a moose without seeing it — especially in dense brush.',
       },
       {
         title: 'Strong Swimmers',
-        image: '/wildlife/Moose/Ellipse 88.png',
+        image: '/wildlife/Moose/moose-swim.png',
         description:
           'Moose are excellent swimmers and can cross large lakes and rivers with ease. They often wade in water to cool down and feed on aquatic plants. Never approach a moose in or near water — they are more aggressive when cornered near water.',
       },
@@ -133,9 +144,9 @@ export const MOOSE = {
     calloutText:
       'A moose can weigh up to 700 kg. Their legs are so tall that in a collision, the body comes directly through the windshield — not over the hood like a deer. This makes moose collisions far more deadly than deer collisions. Newfoundland has the highest moose-vehicle collision rate in Canada.',
     tips: [
-      { title: 'Drive Slowly At Night', text: 'Moose are most active at dawn and dusk. Their dark coat makes them nearly invisible at night. Slow down significantly in posted moose zones.' },
-      { title: 'Watch For Yellow Signs', text: 'Moose warning signs are placed in known crossing areas. Take them seriously — reduce speed immediately when you see them.' },
-      { title: 'Use High Beams', text: 'Use high beams on rural roads at night when no other vehicles are present. Watch for eye shine from the sides of the road.' },
+      { title: 'Drive Slowly At Night', image: '/icons/attractions/night-drive.svg', text: 'Moose are most active at dawn and dusk. Their dark coat makes them nearly invisible at night. Slow down significantly in posted moose zones.' },
+      { title: 'Watch For Yellow Signs', image: '/icons/attractions/moose-sign.png', text: 'Moose warning signs are placed in known crossing areas. Take them seriously — reduce speed immediately when you see them.' },
+      { title: 'Use High Beams', image: '/icons/attractions/high-beam.png', imageWidth: '58px', text: 'Use high beams on rural roads at night when no other vehicles are present. Watch for eye shine from the sides of the road.' },
     ],
   },
 

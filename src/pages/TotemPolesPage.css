@@ -1,0 +1,56 @@
+/* Hero страницы Totem Poles: тёмный градиент с тёплым песочным отсветом,
+   без фотографии (фото пока нет). */
+.totem-page .tp-hero {
+  background:
+    radial-gradient(120% 100% at 80% 0%, rgba(216, 198, 160, 0.16) 0%, transparent 55%),
+    radial-gradient(90% 90% at 10% 100%, rgba(56, 161, 105, 0.12) 0%, transparent 60%),
+    linear-gradient(180deg, #0b0f0c 0%, var(--sw-bg) 70%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Рисунок тотема на заднем плане шапки: крупный, полупрозрачный, с мягким
+   свечением; низ растворяется в фон страницы. */
+.totem-page .tp-hero__pole {
+  position: absolute;
+  top: 84px;
+  bottom: -8%;
+  right: 20%;
+  aspect-ratio: 604 / 749;
+  background: url('/totem/totem-pole-line.png') center / contain no-repeat;
+  opacity: 0.4;
+  filter: drop-shadow(0 0 28px rgba(110, 231, 161, 0.35));
+  -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 96%);
+  mask-image: linear-gradient(to bottom, #000 62%, transparent 96%);
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .totem-page .tp-hero__pole { right: 50%; transform: translateX(50%); top: 4%; bottom: -10%; opacity: 0.22; }
+}
+
+/* Лента времени: вертикальная линия слева, кружки у каждой записи */
+.totem-page .tp-timeline {
+  position: relative;
+  margin: 0 0 0 8px;
+  padding: 0 0 0 30px;
+  list-style: none;
+  border-left: 2px solid rgba(110, 231, 161, 0.3);
+}
+.totem-page .tp-timeline__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 26px;
+}
+.totem-page .tp-timeline__item:last-child { padding-bottom: 0; }
+.totem-page .tp-timeline__item::before {
+  content: '';
+  position: absolute;
+  left: -39px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--sw-bg);
+  border: 2px solid #6ee7a1;
+}

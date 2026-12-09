@@ -62,7 +62,15 @@ export const WOOD_BISON = {
   shortName: 'Bison',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  // следы копыт бизона вместо медвежьих лап (рисунок пользователя)
+  pawTrail: true,
+  pawTrailRgb: '214, 168, 64',
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-bison-left.png',
+    right: '/icons/wildlife/paw-print-bison-right.png',
+  },
   image: '/wildlife/Bison/bison-hero.jpg',
+  distanceImage: '/wildlife/Bison/bison-distance.jpg',
   heroVideo: '/wildlife/Bison/bison-hero.mp4',
   heroCredit: 'Photo: Alan Sim / Wikimedia Commons · CC BY-SA 2.0 · Fort Providence, NWT',
   description:
@@ -96,36 +104,42 @@ export const WOOD_BISON = {
       {
         title: 'Bigger Than Plains Bison',
         icon: 'Compass',
+        image: '/wildlife/Bison/bison-bigger.png',
         description:
           "The wood bison is the largest land mammal in North America, outweighing even its well-known plains cousin. Bulls can top 1,000 kg. Their size does not make them slow — they are powerful, fast, and unpredictable.",
       },
       {
         title: 'Calm Looking, Instantly Dangerous',
         icon: 'AlertTriangle',
+        image: '/wildlife/Bison/bison-calm.png',
         description:
           'A grazing bison can look completely docile one moment and charge the next, with no visible warning. Most injuries happen when people approach too closely for a photo, misreading calm behaviour as safe.',
       },
       {
         title: 'Faster Than Any Human',
         icon: 'RunningFigure',
+        image: '/wildlife/Bison/bison-fast.png',
         description:
           'Despite their massive size, bison can run up to 56 km/h — far faster than the fastest human sprinter. You cannot outrun a charging bison. Distance and awareness are your only real defence.',
       },
       {
         title: 'Rut Season — July To September',
         icon: 'Calendar',
+        image: '/wildlife/Bison/bison-rut.png',
         description:
           'Bulls become significantly more aggressive during the summer rut, competing loudly and physically for mates. Bison are at their most unpredictable during this period — give extra distance.',
       },
       {
         title: 'Roam The Boreal Forest',
         icon: 'EyeOff',
+        image: '/wildlife/Bison/bison-forest.png',
         description:
           "Unlike the open-prairie herds most people picture, wood bison live in forested wetlands and meadows across the NWT, northern Alberta, and the Yukon. They can appear suddenly from treelines or along roadways.",
       },
       {
         title: 'Strong Swimmers',
         icon: 'Wind',
+        image: '/wildlife/Bison/bison-swim.png',
         description:
           'Wood bison cross rivers and lakes with ease as part of their seasonal movements. Herds are regularly spotted fording the Liard and Mackenzie river systems in the Northwest Territories.',
       },
@@ -266,9 +280,9 @@ export const WOOD_BISON = {
   ],
 
   gallery: [
-    { src: '/wildlife/Bison/bison-hero.jpg', credit: 'Alan Sim · CC BY-SA 2.0 · Fort Providence, NWT' },
-    { src: '/wildlife/Bison/bison-forest.jpg', credit: 'Alan Sim · CC BY-SA 2.0 · Fort Providence, NWT' },
-    { src: '/wildlife/Bison/bison-elkisland.jpg', credit: 'Khoshhat · CC BY 4.0 · Elk Island NP' },
+    '/wildlife/Bison/bison-gallery-1.jpg',
+    '/wildlife/Bison/bison-gallery-2.jpg',
+    '/wildlife/Bison/bison-gallery-3.jpg',
   ],
 };
 

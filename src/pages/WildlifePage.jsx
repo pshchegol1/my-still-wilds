@@ -5,8 +5,20 @@ import { MapPin, AlertTriangle, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { navigate, navigateToAnimal } from '../router';
 import { WILDLIFE_CATEGORIES } from '../data/animals/all-wildlife';
 import CountUp from '../components/CountUp';
+import Atmosphere from '../components/Atmosphere';
 import { useMagicReveal } from '../hooks/useMagicReveal';
 import './WildlifePage.css';
+
+// id раздела -> тема сияния: опасные — оранжевое, осторожно — золотое,
+// безопасные — зелёное. Модульная константа, чтобы ссылка была стабильна.
+const WILDLIFE_ATMOSPHERE_SECTIONS = [
+  ['dangerous', 'wildlife'],
+  ['caution', 'caution'],
+  ['large-mammals', 'provinces'],
+  ['small-mammals', 'provinces'],
+  ['marine-life', 'provinces'],
+  ['birds', 'provinces'],
+];
 
 const RISK_LEVELS = {
   danger: { color: '#e08a4a', bg: 'rgba(222, 107, 50, 0.15)', border: 'rgba(222, 107, 50, 0.45)' },
@@ -72,6 +84,10 @@ export default function WildlifePage() {
 
   return (
     <div ref={rootRef} className="wildlife-page min-h-screen bg-sw-bg text-sw-text">
+      {/* Закреплённый слой: плавающая энергия (сферы и текучие линии) едет за страницей,
+          цвет меняется по категориям. Контент выше него (main — relative z-10). */}
+      <Atmosphere variant="wildlife" sections={WILDLIFE_ATMOSPHERE_SECTIONS} liftFrom={0.35} />
+
       <SiteNav backLabel="Back to Home" onBack={() => navigate('/#wildlife')} />
 
       {/* Hero Banner */}
@@ -146,7 +162,7 @@ export default function WildlifePage() {
                 <img src="/icons/map frame.svg" alt="" className="w-9 h-9 shrink-0" />
                 <div>
                   <p className="type-stat text-2xl leading-tight text-sw-blue"><CountUp value={13} delay={1050} /></p>
-                  <p className="uppercase tracking-wide text-[14px] text-gray-300">Provinces</p>
+                  <p className="uppercase tracking-wide text-[14px] text-gray-300">Provinces &amp; Territories</p>
                 </div>
               </div>
             </div>
@@ -155,7 +171,7 @@ export default function WildlifePage() {
       </section>
 
       {/* Wildlife Categories */}
-      <main className="max-w-[1440px] mx-auto px-6 pt-12 pb-16 space-y-20">
+      <main className="relative z-10 max-w-[1440px] mx-auto px-6 pt-12 pb-16 space-y-20">
 
         {CATEGORIES.map(({ id, key, level, icon: Icon, title }) => {
           const cat = WILDLIFE_CATEGORIES[key];
@@ -240,9 +256,9 @@ function AnimalCard({ animal, level }) {
 
 function RiskBadge({ level, className = '' }) {
   const riskConfig = {
-    danger: { icon: AlertTriangle, text: '#e08a4a', solid: '#D96B32', border: 'rgba(222, 107, 50, 0.45)', bg: 'rgba(222, 107, 50, 0.15)', label: 'Dangerous' },
-    caution: { icon: AlertCircle, text: '#e0b84a', solid: '#c99a2e', border: 'rgba(224, 184, 74, 0.45)', bg: 'rgba(224, 184, 74, 0.12)', label: 'Caution' },
-    safe: { icon: CheckCircle2, text: '#6ee7a1', solid: '#38a169', border: 'rgba(56, 161, 105, 0.45)', bg: 'rgba(56, 161, 105, 0.12)', label: 'Safe' },
+    danger: { icon: AlertTriangle, text: '#e08a4a', solid: '#D96B32', border: 'rgba(222, 107, 50, 0.45)', edge: 'rgba(222, 107, 50, 0.75)', bg: 'rgba(222, 107, 50, 0.14)', label: 'Dangerous' },
+    caution: { icon: AlertCircle, text: '#e0b84a', solid: '#c99a2e', border: 'rgba(224, 184, 74, 0.45)', edge: 'rgba(224, 184, 74, 0.75)', bg: 'rgba(224, 184, 74, 0.14)', label: 'Caution' },
+    safe: { icon: CheckCircle2, text: '#6ee7a1', solid: '#38a169', border: 'rgba(56, 161, 105, 0.45)', edge: 'rgba(110, 231, 161, 0.7)', bg: 'rgba(56, 161, 105, 0.14)', label: 'Safe' },
   };
 
   const risk = riskConfig[level];
@@ -251,7 +267,14 @@ function RiskBadge({ level, className = '' }) {
   return (
     <span
       className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 backdrop-blur-md ${className}`}
-      style={{ color: risk.text, borderColor: risk.border, background: risk.bg }}
+      // Тёмная подложка под цветным оттенком: значок читается и на светлых фото
+      // (снег, туман, небо), а не только на тёмных
+      style={{
+        color: risk.text,
+        borderColor: risk.edge,
+        background: `linear-gradient(${risk.bg}, ${risk.bg}), rgba(8, 14, 22, 0.82)`,
+        boxShadow: '0 2px 10px rgba(0, 0, 0, 0.35)',
+      }}
     >
       <Icon className="h-3.5 w-3.5 shrink-0" />
       {risk.label}

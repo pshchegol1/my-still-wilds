@@ -580,17 +580,622 @@ export const KEJIMKUJIK = {
 
   trailsNote: {
     title: 'Off-Season: Trails Are Not Patrolled',
-    text: 'From November 1 to the Victoria Day weekend, trails are not maintained or patrolled and you are responsible for your own safety. At Seaside, keep back from the water’s edge on Port Joli Head — rogue waves can surge onto the rocks.',
+    text: 'Parks Canada does not rank its trails by popularity, so this list starts with the park’s best-known walks, then the Seaside coast and the backcountry loops. From November 1 to the Victoria Day weekend trails are not maintained or patrolled and you are responsible for your own safety. At Seaside, keep back from the water’s edge on Port Joli Head, where rogue waves can surge onto the rocks.',
   },
 
   trailsUrl: 'https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking',
   trailsLinkLabel: 'All Trails On Parks Canada',
   trails: [
-    { name: 'Mill Falls', length: '2 km return', area: 'Mersey River', difficulty: 'Easy' },
-    { name: 'Hemlocks and Hardwoods', length: '5 km loop', area: 'Old-growth forest', difficulty: 'Easy' },
-    { name: 'Harbour Rocks', length: '2.8 km one way', area: 'Kejimkujik Seaside', difficulty: 'Easy' },
-    { name: 'Port Joli Head', length: '4.4 km loop', area: 'Kejimkujik Seaside', difficulty: 'Hard' },
-    { name: 'Channel Lake', length: '24 km loop', area: 'Backcountry', difficulty: 'Hard' },
+    {
+      "name": "Hemlocks and Hardwoods",
+      "length": "5 km loop",
+      "area": "Old-growth forest",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "Parks Canada lists Hemlocks and Hardwoods as an easy, self-guided 5 km loop through hemlocks about 300 years old.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "300-year-old hemlocks",
+                "text": "Some of the oldest trees in Nova Scotia, according to Parks Canada."
+              },
+              {
+                "title": "Hemlock boardwalk",
+                "text": "A boardwalk crosses the sensitive roots of the old hemlocks."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "No bikes",
+                "text": "A superintendent’s notice signed April 13, 2026 prohibits bicycles and pedal-assist e-bikes on this trail until further notice."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are open but not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s hiking list gives no walking time or trailhead directions for this trail."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Mill Falls",
+      "length": "1.3 km one way",
+      "time": "20 min one way",
+      "area": "Mersey River",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "The trail starts behind the Visitor Centre and follows the Mersey River downstream to a viewing area by a picnic shelter. The falls are best seen in spring.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Spring falls",
+                "text": "Parks Canada says Mill Falls is viewed in spring from a viewing area beside a picnic shelter."
+              },
+              {
+                "title": "Short and easy",
+                "text": "The trail page lists 1.3 km one way, about 20 minutes, rated easy."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Shared trail",
+                "text": "The hiking list marks this as a shared-use trail, so watch for bikers."
+              },
+              {
+                "title": "Two lengths",
+                "text": "The trail page says 1.3 km one way; the hiking list says 2 km return."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are open but not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Mill Falls Trail",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking/mill-falls"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Ukme’k Trail",
+      "length": "6.3 km one way",
+      "time": "1.5–2 hours one way",
+      "area": "Mersey River",
+      "difficulty": "Moderate",
+      "level": "caution",
+      "details": {
+        "lead": "Parks Canada calls Ukme’k its newest trail. It winds along the forested banks of the Mersey River and can be walked in either direction.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Along the Mersey",
+                "text": "The trail runs from flat ground to gently rolling terrain with short steep sections, between 92 m and 116 m elevation."
+              },
+              {
+                "title": "Linked trails",
+                "text": "It connects the Mill Falls, Beech Grove and Mersey River trails, using the new Mill Falls Bridge."
+              },
+              {
+                "title": "Name",
+                "text": "Parks Canada says Ukme’k means “twisted” in Mi’kmaq."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Several trailheads",
+                "text": "Start at Mill Falls, the Flowing Waters Trail parking lot or the Mersey River Trail parking lot."
+              },
+              {
+                "title": "Bike features",
+                "text": "Optional technical features such as rock crossings and berms are marked, and an easy route is always shown. Ride to your ability."
+              },
+              {
+                "title": "Winter conditions",
+                "text": "Trails are open but not maintained or patrolled from November 1 to Victoria Day weekend. Expect washouts, flooding and downed trees."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Length conflict",
+            "text": "The table lists 6.3 km one way, while the intro says 13.5 km from Mill Falls to Merrymakedge “almost entirely on trails”. The page does not explain the difference."
+          },
+          {
+            "label": "Not found",
+            "text": "The page gives no surface description beyond a dirt trail bed and no bike rules of its own."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: Ukme’k Trail",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking/ukmek"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Slapfoot Trail",
+      "length": "3.7 km one way",
+      "area": "Kejimkujik Lake shore",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "Parks Canada describes Slapfoot as a busy shared-use trail along the forested shore of Kejimkujik Lake.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Lake shoreline",
+                "text": "The trail skirts the forested shore of Kejimkujik Lake."
+              },
+              {
+                "title": "Merrymakedge tower",
+                "text": "A viewing tower and picnic area stand at Merrymakedge P1."
+              },
+              {
+                "title": "Granite boulders",
+                "text": "Near Jakes Landing the trail climbs steeply through granite boulders."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Five access points",
+                "text": "Reach it from Meadow Beach, Jeremy’s Bay Campground, Jim Charles Point, Jakes Landing or Merrymakedge."
+              },
+              {
+                "title": "Busy trail",
+                "text": "Parks Canada asks you to watch for other trail users."
+              },
+              {
+                "title": "No smoking on trails",
+                "text": "A notice signed May 15, 2026 prohibits smoking on or within 9 m of a trail, and on beaches."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s hiking list gives no walking time for this trail and no page of its own."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Harbour Rocks",
+      "status": {
+        "label": "Winter access",
+        "level": "caution",
+        "until": "2027-05-21"
+      },
+      "length": "2.8 km one way",
+      "area": "Kejimkujik Seaside",
+      "difficulty": "Easy",
+      "level": "safe",
+      "details": {
+        "lead": "The trail crosses coastal forest, bogs and barrens to St. Catherine’s River Beach and Harbour Rocks, with a viewing platform and a scope for seals and seabirds.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Seals and seabirds",
+                "text": "A viewing platform and viewing scope look over the coast."
+              },
+              {
+                "title": "Coastal barrens",
+                "text": "The route passes through forest and bog before opening onto coastal barrens."
+              },
+              {
+                "title": "Piping plovers",
+                "text": "The page mentions piping plovers nesting on the beach."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Beach closures",
+                "text": "Park staff close the beach to public access during the plover nesting season."
+              },
+              {
+                "title": "No bikes",
+                "text": "A superintendent’s notice signed April 13, 2026 prohibits bicycles and pedal-assist e-bikes on this trail until further notice."
+              },
+              {
+                "title": "No clam harvest",
+                "text": "Harvesting soft-shell clams in the lagoons at Little Port Joli Basin and St. Catherine’s River is prohibited."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Remote",
+            "text": "Seaside is about 93–99 km by road from the main park (Parks Canada pages disagree), and help may take a long time."
+          },
+          {
+            "label": "Not found",
+            "text": "The hiking list gives no walking time for this trail."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Port Joli Head",
+      "status": {
+        "label": "Winter access",
+        "level": "caution",
+        "until": "2027-05-21"
+      },
+      "length": "4.4 km loop",
+      "area": "Kejimkujik Seaside",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "The loop branches from the Harbour Rocks trail, crosses a bog to a viewing platform over Boyds Cove and follows the coast out to Port Joli Head.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Boyds Cove",
+                "text": "A viewing platform looks over the cove after the bog crossing."
+              },
+              {
+                "title": "Rocky headland",
+                "text": "The route follows the coast to Port Joli Head."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Rogue waves",
+                "text": "Keep back from the water’s edge. Parks Canada warns that rogue waves can wash across the rocks."
+              },
+              {
+                "title": "No bikes",
+                "text": "A superintendent’s notice signed April 13, 2026 prohibits bicycles and pedal-assist e-bikes on this trail until further notice."
+              },
+              {
+                "title": "Dogs on leash",
+                "text": "Parks Canada says dogs must be kept on a leash."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "Parks Canada’s hiking list gives no walking time or elevation for this loop."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/rando-hiking"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Channel Lake",
+      "length": "24 km loop",
+      "time": "Overnight",
+      "area": "Backcountry",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "An overnight backcountry loop from the Big Dam Lake parking lot: 5 km to Campsite 17, 10.5 km to Campsite 5, then 11 km back.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Esker ridge",
+                "text": "The route crosses a high esker ridge."
+              },
+              {
+                "title": "Two campsites",
+                "text": "Campsites 17 and 5 sit along the loop."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Still Brook crossing",
+                "text": "You must wade Still Brook, about 2 m wide, just before Campsite 5. In spring flood and other high water it is impassable, so ask park staff about water levels first."
+              },
+              {
+                "title": "Register first",
+                "text": "Register for backcountry camping at the Visitor Centre. Reservations are recommended."
+              },
+              {
+                "title": "No bikes",
+                "text": "A superintendent’s notice signed April 13, 2026 prohibits bicycles and pedal-assist e-bikes on this trail until further notice."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Not found",
+            "text": "The backcountry page gives no permit fee, no rating beyond “difficult” on the hiking list, and no water-treatment advice. It was last modified August 6, 2025."
+          },
+          {
+            "label": "Gear",
+            "text": "Parks Canada requires suitable footwear and the ability to read a map, use a compass and carry a heavy pack for long distances. Trails are marked with brightly coloured markers."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: wilderness hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/camping/arriere-back/ap-randonee-hiking-bc"
+        },
+        "checked": "December 2026"
+      }
+    },
+    {
+      "name": "Liberty Lake",
+      "length": "60.5 km one way",
+      "time": "4–5 days",
+      "area": "Backcountry",
+      "difficulty": "Difficult",
+      "level": "danger",
+      "details": {
+        "lead": "A wild-country route from the Big Dam Lake parking lot to the Eel Weir on the Lower Mersey River, passing campsites 45, 42, W1 and 28.",
+        "columns": [
+          {
+            "title": "Highlights",
+            "icon": "/icons/attractions/ph_sparkle-thin.svg",
+            "items": [
+              {
+                "title": "Wild-country route",
+                "text": "The trail varies from a 3 m wide woods road to a narrow path."
+              },
+              {
+                "title": "Side trips",
+                "text": "A 12.5 km return side trip follows the West River to Campsite 22, and a 15 km return trip follows Fire Tower Road."
+              }
+            ]
+          },
+          {
+            "title": "Tips",
+            "icon": "/icons/attractions/ph_lightbulb-thin.svg",
+            "items": [
+              {
+                "title": "Four to five days",
+                "text": "Parks Canada says four days is ample, and experienced hikers prefer five."
+              },
+              {
+                "title": "Best in autumn",
+                "text": "The page says autumn is best. In spring, expect wet feet nearly every day."
+              },
+              {
+                "title": "Bikes banned in part",
+                "text": "Bicycles are prohibited from the Big Dam parking lot to Lucifee Brook, under the April 13, 2026 notice."
+              }
+            ]
+          }
+        ],
+        "practical": [
+          {
+            "label": "Length conflict",
+            "text": "The hiking list gives 56 km one way, the backcountry page heading says 60.5 km and its five segments add up to 63 km."
+          },
+          {
+            "label": "Not found",
+            "text": "The page gives no permit fee and no water-treatment advice. It was last modified August 6, 2025."
+          },
+          {
+            "label": "Petroglyphs",
+            "text": "A notice signed April 29, 2026 prohibits entering Mi’kmaw petroglyph sites without authorization. Eel Weir is one of the named areas."
+          },
+          {
+            "label": "Gear",
+            "text": "Parks Canada requires suitable footwear and the ability to read a map, use a compass and carry a heavy pack for long distances. Watch the markers closely near the West River headwaters."
+          },
+          {
+            "label": "Winter",
+            "text": "From November 1 to Victoria Day weekend trails are not maintained or patrolled. Expect washed-out or flooded sections and downed trees. The Big Dam and Eel Weir roads are gated from early November, which lengthens the walk to some trailheads."
+          },
+          {
+            "label": "Admission",
+            "text": "From November 1 to Victoria Day weekend there are no entry fees. In the 2026 season daily admission was adult $7.25, senior $6.25, family or group $15.00, and youth free."
+          },
+          {
+            "label": "Contact",
+            "text": "3005 Main Parkway, Maitland Bridge NS. Administration 902-682-2770 (Monday to Friday, 8:30 a.m. to 4:30 p.m.), kejimkujik@pc.gc.ca. Visitor Centre 902-682-2772, mid-May to October."
+          },
+          {
+            "label": "Emergency",
+            "text": "Call 911 and be prepared to wait for help. For wildfire, boating accident, lost person, injury or wildlife emergency, Parks Canada also lists 1-800-565-2224."
+          }
+        ],
+        "link": {
+          "label": "Parks Canada: wilderness hiking",
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/activ/camping/arriere-back/ap-randonee-hiking-bc"
+        },
+        "checked": "December 2026"
+      }
+    }
   ],
 
   gettingThere: [

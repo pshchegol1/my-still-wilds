@@ -136,7 +136,7 @@ export default function ParksPage() {
                 <img src="/icons/people frame.svg" alt="" className="w-9 h-9 shrink-0" />
                 <div>
                   <p className="type-stat text-2xl leading-tight text-[#E86349]">{PARK_STATS.visitors}</p>
-                  <p className="uppercase tracking-wide text-[14px] text-gray-300">Annual Visitors</p>
+                  <p className="uppercase tracking-wide text-[14px] text-gray-300">Banff Visitors (2022–23)</p>
                 </div>
               </div>
 

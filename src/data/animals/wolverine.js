@@ -31,7 +31,11 @@
 // - Видео: свободного видео дикой росомахи (не зоопарк) найти не удалось
 //   — на Pexels росомах нет вообще. heroVideo не задан, в шапке фото.
 // - Фото (все public domain, US National Park Service):
-//   * wolverine-hero.jpg — самка "Joni" с двумя детёнышами, фотоловушка
+//   * wolverine-main.jpg — фото предоставлено владельцем сайта (шапка и
+//     карточка дистанции); автор и место съёмки не проверены.
+//   * wolverine-gallery-1..3.jpg — фото предоставлены владельцем сайта
+//     (галерея); автор и место съёмки не проверены, подписей нет.
+//   * wolverine-hero.jpg (больше не используется) — самка "Joni" с двумя детёнышами, фотоловушка
 //     NPS / Cascades Carnivore Project, Mount Rainier NP (Вашингтон, США)
 //     — дикая особь; обрезаны служебные полосы с датой/температурой.
 //   * wolverine-snow.jpg — тот же проект, фотоловушка у исследовательской
@@ -47,10 +51,14 @@ export const WOLVERINE = {
   shortName: 'Wolverine',
   tag: 'Caution — Wild Animal',
   level: 'caution',
-  image: '/wildlife/Wolverine/wolverine-hero.jpg',
-  // На кадре фотоловушки животные в самом низу — без сдвига они
-  // оказываются под заголовком и панелью Quick Facts.
-  heroZoomPan: 'scale(1.6) translate(4%, -18%)',
+  pawTrail: true,
+  pawTrailRgb: '201, 154, 46', // золотисто-коричневые следы (акцент страницы)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-wolverine-left.png',
+    right: '/icons/wildlife/paw-print-wolverine-right.png',
+  },
+  image: '/wildlife/Wolverine/wolverine-main.jpg',
+  heroObjectPosition: 'center 0%', // морда в верхней части кадра
   description:
     "The ghost of Canada's mountains — a solitary, rarely seen member of the weasel family that crosses entire ranges in search of food. Wolverines pose almost no risk to people; the real danger runs the other way, as winter disturbance near dens can drive mothers to abandon their young.",
 
@@ -81,36 +89,42 @@ export const WOLVERINE = {
     cards: [
       {
         title: 'Enormous, Solitary Ranges',
+        image: '/wildlife/Wolverine/wolverine-ranges.png',
         icon: 'Compass',
         description:
           'A male wolverine can roam a territory of up to 1,580 km². They live alone and at very low densities, which is why even park biologists rarely see one in person.',
       },
       {
         title: 'Over The Mountain, Not Around',
+        image: '/wildlife/Wolverine/wolverine-mountain.png',
         icon: 'Footprints',
         description:
           'Wolverines often travel straight over mountain ranges instead of going around them, moving from valley bottoms up to alpine tundra and back down again.',
       },
       {
         title: 'Hunter And Scavenger',
+        image: '/wildlife/Wolverine/wolverine-hunter.png',
         icon: 'PawPrint',
         description:
           'They can kill caribou and mountain goats, but much of their diet comes from carcasses left by other predators or avalanches — plus marmots, porcupines, roots, and berries.',
       },
       {
         title: 'Snow Dens In Late Winter',
+        image: '/wildlife/Wolverine/wolverine-den.png',
         icon: 'Calendar',
         description:
           'Pregnant females climb to high elevations in late winter and den under deep snow among boulders. Skiers, heli-skiers, and snowmobiles nearby can cause them to abandon the den.',
       },
       {
         title: 'Fierce For Their Size',
+        image: '/wildlife/Wolverine/wolverine-fierce.png',
         icon: 'Flame',
         description:
           'Despite weighing about as much as a medium dog, wolverines are reported to defend a carcass even against much larger predators. Never try to get between one and its food.',
       },
       {
         title: 'A Species Of Special Concern',
+        image: '/wildlife/Wolverine/wolverine-concern.png',
         icon: 'AlertTriangle',
         description:
           'Wolverines have disappeared from much of southern and eastern Canada. Highways, habitat loss, trapping, and a warming climate that shrinks deep spring snow all threaten them.',
@@ -250,9 +264,9 @@ export const WOLVERINE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Wolverine/wolverine-arctic.jpg', credit: 'S. Behrns / NPS · Public domain · Gates of the Arctic NP' },
-    { src: '/wildlife/Wolverine/wolverine-snow.jpg', credit: 'NPS / Cascades Carnivore Project · Public domain' },
-    { src: '/wildlife/Wolverine/wolverine-rock.jpg', credit: 'NPS · Public domain' },
+    '/wildlife/Wolverine/wolverine-gallery-1.jpg',
+    '/wildlife/Wolverine/wolverine-gallery-2.jpg',
+    '/wildlife/Wolverine/wolverine-gallery-3.jpg',
   ],
 };
 

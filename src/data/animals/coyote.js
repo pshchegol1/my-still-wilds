@@ -57,10 +57,12 @@
 //   * heroImage/постер — Wikimedia Commons, "My neighborhood coyote",
 //     автор Thomas Quine, CC BY 2.0 — городской снимок (переход,
 //     тротуар), иллюстрирует тему "встречается даже в городе".
-//   * coyote-yellowknife.jpg (галерея) — Wikimedia Commons, "Arctic
+//   * coyote-yellowknife.jpg (в галерее больше не используется) — Wikimedia Commons, "Arctic
 //     coyote in Yellowknife, NWT", автор Marke Clinger, CC BY 2.0.
-//   * coyote-highpark.jpg (галерея) — Wikimedia Commons, "Coyote in High
+//   * coyote-highpark.jpg (в галерее больше не используется) — Wikimedia Commons, "Coyote in High
 //     Park" (Торонто), автор NiceDerangedEpitaph89, CC BY-SA 4.0.
+//   * coyote-gallery-1..3.jpg — фото предоставлены владельцем сайта;
+//     автор, место и дикая/вольерная съёмка не проверены.
 //   * heroVideo — файл пользователя "20261103 113253.mp4" (койот в
 //     зарослях у воды, поздняя осень), перекодирован в coyote-hero.mp4
 //     (H.264, без звука). Раньше здесь было видео с Pexels (Salim Da).
@@ -71,7 +73,14 @@ export const COYOTE = {
   shortName: 'Coyote',
   tag: 'Caution — Wild Animal',
   level: 'caution',
+  pawTrail: true,
+  pawTrailRgb: '214, 156, 92', // песочно-рыжие следы
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-coyote-left.png',
+    right: '/icons/wildlife/paw-print-coyote-right.png',
+  },
   image: '/wildlife/CAYOTE/coyote-hero.jpg',
+  distanceImage: '/wildlife/CAYOTE/coyote-distance.jpg',
   heroVideo: '/wildlife/CAYOTE/coyote-hero.mp4',
   heroCredit: 'Photo: Thomas Quine / Wikimedia Commons · CC BY 2.0',
   description:
@@ -104,36 +113,42 @@ export const COYOTE = {
     cards: [
       {
         title: 'Found In Every Province',
+        image: '/wildlife/CAYOTE/coyote-every-province.png',
         icon: 'Compass',
         description:
           'Coyotes are the most widespread and adaptable wild canid in North America, thriving everywhere from Arctic tundra to Prairie grassland to downtown parks and ravines in major cities.',
       },
       {
         title: 'Eastern Coyotes Are Part Wolf',
+        image: '/wildlife/CAYOTE/coyote-part-wolf.png',
         icon: 'PawPrint',
         description:
           "Coyotes in Ontario, Quebec, and Atlantic Canada are often larger \"coywolf\" hybrids, carrying wolf and even domestic dog ancestry. This is why eastern coyotes can look noticeably bigger than classic western coyotes.",
       },
       {
         title: 'Most Active At Dawn And Dusk',
+        image: '/wildlife/CAYOTE/coyote-dawn-dusk.png',
         icon: 'Moon',
         description:
           'Coyotes are crepuscular, hunting most actively around sunrise and sunset. In cities, they are increasingly seen at night, moving confidently through parks, ravines, and quiet streets.',
       },
       {
         title: 'Food Habituation Drives Most Conflict',
+        image: '/wildlife/CAYOTE/coyote-food.png',
         icon: 'Trash2',
         description:
           'Roughly a third of coyote attacks on people happen in areas where coyotes have been fed, intentionally or not. A coyote that loses its fear of humans over food becomes far bolder and more dangerous.',
       },
       {
         title: 'Attacks Are Rare But Real',
+        image: '/wildlife/CAYOTE/coyote-attacks.png',
         icon: 'AlertTriangle',
         description:
           'On average, only about 2.4 Canadians a year are bitten or scratched by a coyote. One tragic exception stands out: a fatal 2009 attack on an adult hiker in Cape Breton Highlands National Park, Nova Scotia — an extremely rare event, not a typical outcome.',
       },
       {
         title: 'Hazing Actually Works',
+        image: '/wildlife/CAYOTE/coyote-hazing.png',
         icon: 'Volume2',
         description:
           'Unlike bears or moose, coyotes reliably learn to avoid people who respond assertively. Yelling, waving arms, and making noise — known as "hazing" — is the officially recommended response to a bold coyote.',
@@ -273,9 +288,9 @@ export const COYOTE = {
   ],
 
   gallery: [
-    { src: '/wildlife/CAYOTE/coyote-hero.jpg', credit: 'Thomas Quine · CC BY 2.0' },
-    { src: '/wildlife/CAYOTE/coyote-yellowknife.jpg', credit: 'Marke Clinger · CC BY 2.0 · Yellowknife, NWT' },
-    { src: '/wildlife/CAYOTE/coyote-highpark.jpg', credit: 'NiceDerangedEpitaph89 · CC BY-SA 4.0 · High Park, Toronto' },
+    '/wildlife/CAYOTE/coyote-gallery-1.jpg',
+    '/wildlife/CAYOTE/coyote-gallery-2.jpg',
+    '/wildlife/CAYOTE/coyote-gallery-3.jpg',
   ],
 };
 

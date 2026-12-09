@@ -37,3 +37,28 @@
   background: color-mix(in srgb, var(--accent) 16%, transparent);
 }
 
+/* Мигающие точки у парков (у всех животных): плавно гаснут и разгораются,
+   у соседних карточек с небольшим сдвигом */
+.animal-page .ap-blink-dot {
+  animation: apBlinkDot 1.7s ease-in-out infinite;
+}
+@keyframes apBlinkDot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px 2px var(--blink-color); }
+  50% { opacity: 0.2; box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animal-page .ap-blink-dot { animation: none; }
+}
+
+/* Заголовок «Always Carry Bear Spray» мигает: текст и свечение разгораются и
+   гаснут вместе, чтобы привлечь внимание */
+.animal-page .ap-blink-title {
+  animation: apBlinkTitle 1.6s ease-in-out infinite;
+}
+@keyframes apBlinkTitle {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 6px currentColor); }
+  50% { opacity: 0.45; filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animal-page .ap-blink-title { animation: none; }
+}

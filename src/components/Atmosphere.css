@@ -13,6 +13,7 @@
 .atmosphere[data-theme='wildlife'] { --atm-rim: rgba(217, 107, 50, 0.6); --atm-glow: rgba(217, 107, 50, 0.24); }
 .atmosphere[data-theme='parks'] { --atm-rim: rgba(72, 140, 220, 0.65); --atm-glow: rgba(72, 140, 220, 0.28); }
 .atmosphere[data-theme='newsletter'] { --atm-rim: rgba(160, 120, 230, 0.6); --atm-glow: rgba(160, 120, 230, 0.26); }
+.atmosphere[data-theme='caution'] { --atm-rim: rgba(224, 184, 74, 0.62); --atm-glow: rgba(224, 184, 74, 0.24); }
 
 /* --- Сияние: четыре слоя, перетекающие друг в друга по opacity --- */
 .atmosphere__aurora {
@@ -47,7 +48,13 @@
     radial-gradient(ellipse 52% 100% at 28% 0%, rgba(150, 110, 220, 0.46), transparent 70%),
     radial-gradient(ellipse 40% 90% at 74% 0%, rgba(220, 120, 190, 0.28), transparent 70%);
 }
+.atmosphere__aurora--caution {
+  background:
+    radial-gradient(ellipse 52% 100% at 28% 0%, rgba(224, 184, 74, 0.44), transparent 70%),
+    radial-gradient(ellipse 40% 90% at 74% 0%, rgba(240, 210, 110, 0.28), transparent 70%);
+}
 .atmosphere[data-theme='provinces'] .atmosphere__aurora--provinces,
+.atmosphere[data-theme='caution'] .atmosphere__aurora--caution,
 .atmosphere[data-theme='wildlife'] .atmosphere__aurora--wildlife,
 .atmosphere[data-theme='parks'] .atmosphere__aurora--parks,
 .atmosphere[data-theme='newsletter'] .atmosphere__aurora--newsletter {
@@ -124,6 +131,53 @@
   75% { opacity: 0.9; }
 }
 
+/* --- Вариант «животные»: плавающая энергия — сферы и текучие линии --- */
+.atmosphere__energy { position: absolute; inset: 0; }
+.atmosphere__energy-layer {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+  /* пока скрипт не отработал — слой опущен за край */
+  transform: translate3d(0, 38%, 0);
+}
+.atmosphere__orb {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--atm-rim) 0%, transparent 68%);
+  opacity: 0;
+  animation: atmoOrb 20s ease-in-out infinite;
+  transition: background 1.6s ease;
+}
+.atmosphere__energy-layer--back .atmosphere__orb { filter: blur(34px); --orb-op: 0.2; }
+.atmosphere__energy-layer--mid .atmosphere__orb { filter: blur(16px); --orb-op: 0.3; }
+.atmosphere__energy-layer--front .atmosphere__orb { filter: blur(3px); --orb-op: 0.65; box-shadow: 0 0 14px 3px var(--atm-glow); }
+@keyframes atmoOrb {
+  0%, 100% { opacity: 0.12; transform: translate3d(0, 0, 0) scale(0.85); }
+  50% { opacity: var(--orb-op, 0.3); transform: translate3d(var(--ox, 30px), var(--oy, -60px), 0) scale(1.15); }
+}
+.atmosphere__wisp {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  stroke: var(--atm-rim);
+  /* концы линии мягко растворяются */
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 22%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 22%, #000 78%, transparent 100%);
+}
+.atmosphere__wisp-glow { stroke-width: 8; opacity: 0.1; filter: blur(7px); transition: stroke 1.6s ease; }
+.atmosphere__wisp-line {
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  opacity: 0.32;
+  filter: blur(0.8px);
+  animation: atmoWisp 9s ease-in-out infinite;
+  transition: stroke 1.6s ease;
+}
+@keyframes atmoWisp { 50% { opacity: 0.55; } }
+
 /* --- Вариант «провинция»: силуэт провинции вместо гор --- */
 .atmosphere__province {
   position: absolute;
@@ -151,6 +205,7 @@
 
 /* --- Телефон: проще и легче --- */
 @media (max-width: 767px) {
+  .atmosphere__energy-layer--back .atmosphere__orb { filter: blur(22px); }
   .atmosphere__ridges { height: 30vh; }
   .atmosphere__firefly:nth-child(n + 9) { display: none; }
   .atmosphere__province { left: 0; height: 62vh; }
@@ -165,6 +220,8 @@
 @media (prefers-reduced-motion: reduce) {
   .atmosphere__aurora { animation: none; }
   .atmosphere__firefly { animation: none; opacity: 0.4; }
-  .atmosphere__ridge { transform: none; }
+    .atmosphere__ridge { transform: none; }
   .atmosphere__pshape { transform: none; }
+  .atmosphere__orb, .atmosphere__wisp-line { animation: none; opacity: 0.3; }
+  .atmosphere__energy-layer { transform: none; }
 }

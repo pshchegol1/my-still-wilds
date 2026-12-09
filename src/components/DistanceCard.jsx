@@ -16,7 +16,7 @@ import './DistanceCard.css';
 const ease = (t) => 1 - (1 - t) ** 3;
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
-export default function DistanceCard({ image, name, badge, location, ruler, zoneInfo, styles, zoneStyles, accent }) {
+export default function DistanceCard({ image, name, badge, location, ruler, zoneInfo, styles, zoneStyles, accent, handle }) {
   const rootRef = useRef(null);
   const imgRef = useRef(null);
   const trackRef = useRef(null);
@@ -188,9 +188,12 @@ export default function DistanceCard({ image, name, badge, location, ruler, zone
                 aria-valuetext={`${picked ?? meters} metres — ${info?.label ?? zone.level}`}
                 onKeyDown={onKeyDown}
                 className="dc-ruler__paw"
-                style={{ left: `${(meters / scaleMax) * 100}%` }}
+                style={{
+                  left: `${(meters / scaleMax) * 100}%`,
+                  ...(handle?.ring ? { '--handle-ring': handle.ring, '--handle-glow': handle.glow } : null),
+                }}
               >
-                <img loading="lazy" src="/icons/icon-paw.svg" alt="" draggable="false" />
+                <img loading="lazy" src={handle?.icon ?? '/icons/icon-paw.svg'} alt="" draggable="false" style={handle ? { width: 20, height: 20 } : undefined} />
               </span>
             </div>
           </div>
@@ -202,7 +205,7 @@ export default function DistanceCard({ image, name, badge, location, ruler, zone
 
           <div className="dc-status" aria-live="polite">
             {picked === null ? (
-              <p className="dc-status__hint">Drag the paw or tap the ruler to test a distance.</p>
+              <p className="dc-status__hint">Drag the {handle?.word ?? 'paw'} or tap the ruler to test a distance.</p>
             ) : (
               <div className="dc-status__box" style={{ borderColor: zs.border, background: zs.bg }}>
                 <ZoneIcon className="mt-0.5 h-5 w-5 shrink-0" style={{ color: zs.text }} />
