@@ -42,8 +42,10 @@ export const RED_DEER_BANFF_LAKE_LOUISE_EXPLORER = {
     items: [
     { name: 'Centex', brand: 'Centex', town: 'Red Deer', km: 0, coords: [-113.77382, 52.26611] },
     { name: 'Chevron', brand: 'Chevron', town: 'Calgary', km: 137, coords: [-114.03282, 51.09465] },
-    { name: 'Chevron', brand: 'Chevron', town: 'Calgary', km: 208, coords: [-114.84457, 51.1461] },
+    { name: 'Chevron', brand: 'Chevron', town: 'Mînî Thnî', km: 208, coords: [-114.84457, 51.1461] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 275, coords: [-115.57419, 51.17871] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Lake Louise', km: 334, coords: [-116.1761, 51.42486] },
+    { name: 'Shell', brand: 'Shell', town: 'Lake Louise', km: 334, coords: [-116.17737, 51.42638] },
     ],
   },
 
@@ -56,7 +58,7 @@ export const RED_DEER_BANFF_LAKE_LOUISE_EXPLORER = {
   },
 
   weather: {
-    intro: 'Mountain weather, mountain rules. Winter tires are a legal requirement on these highways from October through April, and conditions on the pass can differ completely from the city you left.',
+    intro: 'Mountain weather, mountain rules. Winter tires are strongly recommended on these highways in winter, and conditions on the pass can differ completely from the city you left.',
     months: [
       { m: 'Jan', level: 'caution' }, { m: 'Feb', level: 'caution' }, { m: 'Mar', level: 'caution' },
       { m: 'Apr', level: 'fair' }, { m: 'May', level: 'good' }, { m: 'Jun', level: 'good' },
@@ -88,7 +90,7 @@ export const RED_DEER_BANFF_LAKE_LOUISE_EXPLORER = {
         items: [
           'Winter storms and avalanche-control closures on the mountain highways',
           'Freezing rain on the Trans-Canada through the Bow Valley',
-          'Any mountain drive without winter tires between October and April',
+          'Any mountain drive in winter without good tires',
         ],
       },
     ],
@@ -104,6 +106,8 @@ export const RED_DEER_BANFF_LAKE_LOUISE_EXPLORER = {
     { name: 'Hyatt Place', type: 'Hotel', town: 'Calgary', km: 132, coords: [-114.03476, 51.13745] },
     { name: 'Hidden Ridge Resort', type: 'Hotel', town: 'Banff', km: 271, coords: [-115.54615, 51.18813] },
     { name: 'Lobby', type: 'Hotel', town: 'Banff', km: 271, coords: [-115.54679, 51.18768] },
+    { name: 'Charleston Residence', type: 'Hotel', town: 'Lake Louise', km: 333, coords: [-116.17483, 51.42352] },
+    { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 334, coords: [-116.18104, 51.42658] },
   ],
 
   eats: [

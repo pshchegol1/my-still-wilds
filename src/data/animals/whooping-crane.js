@@ -38,13 +38,15 @@
 //   Aransas (Техас), то есть той же дикой стаи, что гнездится в Wood
 //   Buffalo. Птиц из реинтродуцированных стай (Флорида, Висконсин,
 //   Индиана) и зоопарка Калгари не брала.
-// - crane-hero.jpg — Klaus Nigge / USFWS, CC BY 2.0 — три журавля,
-//   Aransas NWR.
-// - Галерея:
-//   * crane-flock.jpg — USFWS Mountain-Prairie, public domain — клин в
-//     полёте (место в описании не указано);
-//   * crane-flight.jpg — John Noll / USDA, public domain — в полёте, Техас;
-//   * crane-marsh.jpg — Steve Hillebrand / USFWS, public domain — Aransas.
+// - Шапка: crane-hero-photo.jpg — фото пользователя (два журавля, на
+//   ногах цветные кольца), автор и место съёмки неизвестны, подписи нет.
+//   Старое фото crane-hero.jpg (Klaus Nigge / USFWS) осталось в папке.
+// - Галерея: crane-gallery-1..3.jpg — фото пользователя, автор, место и
+//   лицензия неизвестны, подписей нет. 1 — американский журавль рядом с
+//   канадским (оба вида в кадре), 2 — только канадский журавль (Grus
+//   canadensis, серый), НЕ американский; 3 — американский журавль с
+//   цветными кольцами на ногах. Старые crane-flock/flight/marsh.jpg
+//   удалены.
 
 export const WHOOPING_CRANE = {
   slug: 'whooping-crane',
@@ -52,8 +54,7 @@ export const WHOOPING_CRANE = {
   shortName: 'Whooping Crane',
   tag: 'Endangered — Observe From Afar',
   level: 'safe',
-  image: '/wildlife/Whooping Crane/crane-hero.jpg',
-  heroCredit: 'Photo: Klaus Nigge / USFWS · CC BY 2.0 · Aransas NWR, Texas',
+  image: '/wildlife/Whooping Crane/crane-hero-photo.jpg',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   heroObjectPosition: 'center 30%',
   description:
@@ -226,9 +227,9 @@ export const WHOOPING_CRANE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Whooping Crane/crane-flock.jpg', credit: 'USFWS Mountain-Prairie · Public domain' },
-    { src: '/wildlife/Whooping Crane/crane-flight.jpg', credit: 'John Noll / USDA · Public domain · Texas' },
-    { src: '/wildlife/Whooping Crane/crane-marsh.jpg', credit: 'Steve Hillebrand / USFWS · Public domain · Aransas NWR' },
+    '/wildlife/Whooping Crane/crane-gallery-1.jpg',
+    '/wildlife/Whooping Crane/crane-gallery-2.jpg',
+    '/wildlife/Whooping Crane/crane-gallery-3.jpg',
   ],
 };
 

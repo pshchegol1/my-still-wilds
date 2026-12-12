@@ -20,16 +20,18 @@
 //   не нашла (в описании видео на Commons — до 29.9 м).
 //
 // МЕДИА:
-// - Видео "Antarctic Blue Whales" с Commons НЕ взяла: на кадрах тёмные
-//   киты с заметным серповидным спинным плавником — больше похожи на
-//   финвалов. Других свободных видео синих китов нет — heroVideo не задан.
-// - bluewhale-hero.jpg — NOAA Photo Library (anim1754), public domain —
-//   синий кит выдыхает, вид сверху (место не указано).
-// - Галерея:
-//   * bluewhale-aerial.jpg — NOAA Photo Library (anim1755), public domain;
-//   * bluewhale-fluke.jpg — Myriamdc, CC BY-SA 4.0, хвост, Калифорния;
-//   * bluewhale-svalbard.jpg — Carina Gsottbauer, CC BY-SA 4.0, Isfjord,
-//     Шпицберген (североатлантический регион).
+// - Видео шапки: 4571364-Uhd 4096 2160 24Fps.mp4 — видео пользователя
+//   (4096×2160, 24 к/с, 5,3 МБ); автор, место и вид не проверены, подписи
+//   нет. Видео "Antarctic Blue Whales" с Commons не брала: на кадрах
+//   тёмные киты с серповидным спинным плавником — больше похожи на финвалов.
+// - bluewhale-hero.jpg (постер, пока грузится видео) — NOAA Photo Library
+//   (anim1754), public domain — синий кит выдыхает, вид сверху (место не указано).
+// - Галерея: три фото пользователя (bluewhale-gallery-1..3.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). ВНИМАНИЕ: синих китов на них,
+//   похоже, нет — фото 1 (раскрытая пасть с птицами) больше похоже на
+//   полосатика Брайда, фото 2 и 3 — горбачи; сообщено пользователю. Старые
+//   bluewhale-aerial.jpg (NOAA), bluewhale-fluke.jpg (Myriamdc) и
+//   bluewhale-svalbard.jpg (Carina Gsottbauer) удалены.
 
 export const BLUE_WHALE = {
   slug: 'blue-whale',
@@ -38,6 +40,7 @@ export const BLUE_WHALE = {
   tag: 'Endangered — Observe At 400 M',
   level: 'safe',
   image: '/wildlife/Blue Whale/bluewhale-hero.jpg',
+  heroVideo: '/wildlife/Blue Whale/4571364-Uhd 4096 2160 24Fps.mp4',
   heroCredit: 'Photo: NOAA Photo Library · Public domain',
   description:
     "The largest animal that has ever lived — and one of Canada's rarest whales. Only a few hundred blue whales use the Gulf of St. Lawrence and the Northwest Atlantic, and calves are seldom seen. Watching one surface from the shore or a responsible tour boat is unforgettable — from at least 400 metres.",
@@ -211,9 +214,9 @@ export const BLUE_WHALE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Blue Whale/bluewhale-aerial.jpg', credit: 'NOAA Photo Library · Public domain' },
-    { src: '/wildlife/Blue Whale/bluewhale-fluke.jpg', credit: 'Myriamdc · CC BY-SA 4.0 · California' },
-    { src: '/wildlife/Blue Whale/bluewhale-svalbard.jpg', credit: 'Carina Gsottbauer · CC BY-SA 4.0 · Svalbard' },
+    '/wildlife/Blue Whale/bluewhale-gallery-1.jpg',
+    '/wildlife/Blue Whale/bluewhale-gallery-2.jpg',
+    '/wildlife/Blue Whale/bluewhale-gallery-3.jpg',
   ],
 };
 

@@ -34,7 +34,7 @@ export const CALGARY_BANFF_LAKE_LOUISE = {
     { icon: 'fuel', label: 'Fuel Gap', value: '57 km Banff → Lake Louise with no gas stations — fill up in Banff' },
     { icon: 'cell', label: 'Cell Service', value: 'Strong Calgary–Canmore–Banff · patchy to none in valleys beyond Banff' },
     { icon: 'road', label: 'Road Type', value: 'Trans-Canada Hwy 1, paved, 2–4 lanes · Parks Canada entry pass required' },
-    { icon: 'winter', label: 'Winter Driving', value: 'Nov–Apr: winter tires required, possible closures in heavy snow' },
+    { icon: 'winter', label: 'Winter Driving', value: 'Winter tires strongly recommended on the Trans-Canada · possible closures in heavy snow' },
   ],
 
   seasonalNotes: [

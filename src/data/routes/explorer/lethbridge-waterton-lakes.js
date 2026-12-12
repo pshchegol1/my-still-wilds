@@ -40,8 +40,8 @@ export const LETHBRIDGE_WATERTON_LAKES_EXPLORER = {
     items: [
     { name: 'Canadian Tire', brand: 'Canadian Tire', town: 'Lethbridge', km: 0, coords: [-112.82477, 49.70095] },
     { name: 'RaceTrac', brand: 'RaceTrac', town: 'Cardston', km: 77, coords: [-113.3022, 49.20086] },
-    { name: 'Barn Store', brand: 'Barn Store', town: 'Cardston', km: 102, coords: [-113.6015, 49.13196] },
-    { name: 'Independent', brand: 'Independent', town: 'Waterton Lakes', km: 131, coords: [-113.90768, 49.05267] },
+    { name: 'Barn Store', brand: 'Barn Store', town: 'Mountain View', km: 102, coords: [-113.6015, 49.13196] },
+    { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 131, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -99,6 +99,8 @@ export const LETHBRIDGE_WATERTON_LAKES_EXPLORER = {
   hotels: [
     { name: 'Sandman Signature Lethbridge Lodge', type: 'Hotel', town: 'Lethbridge', km: 0, coords: [-112.84623, 49.69465] },
     { name: 'Wingate by Wyndham', type: 'Hotel', town: 'Lethbridge', km: 0, coords: [-112.83492, 49.69736] },
+    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Park', km: 131, coords: [-113.91132, 49.05526] },
+    { name: 'Northland Lodge', type: 'Hotel', town: 'Waterton Park', km: 132, coords: [-113.91642, 49.0501] },
   ],
 
   eats: [

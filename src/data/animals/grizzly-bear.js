@@ -31,6 +31,62 @@ export const GRIZZLY_BEAR = {
 
   minDistanceWarning: 'Min. Distance: 100 Metres — Never approach. Carry bear spray at all times.',
 
+  // Поведение — факты Parks Canada (Banff, Jasper, Kootenay) и COSEWIC:
+  // питание, берри осенью, спячка 4–7 мес., детёныши, площадь участка.
+  // Скорость 56 км/ч — из quickFacts этой же страницы. Цифры по паркам
+  // различаются, поэтому где нужно — «up to» / «about».
+  // Картинки карточек пока иконки; кружки-медальоны можно подставить в image.
+  behaviorSection: {
+    tag: 'Grizzly Behaviour',
+    title: 'Berries, Dens',
+    highlight: 'And Big Territory',
+    accent: '#D96B32',
+    cards: [
+      {
+        title: 'Mostly Plants, Not Meat',
+        image: '/wildlife/grizzly/grizzly-plants.png',
+        icon: 'Sun',
+        description:
+          'Most of a grizzly’s diet is plants — roughly 80–90%, according to Parks Canada. Meat is only a small part of what it eats.',
+      },
+      {
+        title: 'Eating For Winter',
+        image: '/wildlife/grizzly/grizzly-winter.png',
+        icon: 'Flame',
+        description:
+          'Before denning, grizzlies feed for up to 20–23 hours a day. In Jasper a bear can eat as many as 200,000 buffalo berries in a day.',
+      },
+      {
+        title: 'Not True Hibernators',
+        image: '/wildlife/grizzly/grizzly-den.png',
+        icon: 'Moon',
+        description:
+          'Grizzlies spend about four to seven months dormant in a winter den, but they are not true hibernators. The autumn feast is what carries them through.',
+      },
+      {
+        title: 'Slow To Raise Young',
+        image: '/wildlife/grizzly/grizzly-cubs.png',
+        icon: 'Calendar',
+        description:
+          'Cubs are born in the den in late January or early February, weighing about half a kilogram. A mother raises them for at least three years, so in the mountain parks she has young only every 4–5 years.',
+      },
+      {
+        title: 'A Huge Territory',
+        image: '/wildlife/grizzly/grizzly-territory.png',
+        icon: 'Compass',
+        description:
+          'COSEWIC puts average home ranges at about 1,800 km² for males and 700 km² for females — larger where food is scarce.',
+      },
+      {
+        title: 'Faster Than You Think',
+        image: '/wildlife/grizzly/grizzly-chase.png',
+        icon: 'RunningFigure',
+        description:
+          'A grizzly can reach 56 km/h. Running triggers its chase instinct, so never run.',
+      },
+    ],
+  },
+
   distanceZones: [
     {
       range: '0-50M',

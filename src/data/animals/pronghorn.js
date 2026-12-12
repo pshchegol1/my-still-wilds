@@ -30,19 +30,16 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada для копытных.
 //
 // МЕДИА:
-// - pronghorn-hero.mp4 — "LamarValley10Am140626", автор User:ערן (Eran),
-//   Wikimedia Commons, CC BY 4.0 — дикие вилороги в Lamar Valley,
-//   Yellowstone (США); съёмка с рук, животные небольшие в кадре;
-//   фрагмент 12-32 с.
+// - 4743987-Uhd 3840 2160 30Fps.mp4 — видео от пользователя (4K, ~19 с);
+//   автор и место съёмки неизвестны, поэтому подписи нет.
 // - pronghorn-hero.jpg — "Antilocapra americana GNP 01", Cephas,
 //   CC BY-SA 4.0, Grasslands NP, Саскачеван.
-// - Галерея:
-//   * pronghorn-gravelbourg.jpg — Awmcphee, CC BY-SA 3.0, семья на
-//     грунтовой дороге у Gravelbourg, Саскачеван;
-//   * pronghorn-running.jpg — Tom Koerner / USFWS, public domain,
-//     Seedskadee NWR (Вайоминг, США);
-//   * pronghorn-grasslands.jpg — Cephas, CC BY-SA 4.0, Grasslands NP.
-//   Фото из Forestry Farm Park (зоопарк в Саскатуне) сознательно не взяла.
+// - Галерея — три фото от пользователя (pronghorn-gallery-1..3.jpg): самец
+//   в высокой траве, самка оглядывается (рядом ещё вилороги), самка в
+//   профиль на снегу. Автор, лицензия и место съёмки не проверены, поэтому
+//   подписей нет. Прежние файлы pronghorn-gravelbourg/running/grasslands.jpg
+//   (Awmcphee CC BY-SA 3.0, Tom Koerner/USFWS public domain, Cephas
+//   CC BY-SA 4.0) удалены.
 
 export const PRONGHORN = {
   slug: 'pronghorn',
@@ -50,10 +47,15 @@ export const PRONGHORN = {
   shortName: 'Pronghorn',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
+  pawTrail: true,
+  pawTrailRgb: '74, 222, 128', // зелёные следы (как у оленей и снежных баранов)
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-pronghorn-left.png',
+    right: '/icons/wildlife/paw-print-pronghorn-right.png',
+  },
   image: '/wildlife/Pronghorn/pronghorn-hero.jpg',
-  heroVideo: '/wildlife/Pronghorn/pronghorn-hero.mp4',
+  heroVideo: '/wildlife/Pronghorn/4743987-Uhd 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Cephas / Wikimedia Commons · CC BY-SA 4.0 · Grasslands NP, Saskatchewan',
-  heroVideoCredit: 'Video: Eran (ערן) / Wikimedia Commons · CC BY 4.0 · Lamar Valley, Yellowstone',
   description:
     "The fastest land mammal in North America, reaching up to 95 km/h across the open prairie. Pronghorn are shy and harmless to people — the real dangers are to them: barbed-wire fences, highways, and deep-snow winters on the northern edge of their range in Alberta and Saskatchewan.",
 
@@ -84,36 +86,42 @@ export const PRONGHORN = {
     cards: [
       {
         title: 'Fastest In North America',
+        image: '/wildlife/Pronghorn/pronghorn-speed.png',
         icon: 'RunningFigure',
         description:
           'Pronghorn can reach about 95 km/h and keep up a fast pace over long distances.',
       },
       {
         title: 'Eyes Like Binoculars',
+        image: '/wildlife/Pronghorn/pronghorn-eyes.png',
         icon: 'Eye',
         description:
           'Large, bulging eyes give them roughly a 320° field of view, so they spot danger — including you — from very far away.',
       },
       {
         title: 'The White Alarm Signal',
+        image: '/wildlife/Pronghorn/pronghorn-alarm.png',
         icon: 'AlertTriangle',
         description:
           'When alarmed, the long white hairs on the rump stand up and flash, warning the rest of the herd to run.',
       },
       {
         title: 'Horns They Shed',
+        image: '/wildlife/Pronghorn/pronghorn-horns.png',
         icon: 'Calendar',
         description:
           'Their horns are a bony core under a keratin sheath. The sheath falls off every winter and regrows in spring — a rare trait among horned animals.',
       },
       {
         title: 'Under, Not Over',
+        image: '/wildlife/Pronghorn/pronghorn-fence.png',
         icon: 'ArrowDown',
         description:
           'Pronghorn rarely jump fences — they crawl underneath. Low barbed wire cuts their backs, and in deep snow fences can trap whole herds.',
       },
       {
         title: 'Long Prairie Migrations',
+        image: '/wildlife/Pronghorn/pronghorn-migration.png',
         icon: 'Compass',
         description:
           'In Alberta, pronghorn often migrate about 300 km between seasonal ranges, and some travel as far as 800 km.',
@@ -226,9 +234,9 @@ export const PRONGHORN = {
   ],
 
   gallery: [
-    { src: '/wildlife/Pronghorn/pronghorn-gravelbourg.jpg', credit: 'Awmcphee · CC BY-SA 3.0 · Gravelbourg, Saskatchewan' },
-    { src: '/wildlife/Pronghorn/pronghorn-running.jpg', credit: 'Tom Koerner / USFWS · Public domain · Wyoming' },
-    { src: '/wildlife/Pronghorn/pronghorn-grasslands.jpg', credit: 'Cephas · CC BY-SA 4.0 · Grasslands NP' },
+    '/wildlife/Pronghorn/pronghorn-gallery-1.jpg',
+    '/wildlife/Pronghorn/pronghorn-gallery-2.jpg',
+    '/wildlife/Pronghorn/pronghorn-gallery-3.jpg',
   ],
 };
 

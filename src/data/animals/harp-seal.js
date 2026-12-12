@@ -23,15 +23,15 @@
 // - Вес/размер в надёжных канадских источниках не нашла — НЕ указываю.
 //
 // МЕДИА:
-// - Свободного видео диких гренландских тюленей на Wikimedia Commons нет —
-//   heroVideo не задан, в шапке фото (как у Wolverine).
+// - 1526909-Hd 1920 1080 24Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Фото harp-hero.jpg
+//   остаётся постером до загрузки видео.
 // - harp-hero.jpg — "Harp seal mother and pup", Visit Greenland,
 //   CC BY 2.0 — самка кормит бялька на льду (Гренландия).
-// - Галерея:
-//   * harp-newfoundland.jpg — Ting ting Chen, CC BY-SA 4.0, Brigus South,
-//     южный берег Ньюфаундленда (Канада);
-//   * harp-floe.jpg — Brian Gratwicke, CC BY 2.0, Гренландское море;
-//   * harp-herd.jpg — Brian Gratwicke, CC BY 2.0, Гренландское море.
+// - Галерея: harp-gallery-1..3.jpg — фото от пользователя; автор, лицензия,
+//   место и вид не проверены, подписей нет (старые фото удалены). По виду
+//   фото 1 — скорее кольчатые нерпы на льду, фото 2 — похоже на обыкновенного
+//   тюленя, фото 3 — вероятно съёмка в аквариуме.
 
 export const HARP_SEAL = {
   slug: 'harp-seal',
@@ -39,11 +39,19 @@ export const HARP_SEAL = {
   shortName: 'Harp Seal',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
+  // Айсберг при прокрутке — как силуэт провинции на страницах провинций:
+  // крупная фигура справа поднимается из-за нижнего края и едет с параллаксом.
+  atmosphereTheme: 'parks', // голубое свечение
+  atmosphereShape: {
+    w: 260,
+    h: 300,
+    d: 'M16 300 L8 232 L40 206 L58 150 L92 170 L124 58 L146 102 L168 22 L204 120 L224 150 L256 206 L246 300 Z M124 58 L112 300 M168 22 L176 300 M58 150 L72 300 M204 120 L214 300',
+  },
   image: '/wildlife/Harp Sea/harp-hero.jpg',
+  heroVideo: '/wildlife/Harp Sea/1526909-Hd 1920 1080 24Fps.mp4',
   heroCredit: 'Photo: Visit Greenland / Wikimedia Commons · CC BY 2.0',
-  // Мать и щенок в левой нижней части кадра — без сдвига уходят под
-  // заголовок и Quick Facts.
-  heroZoomPan: 'scale(1.4) translate(13%, -12%)',
+  // Видео показано без приближения; 'center 0%' опускает кадр вниз.
+  heroObjectPosition: 'center 0%',
   description:
     "The seal of the sea ice. Every late winter, harp seals gather on the pack ice of the Gulf of St. Lawrence and off Newfoundland and Labrador to give birth to fluffy white pups. They depend on that ice — and as it shrinks, fewer pups are being born.",
 
@@ -74,36 +82,42 @@ export const HARP_SEAL = {
     cards: [
       {
         title: 'Pack-Ice Nurseries',
+        image: '/wildlife/Harp Sea/harp-nursery.png',
         icon: 'Calendar',
         description:
           'In late February and March, mothers give birth on floating pack ice in the Gulf of St. Lawrence and off southern Labrador and northeastern Newfoundland — an area called “the Front.”',
       },
       {
         title: 'The Whitecoat',
+        image: '/wildlife/Harp Sea/harp-whitecoat.png',
         icon: 'Eye',
         description:
           'Newborn pups wear thick white fur for about three weeks before moulting into a spotted grey coat.',
       },
       {
         title: 'Long Migrations',
+        image: '/wildlife/Harp Sea/harp-migration.png',
         icon: 'Compass',
         description:
           'Harp seals spend summer feeding in the Canadian Arctic and around Greenland, then swim south each autumn to the ice where they give birth.',
       },
       {
         title: 'No Ice, No Pups',
+        image: '/wildlife/Harp Sea/harp-noice.png',
         icon: 'AlertTriangle',
         description:
           'In 2021, there was virtually no pupping in the southern Gulf of St. Lawrence because of poor ice. The 2022 count of about 614,000 pups was the lowest since 1994.',
       },
       {
         title: 'Whitecoat Hunting Banned',
+        image: '/wildlife/Harp Sea/harp-hunt.png',
         icon: 'ShieldCheck',
         description:
           'Commercial hunting of whitecoat pups has been banned in Canada since 1987.',
       },
       {
         title: 'Protected By Law',
+        image: '/wildlife/Harp Sea/harp-law.png',
         icon: 'Fish',
         description:
           'Canada’s Marine Mammal Regulations make it illegal to disturb seals — including feeding, touching, or moving them.',
@@ -216,9 +230,9 @@ export const HARP_SEAL = {
   ],
 
   gallery: [
-    { src: '/wildlife/Harp Sea/harp-newfoundland.jpg', credit: 'Ting ting Chen · CC BY-SA 4.0 · Brigus South, Newfoundland' },
-    { src: '/wildlife/Harp Sea/harp-floe.jpg', credit: 'Brian Gratwicke · CC BY 2.0 · Greenland Sea' },
-    { src: '/wildlife/Harp Sea/harp-herd.jpg', credit: 'Brian Gratwicke · CC BY 2.0 · Greenland Sea' },
+    '/wildlife/Harp Sea/harp-gallery-1.jpg',
+    '/wildlife/Harp Sea/harp-gallery-2.jpg',
+    '/wildlife/Harp Sea/harp-gallery-3.jpg',
   ],
 };
 

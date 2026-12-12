@@ -30,6 +30,61 @@ export const BLACK_BEAR = {
 
   minDistanceWarning: 'Min. Distance: 100 Metres — Never approach. Carry bear spray. Especially near cubs.',
 
+  // Поведение — факты Parks Canada (Jasper, горные парки, Kluane, Yoho,
+  // Pacific Rim, Forillon). Доля растений в рационе зависит от парка —
+  // в тексте «about three-quarters or more». Скорость 55 км/ч — из
+  // neverDo этой же страницы. Картинки карточек пока иконки.
+  behaviorSection: {
+    tag: 'Black Bear Behaviour',
+    title: 'Climbers, Cubs',
+    highlight: 'And Food Habits',
+    accent: '#D96B32',
+    cards: [
+      {
+        title: 'Mostly Plants',
+        image: '/wildlife/Black Bear/black-bear-plants.png',
+        icon: 'Sun',
+        description:
+          'Plants make up most of a black bear’s diet — about three-quarters or more, depending on the park. They also eat insects and, on the coast, marine foods such as crabs.',
+      },
+      {
+        title: 'Natural Tree Climbers',
+        image: '/wildlife/Black Bear/black-bear-climb.png',
+        icon: 'PawPrint',
+        description:
+          'Black bears often answer a threat — another bear, wolves or humans — by climbing a tree. They also climb to feed.',
+      },
+      {
+        title: 'Cubs Go Up Trees',
+        image: '/wildlife/Black Bear/black-bear-cubs.png',
+        icon: 'Users',
+        description:
+          'A mother sends her cubs up a tree for safety, from adult male black bears and from grizzlies. Stay well away from cubs.',
+      },
+      {
+        title: 'Not True Hibernators',
+        image: '/wildlife/Black Bear/black-bear-den.png',
+        icon: 'Moon',
+        description:
+          'Black bears sleep through winter, but they are not true hibernators. In warm weather or where food is easy to find they may stay active, and some on Vancouver Island are active all year.',
+      },
+      {
+        title: 'Food-Conditioned Bears',
+        image: '/wildlife/Black Bear/black-bear-food.png',
+        icon: 'Trash2',
+        description:
+          'A bear that loses its fear of people to seek out their food is called food-conditioned. Parks Canada names it a primary cause of bear–human conflict.',
+      },
+      {
+        title: 'As Fast As A Grizzly',
+        image: '/wildlife/Black Bear/black-bear-chase.png',
+        icon: 'RunningFigure',
+        description:
+          'A black bear can reach 55 km/h — faster than any human. Running triggers a chase instinct, so never run.',
+      },
+    ],
+  },
+
   comparisonSection: {
     tag: 'Compare Bear Species',
     title: 'Know The ',

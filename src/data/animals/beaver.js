@@ -32,17 +32,13 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - beaver-hero.mp4 — "Castor canadensis, Saint-Donat-de-Montcalm,
-//   2017-05", Pierre5018, Wikimedia Commons, CC BY-SA 3.0 — дикий бобр
-//   плывёт в сумерках, Квебек; фрагмент 4-24 с, 1600 px, 30 fps.
+// - 12941382-Uhd 3840 2160 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет (прежний beaver-hero.mp4
+//   удалён).
 // - beaver-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, Whistler, BC.
-// - Галерея (все Канада):
-//   * beaver-plaisance.jpg — Cephas, CC BY-SA 4.0, бобр несёт ветки к
-//     хатке, Parc national de Plaisance, Квебек;
-//   * beaver-lodge.jpg — Ryan Hodnett, CC BY-SA 4.0, хатка, Springdale,
-//     Ньюфаундленд;
-//   * beaver-dam.jpg — Cephas, CC BY-SA 3.0, плотина, Parc national de la
-//     Jacques-Cartier, Квебек.
+// - Галерея: beaver-gallery-1..3.jpg — фото от пользователя; автор, лицензия и
+//   место не проверены, подписей нет (старые фото удалены). Фото 3 по виду —
+//   скорее нутрия (грызун с белыми усами на ряске), а не бобр: не проверено.
 
 export const BEAVER = {
   slug: 'beaver',
@@ -51,9 +47,8 @@ export const BEAVER = {
   tag: 'Safe To Observe — National Animal',
   level: 'safe',
   image: '/wildlife/Beaver/beaver-hero.jpg',
-  heroVideo: '/wildlife/Beaver/beaver-hero.mp4',
+  heroVideo: '/wildlife/Beaver/12941382-Uhd 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Whistler, BC',
-  heroVideoCredit: 'Video: Pierre5018 / Wikimedia Commons · CC BY-SA 3.0 · Saint-Donat, Quebec',
   description:
     "Canada's national animal and the country's master engineer. Beavers build dams and lodges that turn streams into ponds full of life. They are shy and gentle — the best way to meet one is quietly at dusk, from the shore.",
 
@@ -84,36 +79,42 @@ export const BEAVER = {
     cards: [
       {
         title: 'Dams And Lodges',
+        image: '/wildlife/Beaver/beaver-dam.png',
         icon: 'ShieldCheck',
         description:
           'Beavers build dams up to 5.5 m high and lodges about 5 m across, each with at least two underwater entrances that keep predators out.',
       },
       {
         title: 'Teeth That Never Stop',
+        image: '/wildlife/Beaver/beaver-teeth.png',
         icon: 'Flame',
         description:
           'Their orange front teeth grow for life and stay chisel-sharp. A beaver can fell trees up to about 40 cm thick — around 216 trees a year.',
       },
       {
         title: 'The Tail Slap',
+        image: '/wildlife/Beaver/beaver-tail.png',
         icon: 'Volume2',
         description:
           'A loud slap of the flat tail on the water warns the family of danger. If you hear it, you have been noticed.',
       },
       {
         title: 'Built For Water',
+        image: '/wildlife/Beaver/beaver-water.png',
         icon: 'Fish',
         description:
           'Clear eyelids, closable nose and ears, and waterproof fur let beavers swim up to about 7 km/h and work underwater.',
       },
       {
         title: 'A Winter Pantry',
+        image: '/wildlife/Beaver/beaver-winter.png',
         icon: 'Calendar',
         description:
           'In the north, beavers stockpile branches underwater near the lodge, then eat from this cache all winter under the ice.',
       },
       {
         title: 'Back From The Brink',
+        image: '/wildlife/Beaver/beaver-brink.png',
         icon: 'Compass',
         description:
           'The fur trade wiped beavers out of large parts of Canada. Protection from the late 1930s brought them back — today the population is healthy.',
@@ -226,9 +227,9 @@ export const BEAVER = {
   ],
 
   gallery: [
-    { src: '/wildlife/Beaver/beaver-plaisance.jpg', credit: 'Cephas · CC BY-SA 4.0 · Plaisance NP, Quebec' },
-    { src: '/wildlife/Beaver/beaver-lodge.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Springdale, Newfoundland' },
-    { src: '/wildlife/Beaver/beaver-dam.jpg', credit: 'Cephas · CC BY-SA 3.0 · Jacques-Cartier NP, Quebec' },
+    '/wildlife/Beaver/beaver-gallery-1.jpg',
+    '/wildlife/Beaver/beaver-gallery-2.jpg',
+    '/wildlife/Beaver/beaver-gallery-3.jpg',
   ],
 };
 

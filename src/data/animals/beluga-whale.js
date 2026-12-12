@@ -28,12 +28,15 @@
 // МЕДИА:
 // - Свободного видео диких белух в хорошем качестве на Commons нет (только
 //   аквариумы и научный ролик 960 px) — heroVideo не задан.
-// - beluga-hero.jpg — Ansgar Walk, CC BY-SA 2.5, белуха в р. Черчилл у
-//   Гудзонова залива (Манитоба), 1999.
-// - Галерея (все Канада):
-//   * beluga-pod.jpg — TravelingOtter, CC BY 2.0, группа белух, Черчилл;
-//   * beluga-tadoussac.jpg — Luca Galuzzi, CC BY-SA 2.5, Тадуссак, Квебек;
-//   * beluga-churchill.jpg — TravelingOtter, CC BY 2.0, Черчилл.
+// - Шапка: фото пользователя beluga-hero-photo.jpg (2400 px), подписи нет
+//   (автор и место неизвестны); похоже на аквариум (бетонная стена, синий
+//   свет). То же фото стоит первым в галерее. Старый beluga-hero.jpg
+//   (Ansgar Walk, Черчилл) лежит на диске, не используется.
+// - Галерея: два фото пользователя (beluga-gallery-1..2.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). Фото 1, похоже, снято в аквариуме
+//   (бетонная стена, синий свет), фото 2 — белухи у поверхности тёмной воды,
+//   возможно, тоже в бассейне. Старые beluga-pod.jpg, beluga-tadoussac.jpg,
+//   beluga-churchill.jpg (TravelingOtter, Luca Galuzzi) удалены.
 
 export const BELUGA_WHALE = {
   slug: 'beluga-whale',
@@ -41,8 +44,7 @@ export const BELUGA_WHALE = {
   shortName: 'Beluga',
   tag: 'Safe To Observe — From A Boat, At A Distance',
   level: 'safe',
-  image: '/wildlife/Beluga Whale/beluga-hero.jpg',
-  heroCredit: 'Photo: Ansgar Walk / Wikimedia Commons · CC BY-SA 2.5 · Churchill River, Manitoba',
+  image: '/wildlife/Beluga Whale/beluga-hero-photo.jpg',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The white whale of the North, nicknamed the “canary of the sea” for its chirps and whistles. Each summer thousands of belugas crowd into the warm river mouths of western Hudson Bay — while a small, endangered population lives year-round in the St. Lawrence and is protected by some of Canada's strictest boating rules.",
@@ -216,9 +218,8 @@ export const BELUGA_WHALE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Beluga Whale/beluga-pod.jpg', credit: 'TravelingOtter · CC BY 2.0 · Churchill, Manitoba' },
-    { src: '/wildlife/Beluga Whale/beluga-tadoussac.jpg', credit: 'Luca Galuzzi · CC BY-SA 2.5 · Tadoussac, Quebec' },
-    { src: '/wildlife/Beluga Whale/beluga-churchill.jpg', credit: 'TravelingOtter · CC BY 2.0 · Churchill, Manitoba' },
+    '/wildlife/Beluga Whale/beluga-gallery-1.jpg',
+    '/wildlife/Beluga Whale/beluga-gallery-2.jpg',
   ],
 };
 

@@ -31,17 +31,16 @@
 //   канадских источниках НЕ нашла — на странице без цифры ("well back").
 //
 // МЕДИА:
-// - eagle-hero.mp4 — "Bald Eagles Mating in Greater Toronto Area",
-//   Lucastphotography, CC BY 4.0 — пара диких орланов на сосне, Торонто;
-//   первые 20 с (в ролике спаривание — естественное поведение).
+// - 15914190-Hd 1920 1080 30Fps.mp4 — видео пользователя (1920×1080, 30 к/с,
+//   26,2 МБ); автор, место и вид не проверены, подписи нет. Старый
+//   eagle-hero.mp4 (Lucastphotography, Торонто) удалён.
 // - eagle-hero.jpg — Charles J. Sharp, CC BY-SA 4.0 — орлан в полёте,
 //   Тофино, остров Ванкувер, BC.
-// - Галерея (все Канада):
-//   * eagle-columbia.jpg — Charles J. Sharp, CC BY-SA 4.0, р. Колумбия
-//     возле Golden, BC;
-//   * eagle-nest.jpg — Liam Quinn, CC BY-SA 2.0, гнездо с птенцом, остров
-//     на оз. Ниписсинг, Онтарио;
-//   * eagle-ucluelet.jpg — Roy Luck, CC BY 2.0, гавань Ucluelet, BC.
+// - Галерея: три фото пользователя (eagle-gallery-1..3.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). Фото 1, похоже, снято в
+//   вольере зоопарка (бетонный бортик, тросовое ограждение, искусственные
+//   камни). Старые eagle-columbia.jpg, eagle-nest.jpg, eagle-ucluelet.jpg
+//   (Charles J. Sharp, Liam Quinn, Roy Luck) удалены.
 
 export const BALD_EAGLE = {
   slug: 'bald-eagle',
@@ -50,9 +49,8 @@ export const BALD_EAGLE = {
   tag: 'Safe To Observe — Give Nests Space',
   level: 'safe',
   image: '/wildlife/Bald Eagle/eagle-hero.jpg',
-  heroVideo: '/wildlife/Bald Eagle/eagle-hero.mp4',
+  heroVideo: '/wildlife/Bald Eagle/15914190-Hd 1920 1080 30Fps.mp4',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Tofino, BC',
-  heroVideoCredit: 'Video: Lucastphotography / Wikimedia Commons · CC BY 4.0 · Greater Toronto Area',
   description:
     "Canada is home to more than half of the world's bald eagles. With wings over two metres wide and a bright white head, they patrol coasts, rivers, and lakes from BC to Newfoundland — and in winter, thousands gather to feast on spawning salmon in BC's Squamish Valley.",
 
@@ -225,9 +223,9 @@ export const BALD_EAGLE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Bald Eagle/eagle-columbia.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Golden, BC' },
-    { src: '/wildlife/Bald Eagle/eagle-nest.jpg', credit: 'Liam Quinn · CC BY-SA 2.0 · Lake Nipissing, Ontario' },
-    { src: '/wildlife/Bald Eagle/eagle-ucluelet.jpg', credit: 'Roy Luck · CC BY 2.0 · Ucluelet, BC' },
+    '/wildlife/Bald Eagle/eagle-gallery-1.jpg',
+    '/wildlife/Bald Eagle/eagle-gallery-2.jpg',
+    '/wildlife/Bald Eagle/eagle-gallery-3.jpg',
   ],
 };
 

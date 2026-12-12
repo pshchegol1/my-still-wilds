@@ -22,17 +22,17 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - muskrat-hero.mp4 — "Ondatra zibethicus", Cephas, Wikimedia Commons,
-//   CC BY-SA 3.0 — ондатра собирает растения для хатки, Parc national de
-//   Plaisance, Квебек; первые 20 с, обрезано до 1920x1080.
+// - 16377332 3840 2160 60Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый
+//   muskrat-hero.mp4 (Cephas, Plaisance) на диске остался, но не
+//   используется.
 // - muskrat-hero.jpg — Cephas, CC BY-SA 3.0, ест водные растения,
 //   Cap Tourmente, Квебек.
-// - Галерея (все Квебек, Канада):
-//   * muskrat-provancher.jpg — Cephas, CC BY-SA 4.0, болото
-//     Léon-Provancher;
-//   * muskrat-lodges.jpg — Cephas, CC BY-SA 3.0, хатки ондатр на болоте
-//     Léon-Provancher;
-//   * muskrat-captourmente.jpg — Cephas, CC BY-SA 4.0, Cap Tourmente.
+// - Галерея: три фото пользователя (muskrat-gallery-1..3.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). Старые muskrat-provancher.jpg,
+//   muskrat-lodges.jpg, muskrat-captourmente.jpg (Cephas) удалены.
+//   ВНИМАНИЕ: на всех трёх фото, похоже, нутрия (круглый хвост, белые
+//   усы), а не ондатра — сообщено пользователю.
 //
 // ВНИМАНИЕ: на картинке карточки /wildlife (Rectangle 237.png), похоже,
 // НЕ ондатра, а нутрия (белые усы и морда, крупное тело) — сообщено
@@ -45,9 +45,8 @@ export const MUSKRAT = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Muskrat/muskrat-hero.jpg',
-  heroVideo: '/wildlife/Muskrat/muskrat-hero.mp4',
+  heroVideo: '/wildlife/Muskrat/16377332 3840 2160 60Fps.mp4',
   heroCredit: 'Photo: Cephas / Wikimedia Commons · CC BY-SA 3.0 · Cap Tourmente, Quebec',
-  heroVideoCredit: 'Video: Cephas / Wikimedia Commons · CC BY-SA 3.0 · Plaisance NP, Quebec',
   description:
     "The busy builder of Canada's marshes — smaller than a beaver, with a thin tail that works like a rudder. Muskrats pile cattails into lodges, can stay underwater for up to 15 minutes, and are one of the easiest wetland mammals to spot at dawn and dusk.",
 
@@ -220,9 +219,9 @@ export const MUSKRAT = {
   ],
 
   gallery: [
-    { src: '/wildlife/Muskrat/muskrat-provancher.jpg', credit: 'Cephas · CC BY-SA 4.0 · Léon-Provancher marsh, Quebec' },
-    { src: '/wildlife/Muskrat/muskrat-lodges.jpg', credit: 'Cephas · CC BY-SA 3.0 · Muskrat lodges, Quebec' },
-    { src: '/wildlife/Muskrat/muskrat-captourmente.jpg', credit: 'Cephas · CC BY-SA 4.0 · Cap Tourmente, Quebec' },
+    '/wildlife/Muskrat/muskrat-gallery-1.jpg',
+    '/wildlife/Muskrat/muskrat-gallery-2.jpg',
+    '/wildlife/Muskrat/muskrat-gallery-3.jpg',
   ],
 };
 

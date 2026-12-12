@@ -62,3 +62,7 @@
 @media (prefers-reduced-motion: reduce) {
   .animal-page .ap-blink-title { animation: none; }
 }
+
+/* Силуэт-атмосфера (айсберг и т.п.): слой уходит под содержимое страницы,
+   корень .animal-page изолирован (isolate), поэтому не проваливается под фон. */
+.animal-atmosphere .atmosphere { z-index: -1; }

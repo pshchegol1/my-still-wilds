@@ -29,15 +29,15 @@
 //   лодку/каяк (в т.ч. случай с каякером Erik Boomer у о. Элсмир, 2012).
 //
 // МЕДИА:
-// - Свободного видео диких моржей на Wikimedia Commons нет (только зоопарки
-//   и мультфильмы) — heroVideo не задан. Канадские фото на Commons — сцены
-//   охоты, их не беру.
+// - 12748530 3840 2160 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Фото walrus-hero.jpg
+//   остаётся постером до загрузки видео.
 // - walrus-hero.jpg — Godot13, CC BY-SA 4.0 — атлантические моржи на камне
 //   у острова Phippsøya, Шпицберген (снято с Zodiac).
-// - Галерея (Шпицберген, тот же атлантический подвид):
-//   * walrus-tusks.jpg — Gary Bembridge, CC BY 2.0, Poolepynten;
-//   * walrus-haulout.jpg — Gary Bembridge, CC BY 2.0, Poolepynten;
-//   * walrus-closeup.jpg — Andreas Weith, CC BY-SA 4.0, Wahlbergøya.
+// - Галерея: walrus-gallery-1..3.jpg — фото от пользователя; автор, лицензия и
+//   место не проверены, подписей нет (старые фото удалены). Фото 1 — морж в
+//   бирюзовой воде, похоже на бассейн/зоопарк; фото 2 и 3 — лежбище, по виду
+//   северное (Шпицберген?), не проверено.
 
 export const ATLANTIC_WALRUS = {
   slug: 'atlantic-walrus',
@@ -47,7 +47,16 @@ export const ATLANTIC_WALRUS = {
   tag: 'Observe Only With A Guide',
   level: 'safe',
   image: '/wildlife/Atlantic Walrus/walrus-hero.jpg',
+  heroVideo: '/wildlife/Atlantic Walrus/12748530 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Godot13 / Wikimedia Commons · CC BY-SA 4.0 · Svalbard',
+  // Пузырьки при прокрутке (как у обыкновенного тюленя) вместо следов лап
+  pawTrail: true,
+  pawTrailRgb: '96, 170, 255', // как у косатки
+  pawTrailPeak: 0.18, // яркость как у косатки
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-bubbles-left.png',
+    right: '/icons/wildlife/paw-print-bubbles-right.png',
+  },
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "A one-tonne Arctic giant with ivory tusks and a moustache of sensitive whiskers. Walruses once lived as far south as the Gulf of St. Lawrence; today Canada's walruses live only in the Arctic. Calm on land, they can be dangerous to people in small boats and kayaks.",
@@ -79,36 +88,42 @@ export const ATLANTIC_WALRUS = {
     cards: [
       {
         title: 'Tusks On Both Sexes',
+        image: '/wildlife/Atlantic Walrus/walrus-tusks-pair.png',
         icon: 'ShieldCheck',
         description:
           'Males and females both grow tusks up to 60 cm long. Walruses use them to haul their huge bodies out onto the ice.',
       },
       {
         title: 'Whiskers That Feel For Food',
+        image: '/wildlife/Atlantic Walrus/walrus-forage.png',
         icon: 'Fish',
         description:
           'Stiff, mobile whiskers help walruses find clams and other shellfish on the sea floor, mostly in water less than 100 metres deep.',
       },
       {
         title: 'Hauling Out Together',
+        image: '/wildlife/Atlantic Walrus/walrus-herd.png',
         icon: 'UsersThreeIcon',
         description:
           'In summer, walruses crowd together on ice or beaches to rest. In winter they gather at polynyas — patches of open water in the sea ice.',
       },
       {
         title: 'Slow To Grow Up',
+        image: '/wildlife/Atlantic Walrus/walrus-calf.png',
         icon: 'Calendar',
         description:
           'A calf can nurse for about three years, and mothers usually give birth only once every three years — so populations recover slowly.',
       },
       {
         title: 'Dangerous To Small Boats',
+        image: '/wildlife/Atlantic Walrus/walrus-boat.png',
         icon: 'AlertTriangle',
         description:
           'Walruses are best known for attacking people in boats — they can injure with their tusks or capsize a small boat or kayak.',
       },
       {
         title: 'Lost From The South',
+        image: '/wildlife/Atlantic Walrus/walrus-lost.png',
         icon: 'Compass',
         description:
           'Walruses were once common around Nova Scotia, Newfoundland, and the Gulf of St. Lawrence, but were hunted out by about 1850.',
@@ -221,9 +236,9 @@ export const ATLANTIC_WALRUS = {
   ],
 
   gallery: [
-    { src: '/wildlife/Atlantic Walrus/walrus-tusks.jpg', credit: 'Gary Bembridge · CC BY 2.0 · Svalbard' },
-    { src: '/wildlife/Atlantic Walrus/walrus-haulout.jpg', credit: 'Gary Bembridge · CC BY 2.0 · Svalbard' },
-    { src: '/wildlife/Atlantic Walrus/walrus-closeup.jpg', credit: 'Andreas Weith · CC BY-SA 4.0 · Svalbard' },
+    '/wildlife/Atlantic Walrus/walrus-gallery-1.jpg',
+    '/wildlife/Atlantic Walrus/walrus-gallery-2.jpg',
+    '/wildlife/Atlantic Walrus/walrus-gallery-3.jpg',
   ],
 };
 

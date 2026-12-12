@@ -26,18 +26,17 @@
 // - "Подражает ястребам" — в HWW НЕ указано, на странице не использую.
 //
 // МЕДИА:
-// - Видео нет: "Bluejay.webm" (Point Pleasant Park, Галифакс) снято
-//   боком/перевёрнуто, сойку в кадре почти не видно; остальные ролики —
-//   у кормушек или из США.
+// - Видео шапки: `7948186-Uhd 3840 2160 30Fps.mp4` — ролик пользователя,
+//   автор и место съёмки неизвестны, подписи нет. Фото bluejay-hero.jpg
+//   остаётся постером, пока видео грузится.
 // - bluejay-hero.jpg — Letartean, CC BY 3.0 — в дикой природе,
 //   St-Irénée, Квебек, 2010.
-// - Галерея (все Канада):
-//   * bluejay-crest.jpg — Rob Hanson, CC BY 2.0 — с поднятым хохолком,
-//     Welland, Онтарио;
-//   * bluejay-captourmente.jpg — Cephas, CC BY-SA 3.0 — Cap Tourmente
-//     National Wildlife Area, Квебек;
-//   * bluejay-algonquin.jpg — Mdf, CC BY-SA 3.0 — на заснеженной ветке,
-//     Algonquin PP, Онтарио (тот же снимок, что в карточке).
+// - Галерея: bluejay-gallery-1..3.jpg — фото пользователя, автор, место и
+//   лицензия неизвестны, подписей нет. Файлы обрезаны до 2:1 с птицей в
+//   кадре. 2 — НЕ голубая сойка, а сойка Стеллера (Cyanocitta stelleri:
+//   чёрная голова с хохлом, тёмное тело; запад Канады, BC); на исходнике
+//   был водяной знак внизу слева, при обрезке он вне кадра. Старые
+//   bluejay-crest/captourmente/algonquin.jpg удалены.
 
 export const BLUE_JAY = {
   slug: 'blue-jay',
@@ -46,6 +45,7 @@ export const BLUE_JAY = {
   tag: 'Safe To Observe — A Backyard Favourite',
   level: 'safe',
   image: '/wildlife/Blue Jay/bluejay-hero.jpg',
+  heroVideo: '/wildlife/Blue Jay/7948186-Uhd 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Letartean / Wikimedia Commons · CC BY 3.0 · St-Irénée, Quebec',
   description:
     "Loud, clever, and brilliantly blue — the official bird of Prince Edward Island. Blue jays raise the alarm when predators are near, hide acorns to eat later, and on migration up to 3,000 have been counted passing Point Pelee in a single day.",
@@ -219,9 +219,9 @@ export const BLUE_JAY = {
   ],
 
   gallery: [
-    { src: '/wildlife/Blue Jay/bluejay-crest.jpg', credit: 'Rob Hanson · CC BY 2.0 · Welland, Ontario' },
-    { src: '/wildlife/Blue Jay/bluejay-captourmente.jpg', credit: 'Cephas · CC BY-SA 3.0 · Cap Tourmente, Quebec' },
-    { src: '/wildlife/Blue Jay/bluejay-algonquin.jpg', credit: 'Mdf · CC BY-SA 3.0 · Algonquin PP, Ontario' },
+    '/wildlife/Blue Jay/bluejay-gallery-1.jpg',
+    '/wildlife/Blue Jay/bluejay-gallery-2.jpg',
+    '/wildlife/Blue Jay/bluejay-gallery-3.jpg',
   ],
 };
 

@@ -104,6 +104,7 @@ export const HALIFAX_CABOT_TRAIL = {
     {
       name: 'Baddeck',
       km: 346,
+      image: '/route-stops/baddeck.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Baddeck, Canada (Unsplash).jpg (https://commons.wikimedia.org/wiki/File:Baddeck,_Canada_(Unsplash).jpg)
       icon: '🏨',
       text: 'The traditional start and end of the Cabot Trail loop, on the Bras d’Or Lake. Most people sleep here before driving the trail — do that.',
     },

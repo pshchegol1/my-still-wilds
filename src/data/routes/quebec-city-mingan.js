@@ -85,6 +85,7 @@ export const QUEBEC_CITY_MINGAN = {
     {
       name: 'Québec City',
       km: 0,
+      image: '/route-stops/quebec-city-place-royale.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Place Royale and Notre-Dame-des-Victoires at night.jpg (https://commons.wikimedia.org/wiki/File:Place_Royale_and_Notre-Dame-des-Victoires_at_night.jpg)
       icon: '🏛️',
       text: 'Starting point. North shore of the St. Lawrence on Route 138 — the road you will be on for the next twelve hours.',
     },

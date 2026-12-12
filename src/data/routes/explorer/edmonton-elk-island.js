@@ -42,8 +42,8 @@ export const EDMONTON_ELK_ISLAND_EXPLORER = {
     { name: 'Shell', brand: 'Shell', town: 'Edmonton', km: 8, coords: [-113.41887, 53.49882] },
     { name: '7-Eleven', brand: '7-Eleven', town: 'Sherwood Park', km: 16, coords: [-113.32074, 53.53504] },
     { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Sherwood Park', km: 24, coords: [-113.27209, 53.5649] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Sherwood Park', km: 32, coords: [-113.14739, 53.55485] },
-    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Elk Island NP', km: 42, coords: [-113.00616, 53.57093] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Ardrossan', km: 32, coords: [-113.14739, 53.55485] },
+    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Sherwood Park', km: 42, coords: [-113.00616, 53.57093] },
     ],
   },
 

@@ -93,6 +93,7 @@ export const TORONTO_BRUCE_PENINSULA = {
     {
       name: 'Wiarton',
       km: 220,
+      image: '/route-stops/wiarton.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Berford Street looking north, Wiarton (2).jpg (https://commons.wikimedia.org/wiki/File:Berford_Street_looking_north,_Wiarton_(2).jpg)
       icon: '🦫',
       text: 'The gateway town at the base of the peninsula, known nationally for its groundhog. Fill up here if you skipped Owen Sound.',
     },

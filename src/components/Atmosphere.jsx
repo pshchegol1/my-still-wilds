@@ -241,7 +241,7 @@ const SECTIONS = [
   ['newsletter', 'newsletter'],
 ];
 
-export default function Atmosphere({ sections = SECTIONS, variant = 'mountains', liftFrom = 0, shape = null }) {
+export default function Atmosphere({ sections = SECTIONS, variant = 'mountains', liftFrom = 0, shape = null, forceTheme = null }) {
   const isProvince = variant === 'province' && Boolean(shape);
   const layers = useMemo(() => {
     if (isProvince) return PROVINCE_LAYERS;
@@ -249,13 +249,13 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
     if (variant === 'wildlife') return ENERGY_LAYERS;
     return variant === 'forest' ? FORESTS : RIDGES;
   }, [isProvince, variant]);
-  const [theme, setTheme] = useState('hero');
+  const [theme, setTheme] = useState(forceTheme ?? 'hero');
   const layerRefs = useRef({});
 
   useEffect(() => {
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     let raf = null;
-    let current = 'hero';
+    let current = forceTheme ?? 'hero';
 
     const frame = () => {
       raf = null;
@@ -263,8 +263,8 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
       const y = window.scrollY;
 
       // Тема: последний раздел, верх которого уже выше 45% экрана.
-      let next = 'hero';
-      for (const [id, name] of sections) {
+      let next = forceTheme ?? 'hero';
+      for (const [id, name] of forceTheme ? [] : sections) {
         const el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top <= vh * 0.45) next = name;
       }
@@ -300,7 +300,7 @@ export default function Atmosphere({ sections = SECTIONS, variant = 'mountains',
       window.removeEventListener('resize', onScroll);
       if (raf !== null) cancelAnimationFrame(raf);
     };
-  }, [sections, layers, liftFrom, isProvince]);
+  }, [sections, layers, liftFrom, isProvince, forceTheme]);
 
   return (
     <div

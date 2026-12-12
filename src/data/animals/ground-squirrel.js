@@ -24,19 +24,17 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - gsq-hero.mp4 — "Yukon Ground Squirrel Chirp Video", Tmanaok,
-//   Wikimedia Commons, CC BY 4.0 — арктический суслик свистит у норы на
-//   склоне King's Throne Peak (Kluane NP, Юкон); 4K исходник, 8.7 с
-//   (зациклено), уменьшено до 1600 px.
+// - 12954895 1920 1080 60Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый gsq-hero.mp4
+//   (Tmanaok, Kluane NP) на диске остался, но не используется.
 // - gsq-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, колумбийский суслик,
 //   Banff NP.
-// - Галерея:
-//   * gsq-arctic.jpg — NPS / Jacob W. Frank, public domain, арктический
-//     суслик (Аляска);
-//   * gsq-columbian.jpg — Charles J. Sharp, CC BY-SA 4.0, колумбийский
-//     суслик с детёнышем, Bow Valley Parkway, Banff;
-//   * gsq-richardsons.jpg — Cephas, CC BY-SA 4.0, суслик Ричардсона,
-//     Grasslands NP, Саскачеван.
+// - Галерея: gsq-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые gsq-arctic,
+//   gsq-columbian и gsq-richardsons удалены. По виду фото 3 — капский суслик
+//   (Xerus inauris, Африка), фото 1 — возможно, европейский суслик; фото 2
+//   похоже на колумбийского. gsq-card.jpg остаётся: на него ссылается
+//   all-wildlife.js.
 
 export const GROUND_SQUIRREL = {
   slug: 'ground-squirrel',
@@ -45,9 +43,8 @@ export const GROUND_SQUIRREL = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Ground Squirrel/gsq-hero.jpg',
-  heroVideo: '/wildlife/Ground Squirrel/gsq-hero.mp4',
+  heroVideo: '/wildlife/Ground Squirrel/12954895 1920 1080 60Fps.mp4',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Banff NP',
-  heroVideoCredit: 'Video: Tmanaok / Wikimedia Commons · CC BY 4.0 · Kluane NP, Yukon',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The whistling sentries of Canada's meadows, mountains, and tundra. Arctic, Columbian, and Richardson's ground squirrels spend most of the year asleep underground — and the Arctic ground squirrel survives winter with a body temperature below freezing. Cute and bold, but please don't feed them.",
@@ -79,36 +76,42 @@ export const GROUND_SQUIRREL = {
     cards: [
       {
         title: 'Below-Freezing Bodies',
+        image: '/wildlife/Ground Squirrel/gsq-snow.png',
         icon: 'Wind',
         description:
           'In deep hibernation, Arctic ground squirrels cool their bodies to as low as -2.9°C without freezing — the lowest body temperature recorded in any mammal.',
       },
       {
         title: 'Months Underground',
+        image: '/wildlife/Ground Squirrel/gsq-sleep.png',
         icon: 'Moon',
         description:
           'Columbian ground squirrels sleep up to seven months a year, and Arctic ground squirrels can hibernate up to nine. Summer is short and busy.',
       },
       {
         title: 'Shivering Wake-Ups',
+        image: '/wildlife/Ground Squirrel/gsq-wake.png',
         icon: 'Flame',
         description:
           'Every so often during winter, hibernating Arctic ground squirrels shiver for 12–15 hours to rewarm, then cool down again.',
       },
       {
         title: 'Alarm Whistles',
+        image: '/wildlife/Ground Squirrel/gsq-alarm.png',
         icon: 'Volume2',
         description:
           'Standing upright by their burrows, ground squirrels give sharp chirps and whistles to warn neighbours of hawks, eagles, foxes, and people.',
       },
       {
         title: 'Food For Many',
+        image: '/wildlife/Ground Squirrel/gsq-hawk.png',
         icon: 'UsersThreeIcon',
         description:
           'In the Rockies, Columbian ground squirrels are key prey for grizzly bears, coyotes, wolves, and golden eagles.',
       },
       {
         title: 'Not A “Gopher”',
+        image: '/wildlife/Ground Squirrel/gsq-gopher.png',
         icon: 'AlertTriangle',
         description:
           'Ground squirrels are often called gophers, but true gophers are a different group of burrowing rodents.',
@@ -221,9 +224,9 @@ export const GROUND_SQUIRREL = {
   ],
 
   gallery: [
-    { src: '/wildlife/Ground Squirrel/gsq-arctic.jpg', credit: 'NPS / Jacob W. Frank · Public domain · Arctic ground squirrel' },
-    { src: '/wildlife/Ground Squirrel/gsq-columbian.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Columbian, Banff NP' },
-    { src: '/wildlife/Ground Squirrel/gsq-richardsons.jpg', credit: 'Cephas · CC BY-SA 4.0 · Richardson’s, Grasslands NP' },
+    '/wildlife/Ground Squirrel/gsq-gallery-1.jpg',
+    '/wildlife/Ground Squirrel/gsq-gallery-2.jpg',
+    '/wildlife/Ground Squirrel/gsq-gallery-3.jpg',
   ],
 };
 

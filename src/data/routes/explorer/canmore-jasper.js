@@ -41,7 +41,9 @@ export const CANMORE_JASPER_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Esso', brand: 'Esso', town: 'Canmore', km: 0, coords: [-115.35243, 51.08874] },
-    { name: 'Shell', brand: 'Shell', town: 'Canmore', km: 23, coords: [-115.56578, 51.18261] },
+    { name: 'Shell', brand: 'Shell', town: 'Banff', km: 23, coords: [-115.56578, 51.18261] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Lake Louise', km: 80, coords: [-116.1761, 51.42486] },
+    { name: 'Shell', brand: 'Shell', town: 'Lake Louise', km: 80, coords: [-116.17737, 51.42638] },
     { name: 'Centex', brand: 'Centex', town: 'Saskatchewan River Crossing', km: 160, coords: [-116.74604, 51.97346] },
     { name: 'Shell', brand: 'Shell', town: 'Jasper', km: 312, coords: [-118.08198, 52.87382] },
     ],
@@ -102,6 +104,8 @@ export const CANMORE_JASPER_EXPLORER = {
   hotels: [
     { name: 'Paintbox Lodge', type: 'Hotel', town: 'Canmore', km: 0, coords: [-115.35773, 51.09018] },
     { name: 'Mystic Springs Chalets & Hot Pools', type: 'Hotel', town: 'Canmore', km: 0, coords: [-115.34236, 51.08655] },
+    { name: 'Charleston Residence', type: 'Hotel', town: 'Lake Louise', km: 79, coords: [-116.17483, 51.42352] },
+    { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 80, coords: [-116.18104, 51.42658] },
     { name: 'The Crossing Resort', type: 'Motel', town: 'Saskatchewan River Crossing', km: 160, coords: [-116.74739, 51.97418] },
     { name: 'Couture\'s', type: 'Hotel', town: 'Jasper', km: 312, coords: [-118.08567, 52.87208] },
     { name: 'Astoria Hotel', type: 'Hotel', town: 'Jasper', km: 313, coords: [-118.0796, 52.87869] },

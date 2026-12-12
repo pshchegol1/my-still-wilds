@@ -113,10 +113,10 @@ export const CALGARY_VANCOUVER = {
   },
 
   stops: [
-    { name: 'Calgary', km: 0, icon: '🏙️', text: 'Starting point. West on the Trans-Canada toward the mountains.' },
+    { name: 'Calgary', km: 0, image: '/route-stops/calgary.jpg', icon: '🏙️', text: 'Starting point. West on the Trans-Canada toward the mountains.' },
     { name: 'Canmore', km: 107, icon: '⛰️', text: 'The first mountain town, just outside Banff National Park.' },
-    { name: 'Banff', km: 133, icon: '🏔️', text: 'Into Banff National Park — a Parks Canada pass is required from here.' },
-    { name: 'Lake Louise', km: 190, icon: '💧', text: 'Last services before Kicking Horse Pass. The lake itself is a short detour off the highway.' },
+    { name: 'Banff', km: 133, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'Into Banff National Park — a Parks Canada pass is required from here.' },
+    { name: 'Lake Louise', km: 190, image: '/parks/Banff National Park/Lake Louise.png', icon: '💧', text: 'Last services before Kicking Horse Pass. The lake itself is a short detour off the highway.' },
     { name: 'Kicking Horse Pass & Spiral Tunnels', km: 208, icon: '🚂', text: 'Cross the Continental Divide at 1,627 m — the highest point on the Trans-Canada — into Yoho. The Spiral Tunnels viewpoint is just beyond.' },
     { name: 'Golden', km: 275, icon: '⛽', text: 'Down the rebuilt Kicking Horse Canyon to Golden. Fill up before Rogers Pass.' },
     { name: 'Rogers Pass', km: 356, icon: '❄️', text: 'Through Glacier National Park at 1,330 m — avalanche country in winter, alpine meadows and glaciers in summer.' },

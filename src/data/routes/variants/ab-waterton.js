@@ -9,11 +9,14 @@ import { CANMORE_WATERTON_LAKES_EXPLORER } from '../explorer/canmore-waterton-la
 import { LETHBRIDGE_WATERTON_LAKES_EXPLORER } from '../explorer/lethbridge-waterton-lakes.js';
 import { RED_DEER_WATERTON_LAKES_EXPLORER } from '../explorer/red-deer-waterton-lakes.js';
 
+import { ROUTE_NOTES } from './ab-notes.js';
+
 const BASE = 'calgary-waterton-lakes';
 
 export const EDMONTON_WATERTON_LAKES = {
   slug: 'edmonton-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['edmonton-waterton-lakes'],
   name: 'Edmonton to Waterton Lakes',
   explorer: EDMONTON_WATERTON_LAKES_EXPLORER,
   description:
@@ -33,9 +36,9 @@ export const EDMONTON_WATERTON_LAKES = {
     { icon: 'winter', label: 'Winter Driving', value: 'Prairie blizzards for most of the route, then the windiest corner of the Rockies. Waterton closes much of its road network in winter' },
   ],
   stops: [
-    { name: 'Edmonton', km: 0, icon: '🏙️', text: 'Starting point. South on the QEII for the next four and a half hours.' },
-    { name: 'Red Deer', km: 155, icon: '⛽', text: 'The halfway city of central Alberta and the obvious first break.' },
-    { name: 'Calgary', km: 301, icon: '🌆', text: 'Just over halfway. The natural overnight if you are splitting this drive in two.' },
+    { name: 'Edmonton', km: 0, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Starting point. South on the QEII for the next four and a half hours.' },
+    { name: 'Red Deer', km: 155, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city of central Alberta and the obvious first break.' },
+    { name: 'Calgary', km: 301, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Just over halfway. The natural overnight if you are splitting this drive in two.' },
     { name: 'Fort Macleod', km: 473, icon: '🦬', text: 'Where you turn toward the mountains. Head-Smashed-In Buffalo Jump is a short detour and the best stop on the route.' },
     { name: 'Waterton Lakes', km: 579, image: '/ab/parks/waterton-lakes.png', text: 'The townsite on the lake, where prairie meets mountain with no foothills in between.' },
   ],
@@ -44,6 +47,7 @@ export const EDMONTON_WATERTON_LAKES = {
 export const BANFF_WATERTON_LAKES = {
   slug: 'banff-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['banff-waterton-lakes'],
   name: 'Banff to Waterton Lakes',
   explorer: BANFF_WATERTON_LAKES_EXPLORER,
   description:
@@ -63,8 +67,8 @@ export const BANFF_WATERTON_LAKES = {
     { icon: 'winter', label: 'Winter Driving', value: 'Mountain conditions at both ends and open prairie in between — three different forecasts to check on one drive' },
   ],
   stops: [
-    { name: 'Banff', km: 0, icon: '🏔️', text: 'Starting point. East on the Trans-Canada — you leave the mountains before you return to them.' },
-    { name: 'Calgary', km: 129, icon: '🌆', text: 'The turn south onto Hwy 2. Last big-city services of the drive.' },
+    { name: 'Banff', km: 0, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'Starting point. East on the Trans-Canada — you leave the mountains before you return to them.' },
+    { name: 'Calgary', km: 129, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'The turn south onto Hwy 2. Last big-city services of the drive.' },
     { name: 'Fort Macleod', km: 301, icon: '🦬', text: 'The junction town, and the detour to Head-Smashed-In Buffalo Jump.' },
     { name: 'Waterton Lakes', km: 406, image: '/ab/parks/waterton-lakes.png', text: 'Smaller, windier and far quieter than the park you left this morning.' },
   ],
@@ -73,6 +77,7 @@ export const BANFF_WATERTON_LAKES = {
 export const JASPER_WATERTON_LAKES = {
   slug: 'jasper-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['jasper-waterton-lakes'],
   name: 'Jasper to Waterton Lakes',
   explorer: JASPER_WATERTON_LAKES_EXPLORER,
   description:
@@ -93,8 +98,8 @@ export const JASPER_WATERTON_LAKES = {
   ],
   stops: [
     { name: 'Jasper', km: 0, icon: '🏔️', text: 'Starting point. Fill the tank — the parkway begins immediately and there is nothing on it.' },
-    { name: 'Lake Louise', km: 231, icon: '⛽', text: 'The end of the parkway and the first reliable fuel. Also the natural overnight if you split the drive.' },
-    { name: 'Calgary', km: 414, icon: '🌆', text: 'Out of the mountains and onto the prairie. Turn south on Hwy 2.' },
+    { name: 'Lake Louise', km: 231, image: '/parks/Banff National Park/Lake Louise.png', icon: '⛽', text: 'The end of the parkway and the first reliable fuel. Also the natural overnight if you split the drive.' },
+    { name: 'Calgary', km: 414, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Out of the mountains and onto the prairie. Turn south on Hwy 2.' },
     { name: 'Fort Macleod', km: 586, icon: '🦬', text: 'The junction town where the route turns toward the mountains again.' },
     { name: 'Waterton Lakes', km: 692, image: '/ab/parks/waterton-lakes.png', text: 'The far southern end of the Alberta Rockies, almost ten hours from where you started.' },
   ],
@@ -103,6 +108,7 @@ export const JASPER_WATERTON_LAKES = {
 export const CANMORE_WATERTON_LAKES = {
   slug: 'canmore-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['canmore-waterton-lakes'],
   name: 'Canmore to Waterton Lakes',
   explorer: CANMORE_WATERTON_LAKES_EXPLORER,
   description:
@@ -123,7 +129,7 @@ export const CANMORE_WATERTON_LAKES = {
   ],
   stops: [
     { name: 'Canmore', km: 0, icon: '🏘️', text: 'Starting point outside the park gate. East on the Trans-Canada toward Calgary.' },
-    { name: 'Calgary', km: 104, icon: '🌆', text: 'Turn south on Hwy 2. The Rockies stay visible on your right for the next three hours.' },
+    { name: 'Calgary', km: 104, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Turn south on Hwy 2. The Rockies stay visible on your right for the next three hours.' },
     { name: 'Fort Macleod', km: 277, icon: '🦬', text: 'The junction town, with Head-Smashed-In Buffalo Jump a short detour west.' },
     { name: 'Waterton Lakes', km: 382, image: '/ab/parks/waterton-lakes.png', text: 'Where the prairie hits the mountains with no foothills in between — the thing Waterton is actually famous for.' },
   ],
@@ -132,6 +138,7 @@ export const CANMORE_WATERTON_LAKES = {
 export const LETHBRIDGE_WATERTON_LAKES = {
   slug: 'lethbridge-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['lethbridge-waterton-lakes'],
   name: 'Lethbridge to Waterton Lakes',
   explorer: LETHBRIDGE_WATERTON_LAKES_EXPLORER,
   description:
@@ -160,6 +167,7 @@ export const LETHBRIDGE_WATERTON_LAKES = {
 export const RED_DEER_WATERTON_LAKES = {
   slug: 'red-deer-waterton-lakes',
   variantOf: BASE,
+  ...ROUTE_NOTES['red-deer-waterton-lakes'],
   name: 'Red Deer to Waterton Lakes',
   explorer: RED_DEER_WATERTON_LAKES_EXPLORER,
   description:
@@ -179,8 +187,8 @@ export const RED_DEER_WATERTON_LAKES = {
     { icon: 'winter', label: 'Winter Driving', value: 'Ground blizzards along the QEII and the open south, then the strongest winds in the Rockies at the far end' },
   ],
   stops: [
-    { name: 'Red Deer', km: 0, icon: '🏙️', text: 'Starting point in the centre of the province. South on the QEII.' },
-    { name: 'Calgary', km: 147, icon: '🌆', text: 'Through the city and on south. The Rockies sit on your right for the next two hours.' },
+    { name: 'Red Deer', km: 0, image: '/route-stops/red-deer.jpg', icon: '🏙️', text: 'Starting point in the centre of the province. South on the QEII.' },
+    { name: 'Calgary', km: 147, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Through the city and on south. The Rockies sit on your right for the next two hours.' },
     { name: 'Fort Macleod', km: 319, icon: '🦬', text: 'Where you turn toward the mountains, with Head-Smashed-In Buffalo Jump nearby.' },
     { name: 'Waterton Lakes', km: 424, image: '/ab/parks/waterton-lakes.png', text: 'Prairie straight into mountains — the single most striking arrival of any park in Alberta.' },
   ],

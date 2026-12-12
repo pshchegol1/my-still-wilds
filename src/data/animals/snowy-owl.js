@@ -29,14 +29,15 @@
 // - Конкретной дистанции в канадских официальных источниках НЕ нашла.
 //
 // МЕДИА:
-// - Видео нет: на Commons только ролик через подзорную трубу (сова —
-//   крошечное пятно) и видео из зоопарков — не брала.
+// - Видео шапки: `8051173-Uhd 3840 2160 25Fps.mp4` — ролик пользователя,
+//   автор и место съёмки неизвестны, подписи нет. Фото owl-hero.jpg
+//   остаётся постером, пока видео грузится.
 // - owl-hero.jpg — David Syzdek, CC BY-SA 2.0 — Delta, BC.
-// - Галерея (все Канада):
-//   * owl-kanata.jpg — Tim Carey, public domain — на столбе, Kanata, Онтарио;
-//   * owl-quebec.jpg — Marc-Lautenbacher, CC BY-SA 4.0 — молодая сова в
-//     поле, Квебек;
-//   * owl-delta.jpg — David Syzdek, CC BY-SA 2.0 — две совы, Delta, BC.
+// - Галерея: owl-gallery-1..3.jpg — фото пользователя, автор, место и
+//   лицензия неизвестны, подписей нет. Файлы обрезаны до 2:1 с головой
+//   птицы в кадре. 1 — сова в полёте на фоне леса, 2 — на бревне среди
+//   кустов (похоже на вольер/зоопарк), 3 — на столбе, вид снизу.
+//   Старые owl-kanata/quebec/delta.jpg удалены.
 // - Отклонено: совы из African Lion Safari и зоопарка Сен-Фелисьен.
 
 export const SNOWY_OWL = {
@@ -46,6 +47,7 @@ export const SNOWY_OWL = {
   tag: 'Safe To Observe — Let It Rest',
   level: 'safe',
   image: '/wildlife/Snowy Owl/owl-hero.jpg',
+  heroVideo: '/wildlife/Snowy Owl/8051173-Uhd 3840 2160 25Fps.mp4',
   heroCredit: 'Photo: David Syzdek / Wikimedia Commons · CC BY-SA 2.0 · Delta, BC',
   description:
     "The white owl of the Arctic — and Quebec's official bird. Snowy owls nest on the open tundra and hunt lemmings by day as well as by night. Some winters, young owls drift south to open fields and shorelines across southern Canada, where a quiet, distant look is the best gift you can give them.",
@@ -219,9 +221,9 @@ export const SNOWY_OWL = {
   ],
 
   gallery: [
-    { src: '/wildlife/Snowy Owl/owl-kanata.jpg', credit: 'Tim Carey · Public domain · Kanata, Ontario' },
-    { src: '/wildlife/Snowy Owl/owl-quebec.jpg', credit: 'Marc-Lautenbacher · CC BY-SA 4.0 · Quebec' },
-    { src: '/wildlife/Snowy Owl/owl-delta.jpg', credit: 'David Syzdek · CC BY-SA 2.0 · Delta, BC' },
+    '/wildlife/Snowy Owl/owl-gallery-1.jpg',
+    '/wildlife/Snowy Owl/owl-gallery-2.jpg',
+    '/wildlife/Snowy Owl/owl-gallery-3.jpg',
   ],
 };
 

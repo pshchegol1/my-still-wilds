@@ -85,12 +85,14 @@ export const CORNER_BROOK_GROS_MORNE = {
     {
       name: 'Corner Brook',
       km: 0,
+      image: '/route-stops/corner-brook.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Corner-Brook.jpg (https://commons.wikimedia.org/wiki/File:Corner-Brook.jpg)
       icon: '🏙️',
       text: 'Starting point, the biggest city on the west coast, built around a pulp mill in a steep valley. Last full-service stop with real choice.',
     },
     {
       name: 'Deer Lake',
       km: 53,
+      image: '/route-stops/deer-lake.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Dlsunset001.jpg (https://commons.wikimedia.org/wiki/File:Dlsunset001.jpg)
       icon: '⛽',
       text: 'Where the Viking Trail leaves the Trans-Canada. Fuel, groceries and the regional airport — the practical turning point of the drive.',
     },
@@ -109,6 +111,7 @@ export const CORNER_BROOK_GROS_MORNE = {
     {
       name: 'Western Brook Pond',
       km: 150,
+      image: '/route-stops/western-brook-pond.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Western Brook Pond (cropped).JPG (https://commons.wikimedia.org/wiki/File:Western_Brook_Pond_(cropped).JPG)
       icon: '🚶',
       text: 'The parking lot for the landlocked fjord. Three kilometres of boardwalk across the bog, then the boat tour beneath cliffs roughly 600 metres high.',
     },

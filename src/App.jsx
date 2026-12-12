@@ -597,6 +597,7 @@ export default function App() {
 
             {/* Большая карточка: Гризли (Grizzly Bear) */}
             <div
+              data-animal-card="grizzly-bear"
               onClick={(e) => navigateToAnimal('grizzly-bear', e.currentTarget)}
               className="glass glass--photo glass--ember lg:col-span-6 group relative overflow-hidden rounded-2xl transition-all duration-500 hover:-translate-y-1 min-h-[26rem] md:min-h-[34rem] flex flex-col justify-end p-6 md:p-8 cursor-pointer"
             >

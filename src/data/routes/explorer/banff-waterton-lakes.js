@@ -41,13 +41,13 @@ export const BANFF_WATERTON_LAKES_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 1, coords: [-115.57419, 51.17871] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 23, coords: [-115.363, 51.10361] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Canmore', km: 23, coords: [-115.363, 51.10361] },
     { name: 'Tempo', brand: 'Tempo', town: 'Calgary', km: 122, coords: [-114.14285, 51.04601] },
     { name: 'Centex', brand: 'Centex', town: 'Calgary', km: 146, coords: [-114.00189, 50.9429] },
     { name: 'Johnson\'s Petroleum', brand: 'Johnson\'s Petroleum', town: 'Fort Macleod', km: 277, coords: [-113.50786, 49.87302] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 300, coords: [-113.41388, 49.72211] },
-    { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Fort Macleod', km: 350, coords: [-113.93147, 49.48533] },
-    { name: 'Independent', brand: 'Independent', town: 'Waterton Lakes', km: 405, coords: [-113.90768, 49.05267] },
+    { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Pincher Creek', km: 350, coords: [-113.93147, 49.48533] },
+    { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 405, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -106,8 +106,10 @@ export const BANFF_WATERTON_LAKES_EXPLORER = {
   hotels: [
     { name: 'Brewster\'s Mountain Lodge', type: 'Hotel', town: 'Banff', km: 0, coords: [-115.57213, 51.17677] },
     { name: 'King Edward Hotel', type: 'Hotel', town: 'Banff', km: 0, coords: [-115.57119, 51.17653] },
-    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Lakes', km: 404, coords: [-113.90407, 49.05841] },
-    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Lakes', km: 405, coords: [-113.91132, 49.05526] },
+    { name: 'Calgary Marriott Downtown Hotel', type: 'Hotel', town: 'Calgary', km: 128, coords: [-114.06261, 51.04498] },
+    { name: 'Hotel Arts', type: 'Hotel', town: 'Calgary', km: 128, coords: [-114.06489, 51.04129] },
+    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Park', km: 404, coords: [-113.90407, 49.05841] },
+    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Park', km: 405, coords: [-113.91132, 49.05526] },
   ],
 
   eats: [
@@ -117,8 +119,8 @@ export const BANFF_WATERTON_LAKES_EXPLORER = {
     { name: 'The Attic Bar & Stage', type: 'Pizza', town: 'Calgary', km: 131, coords: [-114.0309, 51.03975] },
     { name: 'Macleods Restrant and Lounge', type: 'Restaurant', town: 'Fort Macleod', km: 300, coords: [-113.40616, 49.72494] },
     { name: 'Macleod Pizza', type: 'Pizza', town: 'Fort Macleod', km: 300, coords: [-113.39887, 49.72526] },
-    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton Lakes', km: 405, coords: [-113.90664, 49.05197] },
-    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton Lakes', km: 405, coords: [-113.90656, 49.05204] },
+    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton Park', km: 405, coords: [-113.90664, 49.05197] },
+    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton Park', km: 405, coords: [-113.90656, 49.05204] },
   ],
 };
 

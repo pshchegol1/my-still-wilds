@@ -24,21 +24,15 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - otter-hero.mp4 — "Northern river otter at Seedskadee National Wildlife
-//   Refuge", Tom Koerner / USFWS, public domain — выдра охотится на раков
-//   у берега (Вайоминг, США); снято с рук, выдра небольшая в кадре;
-//   фрагмент 4-24 с.
+// - 7008043-Hd 1920 1080 25Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет (прежний otter-hero.mp4
+//   удалён).
 // - otter-hero.jpg — "River Otter (Lontra canadensis)", Neal Herbert /
 //   NPS (Yellowstone), public domain.
-// - Галерея:
-//   * otter-quidividi.jpg — Jeremy T. Hetzel, CC BY 2.0, выдра ест рыбу на
-//     льду озера Quidi Vidi, Сент-Джонс, Ньюфаундленд;
-//   * otter-slide.jpg — Cephas, CC BY-SA 3.0, след-жёлоб выдры в снегу,
-//     Ripon, Квебек;
-//   * otter-ice.jpg — Tom Koerner / USFWS, public domain, выдра с рыбой и
-//     сороками на льду, Seedskadee NWR.
-//   Фото "Loutre de rivière" (Laval) не взяла — по кадру животное больше
-//   похоже на бобра/ондатру, чем на выдру.
+// - Галерея: otter-gallery-1..3.jpg — фото от пользователя; автор, лицензия и
+//   место не проверены, подписей нет (старые фото удалены). Фото 1 и 3 по виду
+//   скорее европейская выдра (Lutra lutra), фото 3 похоже на зоопарк/парк;
+//   фото 2 — выдры на камнях у воды, вид не определён. Не проверено.
 
 export const RIVER_OTTER = {
   slug: 'river-otter',
@@ -47,7 +41,7 @@ export const RIVER_OTTER = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/River Otter/otter-hero.jpg',
-  heroVideo: '/wildlife/River Otter/otter-hero.mp4',
+  heroVideo: '/wildlife/River Otter/7008043-Hd 1920 1080 25Fps.mp4',
   heroCredit: 'Photo: Neal Herbert / NPS · Public domain',
   description:
     "Sleek, playful, and always on the move, river otters slide down snowbanks, wrestle in the shallows, and chase fish under the ice. They live in every province except PEI. Watch them from a distance — especially with a dog — because a family of otters can turn fierce.",
@@ -79,36 +73,42 @@ export const RIVER_OTTER = {
     cards: [
       {
         title: 'Snow And Mud Slides',
+        image: '/wildlife/River Otter/otter-slide.png',
         icon: 'ArrowDown',
         description:
           'Otters often slide on their bellies down snowy or muddy banks, leaving long grooves in the snow — a sure sign they live nearby.',
       },
       {
         title: 'Expert Swimmers',
+        image: '/wildlife/River Otter/otter-swim.png',
         icon: 'Fish',
         description:
           'A long, streamlined body, webbed feet, and a thick tail make otters fast underwater hunters. They can close their nostrils when they dive.',
       },
       {
         title: 'Fish, Crayfish And More',
+        image: '/wildlife/River Otter/otter-fish.png',
         icon: 'Compass',
         description:
           'Otters eat mostly fish and crayfish, plus frogs, turtles, crabs, and sometimes birds or small mammals.',
       },
       {
         title: 'Family Groups',
+        image: '/wildlife/River Otter/otter-family.png',
         icon: 'UsersThreeIcon',
         description:
           'Mothers raise litters of usually two or three pups, and families often travel, hunt, and play together.',
       },
       {
         title: 'Fierce Near Their Young',
+        image: '/wildlife/River Otter/otter-fierce.png',
         icon: 'ShieldCheck',
         description:
           'Attacks on people are rare, but BC conservation officers warn otters can be aggressive when pups are around.',
       },
       {
         title: 'Dangerous To Dogs',
+        image: '/wildlife/River Otter/otter-dogs.png',
         icon: 'DogIcon',
         description:
           'In BC, groups of otters have attacked dogs swimming toward them — biting them and even pulling them underwater.',
@@ -221,9 +221,9 @@ export const RIVER_OTTER = {
   ],
 
   gallery: [
-    { src: '/wildlife/River Otter/otter-quidividi.jpg', credit: 'Jeremy T. Hetzel · CC BY 2.0 · Quidi Vidi Lake, Newfoundland' },
-    { src: '/wildlife/River Otter/otter-slide.jpg', credit: 'Cephas · CC BY-SA 3.0 · Otter slide, Ripon, Quebec' },
-    { src: '/wildlife/River Otter/otter-ice.jpg', credit: 'Tom Koerner / USFWS · Public domain · Wyoming' },
+    '/wildlife/River Otter/otter-gallery-1.jpg',
+    '/wildlife/River Otter/otter-gallery-2.jpg',
+    '/wildlife/River Otter/otter-gallery-3.jpg',
   ],
 };
 

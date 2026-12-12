@@ -91,6 +91,7 @@ export const KINGSTON_THOUSAND_ISLANDS = {
     {
       name: 'Gananoque',
       km: 26,
+      image: '/route-stops/gananoque.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Gananoque King St.JPG (https://commons.wikimedia.org/wiki/File:Gananoque_King_St.JPG)
       icon: '⛴️',
       text: 'The town that calls itself the gateway to the islands, and the main departure point for cruises. Smaller, slower and the practical place to get on the water.',
     },

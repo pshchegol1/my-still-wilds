@@ -41,14 +41,14 @@ export const BANFF_ELK_ISLAND_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 1, coords: [-115.57419, 51.17871] },
-    { name: 'Esso', brand: 'Esso', town: 'Banff', km: 34, coords: [-115.26342, 51.03941] },
-    { name: 'Chevron', brand: 'Chevron', town: 'Calgary', km: 68, coords: [-114.84457, 51.1461] },
+    { name: 'Esso', brand: 'Esso', town: 'Canmore', km: 34, coords: [-115.26342, 51.03941] },
+    { name: 'Chevron', brand: 'Chevron', town: 'Mînî Thnî', km: 68, coords: [-114.84457, 51.1461] },
     { name: 'Chevron', brand: 'Chevron', town: 'Calgary', km: 138, coords: [-114.03282, 51.09465] },
-    { name: 'Esso', brand: 'Esso', town: 'Calgary', km: 174, coords: [-114.00008, 51.41212] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Red Deer', km: 243, coords: [-113.94614, 52.01504] },
+    { name: 'Esso', brand: 'Esso', town: 'Crossfield', km: 174, coords: [-114.00008, 51.41212] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Innisfail', km: 243, coords: [-113.94614, 52.01504] },
     { name: 'Fas Gas', brand: 'Fas Gas', town: 'Red Deer', km: 277, coords: [-113.82034, 52.27955] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Red Deer', km: 353, coords: [-113.64198, 52.89824] },
-    { name: '7-Eleven', brand: '7-Eleven', town: 'Elk Island NP', km: 418, coords: [-113.45198, 53.44662] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Wetaskiwin', km: 353, coords: [-113.64198, 52.89824] },
+    { name: '7-Eleven', brand: '7-Eleven', town: 'Edmonton', km: 418, coords: [-113.45198, 53.44662] },
     ],
   },
 
@@ -114,12 +114,12 @@ export const BANFF_ELK_ISLAND_EXPLORER = {
   eats: [
     { name: 'Wild Flour Bakery', type: 'Café', town: 'Banff', km: 0, coords: [-115.5726, 51.17715] },
     { name: 'Vistas Dining Room', type: 'Restaurant', town: 'Banff', km: 0, coords: [-115.56126, 51.17176] },
-    { name: 'Smitty\'s', type: 'Pancake', town: 'Calgary', km: 68, coords: [-114.84498, 51.14625] },
+    { name: 'Smitty\'s', type: 'Pancake', town: 'Mînî Thnî', km: 68, coords: [-114.84498, 51.14625] },
     { name: 'CAPS Bar & Grill', type: 'Restaurant', town: 'Calgary', km: 137, coords: [-114.03169, 51.09002] },
     { name: 'Westlake Grill', type: 'Restaurant', town: 'Red Deer', km: 277, coords: [-113.85139, 52.2619] },
     { name: 'Burger Boy', type: 'Restaurant', town: 'Red Deer', km: 277, coords: [-113.81922, 52.28009] },
-    { name: 'Supreme Pizza', type: 'Pizza', town: 'Elk Island NP', km: 418, coords: [-113.4446, 53.44486] },
-    { name: 'Millhurst Pizza', type: 'Pizza', town: 'Elk Island NP', km: 419, coords: [-113.43102, 53.44522] },
+    { name: 'Supreme Pizza', type: 'Pizza', town: 'Edmonton', km: 418, coords: [-113.4446, 53.44486] },
+    { name: 'Millhurst Pizza', type: 'Pizza', town: 'Edmonton', km: 419, coords: [-113.43102, 53.44522] },
   ],
 };
 

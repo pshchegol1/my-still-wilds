@@ -86,6 +86,7 @@ export const YELLOWKNIFE_WOOD_BUFFALO = {
     {
       name: 'Yellowknife',
       km: 0,
+      image: '/route-stops/yellowknife.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Downtown Yellowknife 2.jpg (https://commons.wikimedia.org/wiki/File:Downtown_Yellowknife_2.jpg)
       icon: '🏙️',
       text: 'Starting point on Great Slave Lake. Last full-service city — stock the vehicle properly before heading south on Hwy 3.',
     },

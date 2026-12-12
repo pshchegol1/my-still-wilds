@@ -39,12 +39,12 @@ export const RED_DEER_ELK_ISLAND_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Centex', brand: 'Centex', town: 'Red Deer', km: 0, coords: [-113.77382, 52.26611] },
-    { name: 'Esso', brand: 'Esso', town: 'Red Deer', km: 26, coords: [-113.77253, 52.46433] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Edmonton', km: 78, coords: [-113.64198, 52.89824] },
-    { name: 'Chevron', brand: 'Chevron', town: 'Edmonton', km: 124, coords: [-113.54409, 53.30101] },
+    { name: 'Esso', brand: 'Esso', town: 'Lacombe', km: 26, coords: [-113.77253, 52.46433] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Wetaskiwin', km: 78, coords: [-113.64198, 52.89824] },
+    { name: 'Chevron', brand: 'Chevron', town: 'Leduc', km: 124, coords: [-113.54409, 53.30101] },
     { name: 'Shell', brand: 'Shell', town: 'Edmonton', km: 144, coords: [-113.49401, 53.46735] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Edmonton', km: 159, coords: [-113.46679, 53.59261] },
-    { name: 'Esso', brand: 'Esso', town: 'Edmonton', km: 178, coords: [-113.17386, 53.56911] },
+    { name: 'Esso', brand: 'Esso', town: 'Sherwood Park', km: 178, coords: [-113.17386, 53.56911] },
     ],
   },
 

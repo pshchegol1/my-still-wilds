@@ -111,6 +111,7 @@ export const CALGARY_KOOTENAY = {
     {
       name: 'Calgary',
       km: 0,
+      image: '/route-stops/calgary.jpg',
       icon: '🏙️',
       text: 'Starting point. Head west on the Trans-Canada toward the mountains — the foothills give way to the Bow Valley within an hour.',
     },
@@ -123,6 +124,7 @@ export const CALGARY_KOOTENAY = {
     {
       name: 'Banff',
       km: 127,
+      image: '/parks/Banff National Park/Town of Banff.png',
       icon: '⛽',
       text: 'The last full-service town before Kootenay. Fill the tank and pick up food — there is none for sale inside the park.',
     },

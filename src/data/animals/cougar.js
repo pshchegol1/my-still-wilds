@@ -96,37 +96,37 @@ export const COUGAR = {
     cards: [
       {
         title: 'Invisible Predator',
-        image: '/wildlife/Cougar/c30c139b-1a47-45d7-989c-4b7cbc21d63b 1.png',
+        image: '/wildlife/Cougar/cougar-invisible.png',
         description:
           'Cougars are masters of stealth. A cougar can follow a hiker for hours without being seen or heard. Most people never know a cougar was watching them. Their spotted coat provides perfect camouflage in forests and rocky terrain.',
       },
       {
         title: 'Ambush Hunter',
-        image: '/wildlife/Cougar/7d686996-0fd7-422c-aa39-cac6e567163c 1.png',
+        image: '/wildlife/Cougar/cougar-ambush.png',
         description:
           'Unlike bears and wolves, cougars do not chase prey over long distances. They stalk patiently, get within 10-15 metres, then launch a single explosive attack — leaping onto the prey\'s back and biting the neck. The attack is over in seconds.',
       },
       {
         title: 'Most Active At Dawn And Dusk',
-        image: '/wildlife/Cougar/2d07a8f8-16de-4946-a75b-ff3ac7247bb5 1.png',
+        image: '/wildlife/Cougar/cougar-dawn.png',
         description:
           'Cougars hunt primarily at dawn and dusk when their vision gives them a significant advantage. Avoid hiking alone during these hours in cougar territory — especially on Vancouver Island, which has the highest cougar density in Canada.',
       },
       {
         title: 'Children And Pets Are At Highest Risk',
-        image: '/wildlife/Cougar/Group 140.png',
+        image: '/wildlife/Cougar/cougar-children.png',
         description:
           "Cougars target prey that is small, isolated, and moving erratically. Children running and small pets trigger a cougar's predatory instinct more than adults. Never let children run ahead on trails. Keep dogs on a leash at all times.",
       },
       {
         title: 'Enormous Territory',
-        image: '/wildlife/Cougar/Group 139.png',
+        image: '/wildlife/Cougar/cougar-territory.png',
         description:
           'A single cougar can have a territory of up to 1,000 km². They are solitary and rarely seen. If you are in cougar country, there is likely a cougar nearby — you just cannot see it. This is why group hiking is essential.',
       },
       {
         title: 'Follow The Deer',
-        image: '/wildlife/Cougar/Group 141.png',
+        image: '/wildlife/Cougar/cougar-deer.png',
         description:
           'Cougars follow deer migrations. Where deer are abundant, cougars will be close behind. Suburban areas with deer populations in BC are increasingly seeing cougar activity, especially in late evening hours near forest edges.',
       },

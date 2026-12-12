@@ -1,0 +1,101 @@
+/* Солнечные лучи в шапке: мягкие размытые полосы света из самого верхнего
+   правого угла по диагонали вниз-влево через гору. Два слоя лучей медленно качаются в разные
+   стороны и «дышат» яркостью — движение плавное и неспешное, без резких
+   краёв. Слой лежит под текстом шапки и не ловит клики. */
+.sun-rays {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  /* Общая яркость лучей и свечения — один регулятор. */
+  opacity: 0.55;
+  /* К нижнему краю шапки лучи плавно гаснут, чтобы свет не обрывался
+     резкой линией на стыке с фоном страницы. */
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
+}
+
+.sun-rays__glow {
+  position: absolute;
+  left: var(--hero-x);
+  top: var(--hero-y);
+  width: 55%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(255, 214, 150, 0.5) 0%,
+    rgba(255, 182, 104, 0.22) 30%,
+    rgba(255, 160, 80, 0) 68%
+  );
+  filter: blur(14px);
+  animation: sun-rays-glow 14s ease-in-out infinite alternate;
+}
+
+.sun-rays__beams {
+  position: absolute;
+  inset: var(--pad);
+  transform-origin: var(--origin);
+  /* Лучи гаснут с расстоянием от солнца. */
+  -webkit-mask-image: radial-gradient(
+    ellipse 112% 116% at var(--src-x) var(--src-y),
+    #000 0%,
+    rgba(0, 0, 0, 0.75) 32%,
+    rgba(0, 0, 0, 0.28) 62%,
+    transparent 88%
+  );
+  mask-image: radial-gradient(
+    ellipse 112% 116% at var(--src-x) var(--src-y),
+    #000 0%,
+    rgba(0, 0, 0, 0.75) 32%,
+    rgba(0, 0, 0, 0.28) 62%,
+    transparent 88%
+  );
+  filter: blur(11px);
+  will-change: transform, opacity;
+}
+
+.sun-rays__beams--a {
+  animation:
+    sun-rays-sway-a 22s ease-in-out infinite alternate,
+    sun-rays-breathe-a 14s ease-in-out infinite alternate;
+}
+
+.sun-rays__beams--b {
+  animation:
+    sun-rays-sway-b 30s ease-in-out infinite alternate,
+    sun-rays-breathe-b 19s ease-in-out -7s infinite alternate;
+}
+
+@keyframes sun-rays-sway-a {
+  0% { transform: rotate(-3.4deg); }
+  100% { transform: rotate(3.4deg); }
+}
+
+@keyframes sun-rays-sway-b {
+  0% { transform: rotate(3.8deg); }
+  100% { transform: rotate(-3.8deg); }
+}
+
+@keyframes sun-rays-breathe-a {
+  0% { opacity: 0.72; }
+  100% { opacity: 1; }
+}
+
+@keyframes sun-rays-breathe-b {
+  0% { opacity: 1; }
+  100% { opacity: 0.68; }
+}
+
+@keyframes sun-rays-glow {
+  0% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun-rays__beams,
+  .sun-rays__glow {
+    animation: none;
+  }
+}

@@ -41,13 +41,9 @@
 //   далеко, 720p.
 // - loon-hero.jpg — Cephas, CC BY-SA 3.0 — гагара хлопает крыльями,
 //   Blue Sea Lake, Квебек.
-// - Галерея (все Канада):
-//   * loon-chick.jpg — ImagePerson, CC BY 4.0 — взрослая с птенцом, озеро
-//     в восточном Онтарио;
-//   * loon-bowron.jpg — Trougnouf, CC BY 4.0 — Swan Lake, Bowron Lake
-//     Provincial Park, BC;
-//   * loon-ontario.jpg — ImagePerson, CC BY 4.0 — озеро в восточном
-//     Онтарио.
+// - Галерея: три фото пользователя (loon-gallery-1..3.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). Старые loon-chick.jpg, loon-bowron.jpg,
+//   loon-ontario.jpg (ImagePerson, Trougnouf) удалены.
 
 export const COMMON_LOON = {
   slug: 'common-loon',
@@ -228,9 +224,9 @@ export const COMMON_LOON = {
   ],
 
   gallery: [
-    { src: '/wildlife/Common Loon/loon-chick.jpg', credit: 'ImagePerson · CC BY 4.0 · Eastern Ontario' },
-    { src: '/wildlife/Common Loon/loon-bowron.jpg', credit: 'Trougnouf · CC BY 4.0 · Bowron Lake PP, BC' },
-    { src: '/wildlife/Common Loon/loon-ontario.jpg', credit: 'ImagePerson · CC BY 4.0 · Eastern Ontario' },
+    '/wildlife/Common Loon/loon-gallery-1.jpg',
+    '/wildlife/Common Loon/loon-gallery-2.jpg',
+    '/wildlife/Common Loon/loon-gallery-3.jpg',
   ],
 };
 

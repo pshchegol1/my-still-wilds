@@ -118,6 +118,7 @@ export const EDMONTON_VANCOUVER = {
     {
       name: 'Edmonton',
       km: 0,
+      image: '/route-stops/edmonton.jpg',
       icon: '🏙️',
       text: 'Starting point. West on Highway 16, the Yellowhead — farmland first, then forestry country.',
     },
@@ -130,12 +131,14 @@ export const EDMONTON_VANCOUVER = {
     {
       name: 'Jasper',
       km: 365,
+      image: '/route-stops/jasper.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Jasper from Eagle Ridge Quad Chair at Marmot Basin.JPG (https://commons.wikimedia.org/wiki/File:Jasper_from_Eagle_Ridge_Quad_Chair_at_Marmot_Basin.JPG)
       icon: '🏔️',
       text: 'Into Jasper National Park (Parks Canada pass required). The townsite is rebuilding after the 2024 wildfire.',
     },
     {
       name: 'Mount Robson',
       km: 452,
+      image: '/route-stops/mount-robson.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Snow covered mountains in Mount Robson (Unsplash).jpg (https://commons.wikimedia.org/wiki/File:Snow_covered_mountains_in_Mount_Robson_(Unsplash).jpg)
       icon: '⛰️',
       text: 'Over Yellowhead Pass into BC — set your watch back an hour. Stop at the visitor centre for the view of Mount Robson, 3,954 m — the highest peak in the Canadian Rockies.',
     },

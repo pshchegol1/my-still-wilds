@@ -30,17 +30,18 @@
 //   странице общий совет держаться тропы и края обрыва.
 //
 // МЕДИА:
-// - puffin-hero.mp4 — "Atlantic puffins (Fratercula arctica) in Iceland",
-//   buffy goodman, CC BY 3.0 — Látrabjarg, Исландия (не Канада);
-//   фрагмент 12-30 с. Канадских видео на Commons нет.
+// - 11939618 1920 1080 25Fps.mp4 — видео пользователя (1920×1080, 25 к/с,
+//   10,3 МБ); автор, место и вид не проверены, подписи нет. Старый
+//   puffin-hero.mp4 (buffy goodman, Исландия) на диске остался, но не
+//   используется.
 // - puffin-hero.jpg — Ryan Hodnett, CC BY-SA 4.0 — Elliston, NL, 2019.
-// - Галерея (все Канада):
-//   * puffin-burrow.jpg — lwolfartist, CC BY 2.0 — тупик у норы, тур в
-//     Witless Bay, NL, 2022 (снято с лодки);
-//   * puffin-colony.jpg — lwolfartist, CC BY 2.0 — склон колонии, Witless
-//     Bay, NL;
-//   * puffin-elliston.jpg — Ryan Hodnett, CC BY-SA 4.0 — группа, один с
-//     травой для гнезда, Elliston, NL.
+// - Галерея: три фото пользователя (puffin-gallery-1..3.jpg), подписей нет
+//   (автор, место и лицензия неизвестны). Фото 1 (на мокрой траве, мягкий
+//   зелёный фон) и фото 3 (на тёмной вулканической породе) больше похожи на
+//   Исландию или Фарерские острова, чем на Ньюфаундленд; фото 2 (светлая
+//   трава, как на островах Ньюфаундленда) возможно канадское. Старые
+//   puffin-burrow.jpg, puffin-colony.jpg (lwolfartist) и puffin-elliston.jpg
+//   (Ryan Hodnett) удалены.
 
 export const ATLANTIC_PUFFIN = {
   slug: 'atlantic-puffin',
@@ -49,9 +50,8 @@ export const ATLANTIC_PUFFIN = {
   tag: 'Safe To Observe — Respect The Colony',
   level: 'safe',
   image: '/wildlife/Atlantic Puffin/puffin-hero.jpg',
-  heroVideo: '/wildlife/Atlantic Puffin/puffin-hero.mp4',
+  heroVideo: '/wildlife/Atlantic Puffin/11939618 1920 1080 25Fps.mp4',
   heroCredit: 'Photo: Ryan Hodnett / Wikimedia Commons · CC BY-SA 4.0 · Elliston, Newfoundland',
-  heroVideoCredit: 'Video: buffy goodman / Wikimedia Commons · CC BY 3.0 · Iceland',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The official bird of Newfoundland and Labrador. Each summer, puffins return to grassy island slopes to dig burrows, raise a single chick, and fly in with beaks full of capelin. About 60% of North America's puffins nest on just four islands in Witless Bay.",
@@ -224,9 +224,9 @@ export const ATLANTIC_PUFFIN = {
   ],
 
   gallery: [
-    { src: '/wildlife/Atlantic Puffin/puffin-burrow.jpg', credit: 'lwolfartist · CC BY 2.0 · Witless Bay, NL' },
-    { src: '/wildlife/Atlantic Puffin/puffin-colony.jpg', credit: 'lwolfartist · CC BY 2.0 · Witless Bay, NL' },
-    { src: '/wildlife/Atlantic Puffin/puffin-elliston.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Elliston, NL' },
+    '/wildlife/Atlantic Puffin/puffin-gallery-1.jpg',
+    '/wildlife/Atlantic Puffin/puffin-gallery-2.jpg',
+    '/wildlife/Atlantic Puffin/puffin-gallery-3.jpg',
   ],
 };
 

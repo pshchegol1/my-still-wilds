@@ -26,17 +26,15 @@
 //   пределами 6-метровой струи).
 //
 // МЕДИА:
-// - skunk-hero.mp4 — "Female skunk with young", Dennis.insect.filmer,
-//   Wikimedia Commons, CC BY-SA 4.0 — самка с детёнышами на газоне,
-//   Franklin County, Огайо (США); первые 22 с, 720p.
-// - Видео из Parc Omega (Квебек) и зоопарков не взяла — животные в неволе.
+// - 16521786 1920 1080 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый
+//   skunk-hero.mp4 (Dennis.insect.filmer) на диске остался, но не
+//   используется.
 // - skunk-hero.jpg — Ryan Hodnett, CC BY-SA 4.0, Guelph, Онтарио.
-// - Галерея:
-//   * skunk-warning.jpg — Tom Koerner / USFWS, public domain, хвост поднят
-//     — предупреждение, Seedskadee NWR (Вайоминг);
-//   * skunk-juvenile.jpg — Ryan Hodnett, CC BY-SA 4.0, молодой скунс,
-//     Guelph, Онтарио;
-//   * skunk-grass.jpg — Tom Koerner / USFWS, public domain, Seedskadee NWR.
+// - Галерея: одно фото skunk-gallery-1.jpg от пользователя (по просьбе
+//   пользователя оставлено только оно); автор, лицензия и место не
+//   проверены, подписи нет. Старые skunk-warning, skunk-juvenile и
+//   skunk-grass удалены.
 
 export const STRIPED_SKUNK = {
   slug: 'striped-skunk',
@@ -45,9 +43,8 @@ export const STRIPED_SKUNK = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Striped Skunk/skunk-hero.jpg',
-  heroVideo: '/wildlife/Striped Skunk/skunk-hero.mp4',
+  heroVideo: '/wildlife/Striped Skunk/16521786 1920 1080 30Fps.mp4',
   heroCredit: 'Photo: Ryan Hodnett / Wikimedia Commons · CC BY-SA 4.0 · Guelph, Ontario',
-  heroVideoCredit: 'Video: Dennis.insect.filmer / Wikimedia Commons · CC BY-SA 4.0',
   description:
     "A cat-sized neighbour with the most famous defence in the forest. Striped skunks are gentle and would much rather walk away — but push one too far and it can hit you from 6 metres. They are also a major carrier of rabies, so look, don't touch.",
 
@@ -220,9 +217,7 @@ export const STRIPED_SKUNK = {
   ],
 
   gallery: [
-    { src: '/wildlife/Striped Skunk/skunk-warning.jpg', credit: 'Tom Koerner / USFWS · Public domain · Tail-up warning' },
-    { src: '/wildlife/Striped Skunk/skunk-juvenile.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Guelph, Ontario' },
-    { src: '/wildlife/Striped Skunk/skunk-grass.jpg', credit: 'Tom Koerner / USFWS · Public domain · Wyoming' },
+    '/wildlife/Striped Skunk/skunk-gallery-1.jpg',
   ],
 };
 

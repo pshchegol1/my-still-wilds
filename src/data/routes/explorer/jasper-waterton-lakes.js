@@ -43,12 +43,14 @@ export const JASPER_WATERTON_LAKES_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Shell', brand: 'Shell', town: 'Jasper', km: 0, coords: [-118.08198, 52.87382] },
-    { name: 'Centex', brand: 'Centex', town: 'Lake Louise', km: 152, coords: [-116.74604, 51.97346] },
-    { name: 'GB Fuels', brand: 'GB Fuels', town: 'Calgary', km: 328, coords: [-115.16277, 51.05958] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 398, coords: [-114.239, 51.10748] },
+    { name: 'Centex', brand: 'Centex', town: 'Saskatchewan River Crossing', km: 152, coords: [-116.74604, 51.97346] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Lake Louise', km: 232, coords: [-116.1761, 51.42486] },
+    { name: 'Shell', brand: 'Shell', town: 'Lake Louise', km: 232, coords: [-116.17737, 51.42638] },
+    { name: 'GB Fuels', brand: 'GB Fuels', town: 'Exshaw', km: 328, coords: [-115.16277, 51.05958] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'west of Calgary', km: 398, coords: [-114.239, 51.10748] },
     { name: 'BVD Petroleum', brand: 'BVD Petroleum', town: 'Calgary', km: 422, coords: [-113.99992, 51.008] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 585, coords: [-113.41388, 49.72211] },
-    { name: 'Independent', brand: 'Independent', town: 'Waterton Lakes', km: 691, coords: [-113.90768, 49.05267] },
+    { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 691, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -107,12 +109,18 @@ export const JASPER_WATERTON_LAKES_EXPLORER = {
   hotels: [
     { name: 'Astoria Hotel', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.0796, 52.87869] },
     { name: 'Japanese Adult Learning Centre', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.0791, 52.88427] },
+    { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 232, coords: [-116.18104, 51.42658] },
+    { name: 'Charleston Residence', type: 'Hotel', town: 'Lake Louise', km: 233, coords: [-116.17483, 51.42352] },
+    { name: 'Calgary Marriott Downtown Hotel', type: 'Hotel', town: 'Calgary', km: 414, coords: [-114.06261, 51.04498] },
+    { name: 'Hotel Arts', type: 'Hotel', town: 'Calgary', km: 414, coords: [-114.06489, 51.04129] },
+    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Park', km: 691, coords: [-113.91132, 49.05526] },
+    { name: 'Northland Lodge', type: 'Hotel', town: 'Waterton Park', km: 692, coords: [-113.91642, 49.0501] },
   ],
 
   eats: [
     { name: 'Coco\'s Café', type: 'Café', town: 'Jasper', km: 0, coords: [-118.08207, 52.87537] },
     { name: 'Lou Lou\'s', type: 'Italian', town: 'Jasper', km: 0, coords: [-118.0805, 52.87849] },
-    { name: 'Smitty\'s', type: 'Pancake', town: 'Calgary', km: 353, coords: [-114.84498, 51.14625] },
+    { name: 'Smitty\'s', type: 'Pancake', town: 'Mînî Thnî', km: 353, coords: [-114.84498, 51.14625] },
     { name: 'Kitamba Java', type: 'Café', town: 'Calgary', km: 416, coords: [-114.02852, 51.04556] },
   ],
 };

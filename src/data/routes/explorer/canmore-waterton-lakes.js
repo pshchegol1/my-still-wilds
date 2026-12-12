@@ -41,13 +41,13 @@ export const CANMORE_WATERTON_LAKES_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Esso Express', brand: 'Esso Express', town: 'Canmore', km: 0, coords: [-115.36242, 51.10284] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 72, coords: [-114.47448, 51.08738] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Hwy 1 & Hwy 22', km: 72, coords: [-114.47448, 51.08738] },
     { name: 'Tempo', brand: 'Tempo', town: 'Calgary', km: 98, coords: [-114.14285, 51.04601] },
     { name: '7-Eleven', brand: '7-Eleven', town: 'Calgary', km: 122, coords: [-114.01678, 50.93244] },
     { name: 'Johnson\'s Petroleum', brand: 'Johnson\'s Petroleum', town: 'Fort Macleod', km: 253, coords: [-113.50786, 49.87302] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 275, coords: [-113.41388, 49.72211] },
-    { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Fort Macleod', km: 326, coords: [-113.93147, 49.48533] },
-    { name: 'Independent', brand: 'Independent', town: 'Waterton Lakes', km: 381, coords: [-113.90768, 49.05267] },
+    { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Pincher Creek', km: 326, coords: [-113.93147, 49.48533] },
+    { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 381, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -107,19 +107,19 @@ export const CANMORE_WATERTON_LAKES_EXPLORER = {
     { name: 'Quality Resort Chateau Canmore', type: 'Hotel', town: 'Canmore', km: 0, coords: [-115.36075, 51.09962] },
     { name: 'Four Points by Sheraton Calgary West', type: 'Hotel', town: 'Calgary', km: 91, coords: [-114.20597, 51.08353] },
     { name: 'Sandman Hotel & Suites Calgary West', type: 'Hotel', town: 'Calgary', km: 91, coords: [-114.20887, 51.08528] },
-    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Lakes', km: 380, coords: [-113.90407, 49.05841] },
-    { name: 'Northland Lodge', type: 'Hotel', town: 'Waterton Lakes', km: 381, coords: [-113.91642, 49.0501] },
+    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Park', km: 380, coords: [-113.90407, 49.05841] },
+    { name: 'Northland Lodge', type: 'Hotel', town: 'Waterton Park', km: 381, coords: [-113.91642, 49.0501] },
   ],
 
   eats: [
     { name: 'Bakery Cafe', type: 'Café', town: 'Canmore', km: 0, coords: [-115.36103, 51.08957] },
     { name: 'Murrieta\'s Bar & Grill', type: 'Restaurant', town: 'Canmore', km: 0, coords: [-115.36064, 51.08911] },
-    { name: 'Great Canadian Pizza/ Butter Chicken Hut', type: 'Pizza', town: 'Calgary', km: 89, coords: [-114.24028, 51.10744] },
-    { name: 'Tim Hortons', type: 'Café', town: 'Calgary', km: 89, coords: [-114.2401, 51.10743] },
+    { name: 'Great Canadian Pizza/ Butter Chicken Hut', type: 'Pizza', town: 'west of Calgary', km: 89, coords: [-114.24028, 51.10744] },
+    { name: 'Tim Hortons', type: 'Café', town: 'west of Calgary', km: 89, coords: [-114.2401, 51.10743] },
     { name: 'Macleods Restrant and Lounge', type: 'Restaurant', town: 'Fort Macleod', km: 276, coords: [-113.40616, 49.72494] },
     { name: 'Macleod Pizza', type: 'Pizza', town: 'Fort Macleod', km: 276, coords: [-113.39887, 49.72526] },
-    { name: 'Zum\'s Eatery', type: 'Restaurant', town: 'Waterton Lakes', km: 381, coords: [-113.90718, 49.05105] },
-    { name: 'The Taco Bar', type: 'Restaurant', town: 'Waterton Lakes', km: 381, coords: [-113.90882, 49.05121] },
+    { name: 'Zum\'s Eatery', type: 'Restaurant', town: 'Waterton Park', km: 381, coords: [-113.90718, 49.05105] },
+    { name: 'The Taco Bar', type: 'Restaurant', town: 'Waterton Park', km: 381, coords: [-113.90882, 49.05121] },
   ],
 };
 

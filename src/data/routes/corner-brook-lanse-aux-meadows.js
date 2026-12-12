@@ -86,12 +86,14 @@ export const CORNER_BROOK_LANSE_AUX_MEADOWS = {
     {
       name: 'Corner Brook',
       km: 0,
+      image: '/route-stops/corner-brook.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Corner-Brook.jpg (https://commons.wikimedia.org/wiki/File:Corner-Brook.jpg)
       icon: '🏙️',
       text: 'Starting point on the west coast. Stock up properly — the choices get narrower from here north.',
     },
     {
       name: 'Deer Lake',
       km: 53,
+      image: '/route-stops/deer-lake.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Dlsunset001.jpg (https://commons.wikimedia.org/wiki/File:Dlsunset001.jpg)
       icon: '⛽',
       text: 'Where the Viking Trail leaves the Trans-Canada. Last fully reliable fuel and groceries before the peninsula.',
     },

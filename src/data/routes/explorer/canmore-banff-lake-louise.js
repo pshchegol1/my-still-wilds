@@ -53,7 +53,7 @@ export const CANMORE_BANFF_LAKE_LOUISE_EXPLORER = {
   },
 
   weather: {
-    intro: 'Mountain weather, mountain rules. Winter tires are a legal requirement on these highways from October through April, and conditions on the pass can differ completely from the city you left.',
+    intro: 'Mountain weather, mountain rules. Winter tires are strongly recommended on these highways in winter, and conditions on the pass can differ completely from the city you left.',
     months: [
       { m: 'Jan', level: 'caution' }, { m: 'Feb', level: 'caution' }, { m: 'Mar', level: 'caution' },
       { m: 'Apr', level: 'fair' }, { m: 'May', level: 'good' }, { m: 'Jun', level: 'good' },
@@ -85,7 +85,7 @@ export const CANMORE_BANFF_LAKE_LOUISE_EXPLORER = {
         items: [
           'Winter storms and avalanche-control closures on the mountain highways',
           'Freezing rain on the Trans-Canada through the Bow Valley',
-          'Any mountain drive without winter tires between October and April',
+          'Any mountain drive in winter without good tires',
         ],
       },
     ],

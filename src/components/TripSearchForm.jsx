@@ -1,44 +1,27 @@
 import { useState } from 'react';
-import { ArrowRight, ChevronDown, Flag, Mountain, Search } from 'lucide-react';
+import { ArrowRight, Flag, Mountain, Search } from 'lucide-react';
+import Combobox from './Combobox';
 import { navigate } from '../router';
 import './RouteExplorer.css';
 import { TRIP_PROVINCES, TRIP_CITIES, ROUTE_SELECTION, findTripRoute, listTripRoutes } from '../data/routes/tripSearch';
 
 const READY_ROUTES = listTripRoutes();
 
-// Города сгруппированы по своей провинции для <optgroup> — независимо
+// Города сгруппированы по своей провинции для заголовков в списке — независимо
 // от того, какая провинция выбрана как "куда" (парк).
 const CITIES_BY_PROVINCE = TRIP_CITIES.reduce((acc, city) => {
   (acc[city.provinceId] ??= []).push(city);
   return acc;
 }, {});
 
+const CITY_OPTIONS = TRIP_PROVINCES.flatMap((p) =>
+  (CITIES_BY_PROVINCE[p.id] ?? []).map((c) => ({ value: c.id, label: c.name, group: p.name })),
+);
+
 // Форма "Plan Your Drive": провинция → город (откуда) → парк (куда).
 // Если для комбинации есть готовая страница — ведёт на неё; если это
 // текущая страница — прокручивает к карте (#trail-map). Для остальных
 // комбинаций показывает честное "Coming soon".
-
-function Field({ icon: Icon, label, value, onChange, children, disabled }) {
-  return (
-    <label className={`group relative flex min-w-0 flex-1 flex-col gap-1.5 ${disabled ? 'opacity-50' : ''}`}>
-      <span className="type-tag flex items-center gap-1.5 text-[12px] tracking-[0.14em] text-gray-500">
-        <Icon className="h-3.5 w-3.5" />
-        {label}
-      </span>
-      <span className="relative">
-        <select
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-          disabled={disabled}
-          className="trip-select w-full cursor-pointer appearance-none rounded-xl border border-white/12 bg-[#0b1526]/80 py-3 pl-4 pr-10 text-sm text-white outline-none transition-colors hover:border-white/30 focus:border-sw-blue disabled:cursor-not-allowed"
-        >
-          {children}
-        </select>
-        <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" />
-      </span>
-    </label>
-  );
-}
 
 // Значение поля "Destination" — "провинция|место": все места всех
 // провинций в одном списке (сгруппированы), поэтому межпровинциальные
@@ -65,6 +48,19 @@ export default function TripSearchForm({ currentSlug, provinceId, onSelect, titl
 
   const [province, park] = dest.split('|');
   const activePark = TRIP_PROVINCES.find((p) => p.id === province)?.parks.find((p) => p.id === park);
+
+  // Места назначения всех провинций; ✓ — готовый маршрут из выбранного города.
+  const destOptions = TRIP_PROVINCES.flatMap((p) =>
+    p.parks.map((place) => {
+      const ready = findTripRoute({ province: p.id, city, park: place.id });
+      return {
+        value: destKey(p.id, place.id),
+        label: place.name,
+        group: p.name,
+        mark: ready ? '✓' : place.access === 'fly-in' ? '(fly-in)' : '',
+      };
+    }),
+  );
 
   // Город меняется независимо от места назначения: выбранное место
   // остаётся, а галочки в списке показывают, куда из этого города уже
@@ -98,39 +94,22 @@ export default function TripSearchForm({ currentSlug, provinceId, onSelect, titl
   };
 
   return (
-    <form onSubmit={submit} className="glass glass--ice glass--sm rounded-2xl p-5 md:p-6">
+    <form onSubmit={submit} className="glass glass--ice glass--sm relative z-20 rounded-2xl p-5 md:p-6">
       <div className="mb-4 flex items-center gap-2">
         <Search className="h-4 w-4 text-sw-blue" />
         <p className="type-stat text-sm tracking-wide text-white">{title}</p>
       </div>
 
       <div className="flex flex-col gap-4 md:flex-row md:items-end">
-        <Field icon={Flag} label="From City" value={city} onChange={changeCity}>
-          {TRIP_PROVINCES.map((p) => {
-            const cities = CITIES_BY_PROVINCE[p.id];
-            if (!cities?.length) return null;
-            return (
-              <optgroup key={p.id} label={p.name}>
-                {cities.map((c) => (
-                  <option key={c.id} value={c.id}>{c.name}</option>
-                ))}
-              </optgroup>
-            );
-          })}
-        </Field>
-        <Field icon={Mountain} label="Destination" value={dest} onChange={(v) => { setDest(v); setMissing(false); }}>
-          {TRIP_PROVINCES.map((p) => (
-            <optgroup key={p.id} label={p.name}>
-              {p.parks.map((place) => {
-                const ready = findTripRoute({ province: p.id, city, park: place.id });
-                const suffix = ready ? '  ✓' : place.access === 'fly-in' ? '  (fly-in)' : '';
-                return (
-                  <option key={place.id} value={destKey(p.id, place.id)}>{place.name + suffix}</option>
-                );
-              })}
-            </optgroup>
-          ))}
-        </Field>
+        <Combobox icon={Flag} label="From City" value={city} onChange={changeCity} options={CITY_OPTIONS} placeholder="Type a city…" />
+        <Combobox
+          icon={Mountain}
+          label="Destination"
+          value={dest}
+          onChange={(v) => { setDest(v); setMissing(false); }}
+          options={destOptions}
+          placeholder="Type a park or place…"
+        />
 
         <button
           type="submit"

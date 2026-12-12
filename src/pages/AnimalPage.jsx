@@ -1,9 +1,11 @@
 import SiteFooter from '../components/SiteFooter';
 import PawTrail from '../components/PawTrail';
+import Atmosphere from '../components/Atmosphere';
 import { neverFeedIconSrc } from '../data/neverFeedIcons';
 import TwinkleStars from '../components/TwinkleStars';
 import SectionTag from '../components/SectionTag';
 import SiteNav from '../components/SiteNav';
+import AnimalFaq from '../components/AnimalFaq';
 import { useState } from 'react';
 import {
   AlertTriangle,
@@ -36,7 +38,7 @@ import {
   Wind,
   XCircle,
 } from 'lucide-react';
-import { navigate, getBackPath } from '../router';
+import { navigate, getBackPath, getBackRestore } from '../router';
 import { PROVINCES_DATA } from '../data/mockData';
 import { getAnimalDetail } from '../data/animals/index.js';
 import CommunitySection from '../community/CommunitySection';
@@ -226,7 +228,7 @@ export default function AnimalPage({ animal }) {
 
   return (
     <div
-      className={`animal-page min-h-screen bg-sw-bg text-sw-text selection:bg-white/20 selection:text-white${animal.pawTrail ? ' isolate' : ''}`}
+      className={`animal-page min-h-screen bg-sw-bg text-sw-text selection:bg-white/20 selection:text-white${animal.pawTrail || animal.atmosphereShape ? ' isolate' : ''}`}
       style={{ '--accent': risk.text }}
     >
       {/* Мерцающие звёзды на всю страницу (опционально) — видео/фото в
@@ -234,6 +236,13 @@ export default function AnimalPage({ animal }) {
           где раньше был просто сплошной тёмный фон. Первый child в DOM,
           без z-index — значит рисуется под всем, что идёт дальше. */}
       {/* Следы лап (опционально, animal.pawTrail): слой под содержимым, корень изолирован */}
+      {/* Силуэт на всю страницу (опционально, animal.atmosphereShape): как у провинций —
+          крупная фигура поднимается из-за нижнего края и едет при прокрутке. */}
+      {animal.atmosphereShape && (
+        <div className="animal-atmosphere">
+          <Atmosphere variant="province" shape={animal.atmosphereShape} forceTheme={animal.atmosphereTheme} liftFrom={0.35} />
+        </div>
+      )}
       {animal.pawTrail && <PawTrail rgb={animal.pawTrailRgb} prints={animal.pawTrailPrints} peak={animal.pawTrailPeak} />}
 
       {animal.starryBackground && (
@@ -245,7 +254,7 @@ export default function AnimalPage({ animal }) {
       {/* ================================================= */}
       {/* ГЕРОЙ — полноэкранное видео                       */}
       {/* ================================================= */}
-      <SiteNav backLabel={backLabelFor(backPath)} onBack={() => navigate(backPath)} />
+      <SiteNav backLabel={backLabelFor(backPath)} onBack={() => navigate(backPath, { restore: getBackRestore() })} />
 
       <header className="relative h-[520px] w-full overflow-hidden md:h-[700px]">
         <BackgroundVideo
@@ -937,6 +946,9 @@ export default function AnimalPage({ animal }) {
         </section>
 
         <hr className="border-white/10" />
+        <AnimalFaq animal={animal} accent={factsAccent.text} />
+
+        <hr className="border-white/10" />
         <CommunitySection
           kind="sighting"
           pageType="animal"
@@ -950,16 +962,19 @@ export default function AnimalPage({ animal }) {
         {/* ================================================= */}
         {/* ГАЛЕРЕЯ                                           */}
         {/* ================================================= */}
-        <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <section className={`grid grid-cols-1 gap-4 ${animal.gallery.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
           {animal.gallery.map((item, idx) => {
             // Элемент галереи — либо просто путь к файлу (как у остальных
             // животных), либо {src, credit}, когда лицензия фото требует
             // указания автора (CC BY / CC BY-SA).
             const src = typeof item === 'string' ? item : item.src;
             const credit = typeof item === 'string' ? null : item.credit;
+            // Одно фото на всю ширину и повыше, а не узкая полоска в первой колонке.
+            const single = animal.gallery.length === 1;
+            const pair = animal.gallery.length === 2;
             return (
-              <div key={`${src}-${idx}`} className="relative overflow-hidden rounded-2xl">
-                <img src={src} alt={`${animal.name} ${idx + 1}`} className="h-48 w-full object-cover" loading="lazy" />
+              <div key={`${src}-${idx}`} className={`relative overflow-hidden rounded-2xl${single ? ' sm:col-span-3' : ''}`}>
+                <img src={src} alt={`${animal.name} ${idx + 1}`} className={`w-full object-cover ${single ? 'h-64 sm:h-[420px]' : pair ? 'h-56 sm:h-72' : 'h-48'}`} loading="lazy" />
                 {credit && (
                   <p className="absolute bottom-2 right-2 max-w-[90%] rounded bg-sw-bg/55 px-2 py-0.5 text-right text-[12px] leading-snug text-white/70 backdrop-blur-sm">
                     {credit}

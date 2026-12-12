@@ -85,12 +85,14 @@ export const TORONTO_GEORGIAN_BAY = {
     {
       name: 'Toronto',
       km: 0,
+      image: '/route-stops/toronto-cn-tower.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:CN Tower, Toronto, Canada (Unsplash DJ kOgH5u0o).jpg (https://commons.wikimedia.org/wiki/File:CN_Tower,_Toronto,_Canada_(Unsplash_DJ_kOgH5u0o).jpg)
       icon: '🏙️',
       text: 'Starting point. Hwy 400 north — the first forty minutes are the slowest part of the drive.',
     },
     {
       name: 'Barrie',
       km: 95,
+      image: '/route-stops/barrie.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:BARRIE.jpg (https://commons.wikimedia.org/wiki/File:BARRIE.jpg)
       icon: '⛽',
       text: 'On Lake Simcoe, the halfway mark and the last big-city services. A reasonable place to stop before the landscape changes.',
     },

@@ -9,11 +9,14 @@ import { CANMORE_ELK_ISLAND_EXPLORER } from '../explorer/canmore-elk-island.js';
 import { LETHBRIDGE_ELK_ISLAND_EXPLORER } from '../explorer/lethbridge-elk-island.js';
 import { RED_DEER_ELK_ISLAND_EXPLORER } from '../explorer/red-deer-elk-island.js';
 
+import { ROUTE_NOTES } from './ab-notes.js';
+
 const BASE = 'edmonton-elk-island';
 
 export const CALGARY_ELK_ISLAND = {
   slug: 'calgary-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['calgary-elk-island'],
   name: 'Calgary to Elk Island',
   explorer: CALGARY_ELK_ISLAND_EXPLORER,
   description:
@@ -33,9 +36,9 @@ export const CALGARY_ELK_ISLAND = {
     { icon: 'winter', label: 'Winter Driving', value: 'Prairie ground blizzards close the QEII a few times each winter. The park itself stays open and is good in snow' },
   ],
   stops: [
-    { name: 'Calgary', km: 0, icon: '🌆', text: 'Starting point. North on the QEII — four hours of prairie rather than one hour of mountains.' },
-    { name: 'Red Deer', km: 147, icon: '⛽', text: 'The halfway city. Full services and the obvious break.' },
-    { name: 'Edmonton', km: 301, icon: '🏙️', text: 'Through the city and east on Hwy 16. The park gate is forty minutes further.' },
+    { name: 'Calgary', km: 0, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Starting point. North on the QEII — four hours of prairie rather than one hour of mountains.' },
+    { name: 'Red Deer', km: 147, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city. Full services and the obvious break.' },
+    { name: 'Edmonton', km: 301, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Through the city and east on Hwy 16. The park gate is forty minutes further.' },
     { name: 'Elk Island National Park', km: 354, image: '/ab/parks/Elk Island National Park.png', text: 'Fenced aspen parkland with bison on both sides of the road, and the darkest sky within an hour of a million people.' },
   ],
 };
@@ -43,6 +46,7 @@ export const CALGARY_ELK_ISLAND = {
 export const BANFF_ELK_ISLAND = {
   slug: 'banff-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['banff-elk-island'],
   name: 'Banff to Elk Island',
   explorer: BANFF_ELK_ISLAND_EXPLORER,
   description:
@@ -62,9 +66,9 @@ export const BANFF_ELK_ISLAND = {
     { icon: 'winter', label: 'Winter Driving', value: 'Mountain conditions for the first hour, then prairie ground blizzards — two different hazards on one drive' },
   ],
   stops: [
-    { name: 'Banff', km: 0, icon: '🏔️', text: 'Starting point in the mountains. East on the Trans-Canada and out of the Rockies.' },
-    { name: 'Calgary', km: 129, icon: '🌆', text: 'Where the route turns north onto the QEII.' },
-    { name: 'Red Deer', km: 276, icon: '⛽', text: 'The halfway city of the prairie section.' },
+    { name: 'Banff', km: 0, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'Starting point in the mountains. East on the Trans-Canada and out of the Rockies.' },
+    { name: 'Calgary', km: 129, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Where the route turns north onto the QEII.' },
+    { name: 'Red Deer', km: 276, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city of the prairie section.' },
     { name: 'Elk Island National Park', km: 479, image: '/ab/parks/Elk Island National Park.png', text: 'The source herd for Banff’s own bison, in a fenced patch of aspen parkland east of Edmonton.' },
   ],
 };
@@ -72,6 +76,7 @@ export const BANFF_ELK_ISLAND = {
 export const JASPER_ELK_ISLAND = {
   slug: 'jasper-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['jasper-elk-island'],
   name: 'Jasper to Elk Island',
   explorer: JASPER_ELK_ISLAND_EXPLORER,
   description:
@@ -94,7 +99,7 @@ export const JASPER_ELK_ISLAND = {
     { name: 'Jasper', km: 0, icon: '🏔️', text: 'Starting point. East on the Yellowhead — the same road the whole way.' },
     { name: 'Hinton', km: 77, icon: '⛽', text: 'Just outside the park, with fuel at normal prices for the first time.' },
     { name: 'Edson', km: 165, icon: '🌲', text: 'Forestry and rail country, and the natural midpoint of the drive.' },
-    { name: 'Edmonton', km: 366, icon: '🏙️', text: 'Through the city and east. The park is another forty minutes on the same highway.' },
+    { name: 'Edmonton', km: 366, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Through the city and east. The park is another forty minutes on the same highway.' },
     { name: 'Elk Island National Park', km: 420, image: '/ab/parks/Elk Island National Park.png', text: 'Aspen parkland, bison on the road, and one of the highest densities of hoofed animals in Canada.' },
   ],
 };
@@ -102,6 +107,7 @@ export const JASPER_ELK_ISLAND = {
 export const CANMORE_ELK_ISLAND = {
   slug: 'canmore-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['canmore-elk-island'],
   name: 'Canmore to Elk Island',
   explorer: CANMORE_ELK_ISLAND_EXPLORER,
   description:
@@ -122,8 +128,8 @@ export const CANMORE_ELK_ISLAND = {
   ],
   stops: [
     { name: 'Canmore', km: 0, icon: '🏘️', text: 'Starting point at the edge of the Rockies. East on the Trans-Canada.' },
-    { name: 'Calgary', km: 104, icon: '🌆', text: 'Where the route turns north. The mountains disappear from the mirror within half an hour.' },
-    { name: 'Red Deer', km: 251, icon: '⛽', text: 'The halfway city, and the obvious break on a long day.' },
+    { name: 'Calgary', km: 104, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Where the route turns north. The mountains disappear from the mirror within half an hour.' },
+    { name: 'Red Deer', km: 251, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city, and the obvious break on a long day.' },
     { name: 'Elk Island National Park', km: 455, image: '/ab/parks/Elk Island National Park.png', text: 'Fenced aspen parkland with free-roaming bison and a dark sky preserve, forty minutes from Edmonton.' },
   ],
 };
@@ -131,6 +137,7 @@ export const CANMORE_ELK_ISLAND = {
 export const LETHBRIDGE_ELK_ISLAND = {
   slug: 'lethbridge-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['lethbridge-elk-island'],
   name: 'Lethbridge to Elk Island',
   explorer: LETHBRIDGE_ELK_ISLAND_EXPLORER,
   description:
@@ -151,8 +158,8 @@ export const LETHBRIDGE_ELK_ISLAND = {
   ],
   stops: [
     { name: 'Lethbridge', km: 0, icon: '🌾', text: 'Starting point in the dry south. North toward Calgary and the long run up the province.' },
-    { name: 'Calgary', km: 208, icon: '🌆', text: 'Through the city and onto the QEII north.' },
-    { name: 'Red Deer', km: 355, icon: '⛽', text: 'The halfway city between Alberta’s two big centres, and the natural break.' },
+    { name: 'Calgary', km: 208, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Through the city and onto the QEII north.' },
+    { name: 'Red Deer', km: 355, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city between Alberta’s two big centres, and the natural break.' },
     { name: 'Elk Island National Park', km: 559, image: '/ab/parks/Elk Island National Park.png', text: 'Bison, elk and moose behind a fence, seven hours from the southern prairie.' },
   ],
 };
@@ -160,6 +167,7 @@ export const LETHBRIDGE_ELK_ISLAND = {
 export const RED_DEER_ELK_ISLAND = {
   slug: 'red-deer-elk-island',
   variantOf: BASE,
+  ...ROUTE_NOTES['red-deer-elk-island'],
   name: 'Red Deer to Elk Island',
   explorer: RED_DEER_ELK_ISLAND_EXPLORER,
   description:
@@ -179,8 +187,8 @@ export const RED_DEER_ELK_ISLAND = {
     { icon: 'winter', label: 'Winter Driving', value: 'Ploughed and open all winter. The only real risk is a prairie ground blizzard on the QEII' },
   ],
   stops: [
-    { name: 'Red Deer', km: 0, icon: '🏙️', text: 'Starting point. North on the QEII for an hour and a half.' },
-    { name: 'Edmonton', km: 154, icon: '🏙️', text: 'Through the city and east on Hwy 16. The park gate is forty minutes further.' },
+    { name: 'Red Deer', km: 0, image: '/route-stops/red-deer.jpg', icon: '🏙️', text: 'Starting point. North on the QEII for an hour and a half.' },
+    { name: 'Edmonton', km: 154, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Through the city and east on Hwy 16. The park gate is forty minutes further.' },
     { name: 'Elk Island National Park', km: 207, image: '/ab/parks/Elk Island National Park.png', text: 'Bison on both sides of the parkway, Astotin Lake, and the nearest truly dark sky to central Alberta.' },
   ],
 };

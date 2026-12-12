@@ -44,10 +44,12 @@ export const JASPER_ELK_ISLAND_EXPLORER = {
     items: [
     { name: 'Shell', brand: 'Shell', town: 'Jasper', km: 0, coords: [-118.08198, 52.87382] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Hinton', km: 75, coords: [-117.6146, 53.38807] },
-    { name: 'Shell', brand: 'Shell', town: 'Edmonton', km: 350, coords: [-113.68755, 53.56614] },
+    { name: 'Esso', brand: 'Esso', town: 'Edson', km: 164, coords: [-116.44305, 53.57828] },
+    { name: 'Shell', brand: 'Shell', town: 'Edson', km: 167, coords: [-116.41356, 53.58684] },
+    { name: 'Shell', brand: 'Shell', town: 'St. Albert', km: 350, coords: [-113.68755, 53.56614] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Edmonton', km: 362, coords: [-113.53545, 53.55932] },
     { name: 'Shell', brand: 'Shell', town: 'Edmonton', km: 374, coords: [-113.42061, 53.60128] },
-    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Elk Island NP', km: 401, coords: [-113.00616, 53.57093] },
+    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Sherwood Park', km: 401, coords: [-113.00616, 53.57093] },
     ],
   },
 
@@ -105,7 +107,11 @@ export const JASPER_ELK_ISLAND_EXPLORER = {
     { name: 'Astoria Hotel', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.0796, 52.87869] },
     { name: 'Athabasca Hotel', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.08169, 52.87661] },
     { name: 'Miette Mountain Cabins', type: 'Hotel', town: 'Hinton', km: 43, coords: [-117.92717, 53.20525] },
-    { name: 'Holiday Inn Express', type: 'Hotel', town: 'Edmonton', km: 354, coords: [-113.61653, 53.56216] },
+    { name: 'Holiday Inn', type: 'Hotel', town: 'Hinton', km: 77, coords: [-117.59626, 53.39734] },
+    { name: 'Timberland Hotel', type: 'Hotel', town: 'Hinton', km: 78, coords: [-117.5886, 53.39974] },
+    { name: 'Holiday Inn Express & Suites', type: 'Hotel', town: 'Edson', km: 167, coords: [-116.42029, 53.58493] },
+    { name: 'Guest House Inn & Suites', type: 'Hotel', town: 'Edson', km: 167, coords: [-116.41772, 53.58618] },
+    { name: 'Holiday Inn Express', type: 'Hotel', town: 'St. Albert', km: 354, coords: [-113.61653, 53.56216] },
     { name: 'Residence Inn by Marriott Edmonton West', type: 'Hotel', town: 'Edmonton', km: 354, coords: [-113.61228, 53.55528] },
   ],
 

@@ -81,6 +81,7 @@ export const MONCTON_FUNDY = {
     {
       name: 'Moncton',
       km: 0,
+      image: '/route-stops/moncton.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Common tansy (Tanacetum vulgare) along the Petitcodiac River looking upstream toward downtown Moncton at low tide, Moncton, New Brunswick.jpg (https://commons.wikimedia.org/wiki/File:Common_tansy_(Tanacetum_vulgare)_along_the_Petitcodiac_River_looking_upstream_toward_downtown_Moncton_at_low_tide,_Moncton,_New_Brunswick.jpg)
       icon: '🏙️',
       text: 'Starting point. The Petitcodiac River through town has its own tidal bore — a wave that runs upstream twice a day, worth timing if you are early.',
     },

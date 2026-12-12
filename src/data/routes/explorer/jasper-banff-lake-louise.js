@@ -57,7 +57,7 @@ export const JASPER_BANFF_LAKE_LOUISE_EXPLORER = {
   },
 
   weather: {
-    intro: 'Mountain weather, mountain rules. Winter tires are a legal requirement on these highways from October through April, and conditions on the pass can differ completely from the city you left.',
+    intro: 'Mountain weather, mountain rules. On the Icefields Parkway, winter tires or chains are required from 1 November to 31 March, and conditions can differ completely from the city you left.',
     months: [
       { m: 'Jan', level: 'caution' }, { m: 'Feb', level: 'caution' }, { m: 'Mar', level: 'caution' },
       { m: 'Apr', level: 'fair' }, { m: 'May', level: 'good' }, { m: 'Jun', level: 'good' },
@@ -89,7 +89,7 @@ export const JASPER_BANFF_LAKE_LOUISE_EXPLORER = {
         items: [
           'Winter storms and avalanche-control closures on the mountain highways',
           'Freezing rain on the Trans-Canada through the Bow Valley',
-          'Any mountain drive without winter tires between October and April',
+          'Any parkway drive in winter without winter tires or chains',
         ],
       },
     ],
@@ -102,6 +102,7 @@ export const JASPER_BANFF_LAKE_LOUISE_EXPLORER = {
   hotels: [
     { name: 'Astoria Hotel', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.0796, 52.87869] },
     { name: 'Japanese Adult Learning Centre', type: 'Hotel', town: 'Jasper', km: 0, coords: [-118.0791, 52.88427] },
+    { name: 'The Crossing Resort', type: 'Motel', town: 'Saskatchewan River Crossing', km: 153, coords: [-116.74739, 51.97418] },
     { name: 'Deer Lodge', type: 'Hotel', town: 'Lake Louise', km: 232, coords: [-116.20936, 51.41707] },
     { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 232, coords: [-116.18104, 51.42658] },
     { name: 'Juniper Hotel', type: 'Hotel', town: 'Banff', km: 287, coords: [-115.58835, 51.18741] },

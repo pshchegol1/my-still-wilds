@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
 import ScrollToTop from './components/ScrollToTop.jsx';
 import { preloadAllPageCode, preloadPage, resolvePage } from './pageResolver.js';
+import { applyPageMeta } from './pageMeta.js';
 import { useRoute } from './router.js';
 
 // Длительность затухания старой страницы для браузеров без View
@@ -20,6 +21,22 @@ const supportsViewTransition =
 // "Back to Alberta" на странице маршрута) и такой элемент существует на
 // новой странице — скроллим к нему. Иначе как обычно наверх.
 function scrollToTarget() {
+  // Возврат на страницу списка (кнопка «назад» сайта или браузера): к карточке
+  // животного, с которой ушли, иначе на прежнюю позицию прокрутки.
+  const st = window.history.state;
+  const slug = st?.restoreSlug ?? st?.cardSlug;
+  if (slug) {
+    const card = document.querySelector(`[data-animal-card="${slug}"]`);
+    if (card) {
+      card.scrollIntoView({ block: 'center' });
+      return;
+    }
+  }
+  const savedY = st?.restoreY ?? st?.scrollY;
+  if (typeof savedY === 'number' && savedY > 0) {
+    window.scrollTo(0, savedY);
+    return;
+  }
   const hash = window.location.hash;
   if (hash) {
     const el = document.querySelector(hash);
@@ -115,6 +132,12 @@ export default function Root({ initial }) {
       clearTimeout(timer);
     };
   }, [path, shown.path]);
+
+  // Заголовок вкладки и описание — по показанной странице (не по path: при
+  // переходе path меняется раньше, чем новая страница действительно на экране)
+  useEffect(() => {
+    applyPageMeta(shown.path, shown.page.props);
+  }, [shown]);
 
   // Первая загрузка: страница появляется уже после того, как браузер
   // попытался прокрутить к якорю из адреса, поэтому делаем это сами.

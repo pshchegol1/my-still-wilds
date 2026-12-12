@@ -10,11 +10,14 @@ import { CANMORE_BANFF_LAKE_LOUISE_EXPLORER } from '../explorer/canmore-banff-la
 import { LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER } from '../explorer/lethbridge-banff-lake-louise.js';
 import { RED_DEER_BANFF_LAKE_LOUISE_EXPLORER } from '../explorer/red-deer-banff-lake-louise.js';
 
+import { ROUTE_NOTES } from './ab-notes.js';
+
 const BASE = 'calgary-banff-lake-louise';
 
 export const EDMONTON_BANFF_LAKE_LOUISE = {
   slug: 'edmonton-banff-lake-louise',
   variantOf: BASE,
+  ...ROUTE_NOTES['edmonton-banff-lake-louise'],
   name: 'Edmonton to Banff & Lake Louise',
   explorer: EDMONTON_BANFF_LAKE_LOUISE_EXPLORER,
   description:
@@ -34,17 +37,18 @@ export const EDMONTON_BANFF_LAKE_LOUISE = {
     { icon: 'winter', label: 'Winter Driving', value: 'Two different problems in one drive: prairie ground blizzards north of Calgary, mountain conditions west of it' },
   ],
   stops: [
-    { name: 'Edmonton', km: 0, icon: '🏙️', text: 'Starting point. South on the QEII — the fastest and busiest road in the province.' },
-    { name: 'Red Deer', km: 155, icon: '⛽', text: 'The halfway city between Edmonton and Calgary, and the obvious place to break the prairie stretch.' },
-    { name: 'Calgary', km: 301, icon: '🌆', text: 'Where you turn west and the Rockies finally appear as a wall on the horizon. Last big-city shopping.' },
-    { name: 'Banff', km: 430, icon: '🏔️', text: 'The park townsite — food, beds and the gondola. Most people stop here whether they meant to or not.' },
-    { name: 'Lake Louise', km: 489, image: '/ab/parks/banff.png', text: 'The lake, the Victoria Glacier behind it, and a parking situation that demands an early start.' },
+    { name: 'Edmonton', km: 0, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Starting point. South on the QEII — the fastest and busiest road in the province.' },
+    { name: 'Red Deer', km: 155, image: '/route-stops/red-deer.jpg', icon: '⛽', text: 'The halfway city between Edmonton and Calgary, and the obvious place to break the prairie stretch.' },
+    { name: 'Calgary', km: 301, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Where you turn west and the Rockies finally appear as a wall on the horizon. Last big-city shopping.' },
+    { name: 'Banff', km: 430, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'The park townsite — food, beds and the gondola. Most people stop here whether they meant to or not.' },
+    { name: 'Lake Louise', km: 489, image: '/parks/Banff National Park/Lake Louise.png', text: 'The lake, the Victoria Glacier behind it, and a parking situation that demands an early start.' },
   ],
 };
 
 export const JASPER_BANFF_LAKE_LOUISE = {
   slug: 'jasper-banff-lake-louise',
   variantOf: BASE,
+  ...ROUTE_NOTES['jasper-banff-lake-louise'],
   name: 'Jasper to Banff & Lake Louise',
   explorer: JASPER_BANFF_LAKE_LOUISE_EXPLORER,
   description:
@@ -61,19 +65,20 @@ export const JASPER_BANFF_LAKE_LOUISE = {
     { icon: 'fuel', label: 'Fuel', value: 'Fill up in Jasper. Saskatchewan River Crossing is the only fuel on the parkway and it is seasonal and expensive — treat it as a bonus, not a plan' },
     { icon: 'cell', label: 'Cell Service', value: 'Jasper and Lake Louise only. Nothing worth relying on in between' },
     { icon: 'road', label: 'Road Type', value: 'Hwy 93 (Icefields Parkway) then Hwy 1 · two-lane, paved, no passing lanes for long stretches' },
-    { icon: 'winter', label: 'Winter Driving', value: 'The parkway is open but unserviced in winter, with avalanche closures and no cell signal. Winter tires are a legal requirement here' },
+    { icon: 'winter', label: 'Winter Driving', value: 'The parkway is open but unserviced in winter, with avalanche closures and no cell signal. Winter tires or chains are required on the parkway from 1 November to 31 March' },
   ],
   stops: [
     { name: 'Jasper', km: 0, icon: '🏔️', text: 'Starting point. Fill the tank here — this is the last reliable fuel for 230 km.' },
     { name: 'Saskatchewan River Crossing', km: 153, icon: '⛽', text: 'The only services on the parkway: fuel, a café and a motel, all seasonal. Check it is open before you count on it.' },
-    { name: 'Lake Louise', km: 232, image: '/ab/parks/banff.png', text: 'Where the parkway meets the Trans-Canada and the crowds return abruptly. Parking fills by mid-morning in summer.' },
-    { name: 'Banff', km: 290, icon: '🏙️', text: 'The townsite at the end of the drive — hot springs, the gondola and the first real choice of restaurants since Jasper.' },
+    { name: 'Lake Louise', km: 232, image: '/parks/Banff National Park/Lake Louise.png', text: 'Where the parkway meets the Trans-Canada and the crowds return abruptly. Parking fills by mid-morning in summer.' },
+    { name: 'Banff', km: 290, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏙️', text: 'The townsite at the end of the drive — hot springs, the gondola and the first real choice of restaurants since Jasper.' },
   ],
 };
 
 export const CANMORE_BANFF_LAKE_LOUISE = {
   slug: 'canmore-banff-lake-louise',
   variantOf: BASE,
+  ...ROUTE_NOTES['canmore-banff-lake-louise'],
   name: 'Canmore to Banff & Lake Louise',
   explorer: CANMORE_BANFF_LAKE_LOUISE_EXPLORER,
   description:
@@ -90,18 +95,19 @@ export const CANMORE_BANFF_LAKE_LOUISE = {
     { icon: 'fuel', label: 'Fuel', value: 'Canmore is the cheapest fuel of the three towns and the sensible place to fill up — prices inside the park are higher' },
     { icon: 'cell', label: 'Cell Service', value: 'Good in Canmore and Banff · patchy west toward Lake Louise and gone on the trails' },
     { icon: 'road', label: 'Road Type', value: 'Trans-Canada Hwy 1 · divided and fenced through the park, with the wildlife overpasses' },
-    { icon: 'winter', label: 'Winter Driving', value: 'Short but genuinely mountainous. Winter tires are legally required on this stretch from October to April' },
+    { icon: 'winter', label: 'Winter Driving', value: 'Short but genuinely mountainous. Winter tires are strongly recommended, and the highway can close in heavy snow' },
   ],
   stops: [
     { name: 'Canmore', km: 0, icon: '🏘️', text: 'Starting point, just outside the park gate. You still need a park pass the moment you cross the boundary.' },
-    { name: 'Banff', km: 26, icon: '🏔️', text: 'Twenty minutes up the highway. The townsite, the hot springs and the gondola — and parking that fills early.' },
-    { name: 'Lake Louise', km: 84, image: '/ab/parks/banff.png', text: 'The lake itself. In summer the lot is full by sunrise and the shuttle is the realistic way in.' },
+    { name: 'Banff', km: 26, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'Twenty minutes up the highway. The townsite, the hot springs and the gondola — and parking that fills early.' },
+    { name: 'Lake Louise', km: 84, image: '/parks/Banff National Park/Lake Louise.png', text: 'The lake itself. In summer the lot is full by sunrise and the shuttle is the realistic way in.' },
   ],
 };
 
 export const LETHBRIDGE_BANFF_LAKE_LOUISE = {
   slug: 'lethbridge-banff-lake-louise',
   variantOf: BASE,
+  ...ROUTE_NOTES['lethbridge-banff-lake-louise'],
   name: 'Lethbridge to Banff & Lake Louise',
   explorer: LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER,
   description:
@@ -123,15 +129,16 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE = {
   stops: [
     { name: 'Lethbridge', km: 0, icon: '🌾', text: 'Starting point in the dry south, beside the high-level rail bridge. Head north and west.' },
     { name: 'Fort Macleod', km: 50, icon: '⛽', text: 'The junction town where Hwy 3 meets Hwy 2. Head-Smashed-In Buffalo Jump is a short detour west.' },
-    { name: 'Calgary', km: 218, icon: '🌆', text: 'Where the route turns west onto the Trans-Canada and the mountains come into view.' },
-    { name: 'Banff', km: 347, icon: '🏔️', text: 'The townsite inside the park. Food, beds and the busiest street in the Rockies.' },
-    { name: 'Lake Louise', km: 405, image: '/ab/parks/banff.png', text: 'The end of the drive. Arrive before eight or plan on the shuttle.' },
+    { name: 'Calgary', km: 218, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Where the route turns west onto the Trans-Canada and the mountains come into view.' },
+    { name: 'Banff', km: 347, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'The townsite inside the park. Food, beds and the busiest street in the Rockies.' },
+    { name: 'Lake Louise', km: 405, image: '/parks/Banff National Park/Lake Louise.png', text: 'The end of the drive. Arrive before eight or plan on the shuttle.' },
   ],
 };
 
 export const RED_DEER_BANFF_LAKE_LOUISE = {
   slug: 'red-deer-banff-lake-louise',
   variantOf: BASE,
+  ...ROUTE_NOTES['red-deer-banff-lake-louise'],
   name: 'Red Deer to Banff & Lake Louise',
   explorer: RED_DEER_BANFF_LAKE_LOUISE_EXPLORER,
   description:
@@ -151,9 +158,9 @@ export const RED_DEER_BANFF_LAKE_LOUISE = {
     { icon: 'winter', label: 'Winter Driving', value: 'Prairie blizzards on the QEII and mountain conditions past Canmore — check both forecasts, not one' },
   ],
   stops: [
-    { name: 'Red Deer', km: 0, icon: '🏙️', text: 'Starting point, halfway between Alberta’s two cities. South on the QEII.' },
-    { name: 'Calgary', km: 147, icon: '🌆', text: 'Turn west onto the Trans-Canada. The Rockies show up on the skyline within minutes of leaving the city.' },
-    { name: 'Banff', km: 276, icon: '🏔️', text: 'The park townsite, and the natural lunch stop on a day trip.' },
-    { name: 'Lake Louise', km: 334, image: '/ab/parks/banff.png', text: 'The lake and the Victoria Glacier. Early arrival or shuttle — there is no third option in summer.' },
+    { name: 'Red Deer', km: 0, image: '/route-stops/red-deer.jpg', icon: '🏙️', text: 'Starting point, halfway between Alberta’s two cities. South on the QEII.' },
+    { name: 'Calgary', km: 147, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Turn west onto the Trans-Canada. The Rockies show up on the skyline within minutes of leaving the city.' },
+    { name: 'Banff', km: 276, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'The park townsite, and the natural lunch stop on a day trip.' },
+    { name: 'Lake Louise', km: 334, image: '/parks/Banff National Park/Lake Louise.png', text: 'The lake and the Victoria Glacier. Early arrival or shuttle — there is no third option in summer.' },
   ],
 };

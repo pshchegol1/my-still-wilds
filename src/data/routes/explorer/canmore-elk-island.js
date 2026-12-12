@@ -41,17 +41,17 @@ export const CANMORE_ELK_ISLAND_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Esso Express', brand: 'Esso Express', town: 'Canmore', km: 0, coords: [-115.36242, 51.10284] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 72, coords: [-114.47448, 51.08738] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Hwy 1 & Hwy 22', km: 72, coords: [-114.47448, 51.08738] },
     { name: 'Tempo', brand: 'Tempo', town: 'Calgary', km: 98, coords: [-114.14285, 51.04601] },
-    { name: 'Shell', brand: 'Shell', town: 'Calgary', km: 126, coords: [-113.99002, 51.19994] },
-    { name: 'Esso', brand: 'Esso', town: 'Calgary', km: 150, coords: [-114.00008, 51.41212] },
+    { name: 'Shell', brand: 'Shell', town: 'Balzac', km: 126, coords: [-113.99002, 51.19994] },
+    { name: 'Esso', brand: 'Esso', town: 'Crossfield', km: 150, coords: [-114.00008, 51.41212] },
     { name: 'Esso', brand: 'Esso', town: 'Red Deer', km: 243, coords: [-113.81501, 52.20436] },
     { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Red Deer', km: 255, coords: [-113.83888, 52.29071] },
-    { name: 'Esso', brand: 'Esso', town: 'Red Deer', km: 278, coords: [-113.77253, 52.46433] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Red Deer', km: 329, coords: [-113.64198, 52.89824] },
-    { name: 'UFA Cardlock', brand: 'UFA Cardlock', town: 'Elk Island NP', km: 373, coords: [-113.54055, 53.28121] },
-    { name: 'Husky', brand: 'Husky', town: 'Elk Island NP', km: 400, coords: [-113.37488, 53.45447] },
-    { name: 'Esso', brand: 'Esso', town: 'Elk Island NP', km: 425, coords: [-113.17386, 53.56911] },
+    { name: 'Esso', brand: 'Esso', town: 'Lacombe', km: 278, coords: [-113.77253, 52.46433] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Wetaskiwin', km: 329, coords: [-113.64198, 52.89824] },
+    { name: 'UFA Cardlock', brand: 'UFA Cardlock', town: 'Leduc', km: 373, coords: [-113.54055, 53.28121] },
+    { name: 'Husky', brand: 'Husky', town: 'Sherwood Park', km: 400, coords: [-113.37488, 53.45447] },
+    { name: 'Esso', brand: 'Esso', town: 'Sherwood Park', km: 425, coords: [-113.17386, 53.56911] },
     ],
   },
 
@@ -116,12 +116,12 @@ export const CANMORE_ELK_ISLAND_EXPLORER = {
   eats: [
     { name: 'Bakery Cafe', type: 'Café', town: 'Canmore', km: 0, coords: [-115.36103, 51.08957] },
     { name: 'Murrieta\'s Bar & Grill', type: 'Restaurant', town: 'Canmore', km: 0, coords: [-115.36064, 51.08911] },
-    { name: 'Great Canadian Pizza/ Butter Chicken Hut', type: 'Pizza', town: 'Calgary', km: 89, coords: [-114.24028, 51.10744] },
-    { name: 'Tim Hortons', type: 'Café', town: 'Calgary', km: 89, coords: [-114.2401, 51.10743] },
+    { name: 'Great Canadian Pizza/ Butter Chicken Hut', type: 'Pizza', town: 'west of Calgary', km: 89, coords: [-114.24028, 51.10744] },
+    { name: 'Tim Hortons', type: 'Café', town: 'west of Calgary', km: 89, coords: [-114.2401, 51.10743] },
     { name: 'The Donut Mill', type: 'Sandwich', town: 'Red Deer', km: 243, coords: [-113.81515, 52.20506] },
     { name: 'Boston Pizza', type: 'Pizza', town: 'Red Deer', km: 243, coords: [-113.81676, 52.20512] },
-    { name: 'Triple L', type: 'Japanese', town: 'Elk Island NP', km: 404, coords: [-113.36473, 53.47704] },
-    { name: 'Montana\'s', type: 'Barbecue', town: 'Elk Island NP', km: 404, coords: [-113.37004, 53.47751] },
+    { name: 'Triple L', type: 'Japanese', town: 'Sherwood Park', km: 404, coords: [-113.36473, 53.47704] },
+    { name: 'Montana\'s', type: 'Barbecue', town: 'Sherwood Park', km: 404, coords: [-113.37004, 53.47751] },
   ],
 };
 

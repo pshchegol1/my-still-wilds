@@ -1,7 +1,8 @@
 import SiteFooter from '../components/SiteFooter';
 import SectionTag from '../components/SectionTag';
 import SiteNav from '../components/SiteNav';
-import { useRef } from 'react';
+import SunRays from '../components/SunRays';
+import { useEffect, useRef, useState } from 'react';
 import {
   Backpack,
   Sun,
@@ -30,6 +31,10 @@ import {
   Smartphone,
   Recycle,
   Waves,
+  Printer,
+  RotateCcw,
+  Square,
+  CheckSquare,
 } from 'lucide-react';
 import { navigate } from '../router';
 import {
@@ -42,7 +47,9 @@ import {
   TEN_ESSENTIALS,
   GOLDEN_RULES,
   EMERGENCIES,
+  EXTENDED_NAV_TAGS,
 } from '../data/hikersGuide';
+import { WildlifeBlock, FirstAidBlock, PermitsBlock, PlanBlock, DispatchBlock } from '../components/GuideSections';
 import Atmosphere from '../components/Atmosphere';
 import TrailProgress from '../components/TrailProgress';
 import PackChecklist, { PackCheckBadge } from '../components/PackChecklist';
@@ -56,17 +63,11 @@ const TRAIL_STOPS = [
   { id: 'seasons', label: 'By Season' },
   { id: 'essentials', label: '10 Essentials' },
   { id: 'safety-rules', label: 'Safety Rules' },
+  { id: 'wildlife-safety', label: 'Wildlife' },
+  { id: 'first-aid', label: 'First Aid' },
+  { id: 'permits', label: 'Permits' },
+  { id: 'plan-your-day', label: 'Plan Your Day' },
   { id: 'emergency', label: 'Emergency' },
-];
-
-// Горы и сияние под страницей — как на главной; цвет сияния по разделам
-const ATMOSPHERE_SECTIONS = [
-  ['day-hike', 'provinces'],
-  ['what-to-wear', 'parks'],
-  ['seasons', 'newsletter'],
-  ['essentials', 'wildlife'],
-  ['safety-rules', 'provinces'],
-  ['emergency', 'wildlife'],
 ];
 
 const SEASON_ICONS = { summer: Sun, fall: Leaf, winter: Snowflake, spring: Flower2 };
@@ -140,10 +141,60 @@ function PriorityBadge({ priority }) {
   );
 }
 
-function PackListCard({ data, accent, iconSrc }) {
+// Отметки «уже положил» запоминаются в браузере (localStorage) отдельно
+// для каждого списка; если хранилище недоступно — работают без запоминания.
+const PACKED_KEY = 'still-wilds:hikers-guide:packlist:';
+
+function loadPacked(listKey, labels) {
+  try {
+    const raw = JSON.parse(window.localStorage.getItem(PACKED_KEY + listKey) ?? '[]');
+    return new Set(raw.filter((label) => labels.includes(label)));
+  } catch {
+    return new Set();
+  }
+}
+
+// Печатаем только выбранный список: карточка получает data-printing,
+// а @media print в HikersGuidePage.css прячет всё остальное.
+function printList(listKey) {
+  const cards = document.querySelectorAll('.pack-list-card');
+  cards.forEach((card) => card.removeAttribute('data-printing'));
+  const target = document.querySelector(`[data-list="${listKey}"]`);
+  if (target) target.setAttribute('data-printing', 'true');
+  document.body.setAttribute('data-print-list', 'true');
+  const cleanup = () => {
+    document.body.removeAttribute('data-print-list');
+    cards.forEach((card) => card.removeAttribute('data-printing'));
+    window.removeEventListener('afterprint', cleanup);
+  };
+  window.addEventListener('afterprint', cleanup);
+  window.print();
+}
+
+function PackListCard({ listKey, data, accent, iconSrc }) {
+  const labels = data.items.map((item) => item.label);
+  const [packed, setPacked] = useState(() => loadPacked(listKey, labels));
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(PACKED_KEY + listKey, JSON.stringify([...packed]));
+    } catch {
+      /* хранилище недоступно — не страшно */
+    }
+  }, [packed, listKey]);
+
+  const toggle = (label) =>
+    setPacked((prev) => {
+      const next = new Set(prev);
+      if (next.has(label)) next.delete(label);
+      else next.add(label);
+      return next;
+    });
+
   return (
     <div
-      className="glass glass--sm rounded-2xl border-2 p-6 space-y-4"
+      data-list={listKey}
+      className="pack-list-card glass glass--sm rounded-2xl border-2 p-6 space-y-4"
       style={{ borderColor: `${accent}55` }}
     >
       <div className="flex items-center gap-3">
@@ -156,23 +207,62 @@ function PackListCard({ data, accent, iconSrc }) {
           <p className="text-[12px] text-gray-400">{data.subtitle}</p>
         </div>
       </div>
+
+      <div className="no-print flex flex-wrap items-center gap-2 text-[12px]" role="status">
+        <span className="type-stat text-base" style={{ color: accent }}>
+          {packed.size} / {labels.length}
+        </span>
+        <span className="text-gray-500">packed</span>
+        <span className="flex-1" />
+        <button
+          type="button"
+          onClick={() => setPacked(new Set())}
+          disabled={packed.size === 0}
+          className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1 text-gray-300 transition-colors hover:border-white/35 disabled:opacity-40"
+          aria-label={`Clear all checkmarks in ${data.title}`}
+        >
+          <RotateCcw className="h-3.5 w-3.5" />
+          Reset
+        </button>
+        <button
+          type="button"
+          onClick={() => printList(listKey)}
+          className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1 text-gray-300 transition-colors hover:border-white/35"
+          aria-label={`Print ${data.title} list`}
+        >
+          <Printer className="h-3.5 w-3.5" />
+          Print
+        </button>
+      </div>
+
       <ul className="space-y-2">
-        {data.items.map((item) => (
-          <li
-            key={item.label}
-            className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 transition-colors hover:border-white/25 hover:bg-white/[0.06]"
-          >
-            {item.icon ? (
-              <img loading="lazy" src={item.icon} alt="" className="h-9 w-9 shrink-0 object-contain" />
-            ) : (
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center">
-                <CheckCircle2 className="h-4 w-4" style={{ color: accent }} />
-              </span>
-            )}
-            <span className="flex-1 text-sm text-white">{item.label}</span>
-            <PriorityBadge priority={item.priority} />
-          </li>
-        ))}
+        {data.items.map((item) => {
+          const on = packed.has(item.label);
+          const Box = on ? CheckSquare : Square;
+          return (
+            <li key={item.label}>
+              <button
+                type="button"
+                role="checkbox"
+                aria-checked={on}
+                onClick={() => toggle(item.label)}
+                className="flex w-full items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-left transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                style={on ? { borderColor: `${accent}66` } : undefined}
+              >
+                <Box className="h-4 w-4 shrink-0" style={{ color: on ? accent : '#6b7280' }} />
+                {item.icon ? (
+                  <img loading="lazy" src={item.icon} alt="" className="h-9 w-9 shrink-0 object-contain" />
+                ) : (
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center">
+                    <CheckCircle2 className="h-4 w-4" style={{ color: accent }} />
+                  </span>
+                )}
+                <span className={`flex-1 text-sm ${on ? 'text-gray-400 line-through' : 'text-white'}`}>{item.label}</span>
+                <PriorityBadge priority={item.priority} />
+              </button>
+            </li>
+          );
+        })}
       </ul>
     </div>
   );
@@ -184,7 +274,8 @@ export default function HikersGuidePage() {
 
   return (
     <div ref={rootRef} className="hikers-guide-page min-h-screen bg-sw-bg text-sw-text">
-      <Atmosphere sections={ATMOSPHERE_SECTIONS} />
+      {/* Горы и сияние — жёлтые, как слово GUIDE в заголовке, на всех разделах. */}
+      <Atmosphere forceTheme="guide" />
       <TrailProgress stops={TRAIL_STOPS} />
 
       <SiteNav backLabel="Back to Home" onBack={() => navigate('/#safety')} />
@@ -216,6 +307,9 @@ export default function HikersGuidePage() {
             склеить фото с фоном страницы, не задев силуэты. */}
         <div className="absolute inset-x-0 bottom-0 h-[14%] bg-gradient-to-t from-sw-bg to-transparent" />
 
+        {/* Лучи солнца из правого верхнего угла — медленно покачиваются. */}
+        <SunRays />
+
         <div className="relative z-10 h-full mx-auto flex w-full max-w-[1440px] flex-col px-6 py-7">
           <div className="mt-12 flex flex-col gap-8 md:mt-[296px] md:flex-row md:items-start md:justify-between">
             <div className="space-y-4 max-w-2xl">
@@ -228,7 +322,7 @@ export default function HikersGuidePage() {
               </p>
 
               <div className="flex flex-wrap gap-2 pt-1">
-                {NAV_TAGS.map((tag) => (
+                {[...NAV_TAGS, ...EXTENDED_NAV_TAGS].map((tag) => (
                   <a
                     key={tag.id}
                     href={`#${tag.id}`}
@@ -272,8 +366,8 @@ export default function HikersGuidePage() {
           </SectionHeading>
 
           <div id="multi-day" className="grid grid-cols-1 lg:grid-cols-2 gap-5 scroll-mt-10">
-            <PackListCard data={PACK_LISTS.dayHike} accent="#6ee7a1" iconSrc={PACK_LISTS.dayHike.icon} />
-            <PackListCard data={PACK_LISTS.multiDay} accent="#D96B32" iconSrc={PACK_LISTS.multiDay.icon} />
+            <PackListCard listKey="dayHike" data={PACK_LISTS.dayHike} accent="#6ee7a1" iconSrc={PACK_LISTS.dayHike.icon} />
+            <PackListCard listKey="multiDay" data={PACK_LISTS.multiDay} accent="#D96B32" iconSrc={PACK_LISTS.multiDay.icon} />
           </div>
 
           {/* Backpack sizes */}
@@ -471,6 +565,58 @@ export default function HikersGuidePage() {
 
         <hr className="border-white/10" />
 
+        {/* Wildlife beyond bears */}
+        <section id="wildlife-safety" className="space-y-8 scroll-mt-10">
+          <SectionHeading
+            color="#ffffff"
+            tag={{ label: 'Wildlife', icon: PawPrint, color: '#F0B828' }}
+          >
+            Wildlife <span style={{ color: '#F0B828' }}>Beyond Bears</span>
+          </SectionHeading>
+          <WildlifeBlock />
+        </section>
+
+        <hr className="border-white/10" />
+
+        {/* First aid, water, ticks */}
+        <section id="first-aid" className="space-y-8 scroll-mt-10">
+          <SectionHeading
+            color="#ffffff"
+            tag={{ label: 'First Aid', iconSrc: '/icons/hike/ph_first-aid-kit-light.svg', color: '#e08a4a' }}
+          >
+            Your Body, <span style={{ color: '#e08a4a' }}>Water And Ticks</span>
+          </SectionHeading>
+          <FirstAidBlock />
+        </section>
+
+        <hr className="border-white/10" />
+
+        {/* Permits, fire bans, closures */}
+        <section id="permits" className="space-y-8 scroll-mt-10">
+          <SectionHeading
+            color="#ffffff"
+            tag={{ label: 'Permits', iconSrc: '/icons/hike/mdi-light_calendar.svg', color: '#6ee7a1' }}
+          >
+            Permits, Fire Bans <span style={{ color: '#6ee7a1' }}>And Closures</span>
+          </SectionHeading>
+          <PermitsBlock />
+        </section>
+
+        <hr className="border-white/10" />
+
+        {/* Plan your day */}
+        <section id="plan-your-day" className="space-y-8 scroll-mt-10">
+          <SectionHeading
+            color="#ffffff"
+            tag={{ label: 'Plan Your Day', iconSrc: '/icons/hike/si_sun-line.svg', color: '#F0B828' }}
+          >
+            Plan Your Day, <span style={{ color: '#F0B828' }}>Cross Rivers, Share The Trail</span>
+          </SectionHeading>
+          <PlanBlock />
+        </section>
+
+        <hr className="border-white/10" />
+
         {/* Emergencies */}
         <section id="emergency" className="space-y-8 scroll-mt-10">
           <SectionHeading
@@ -500,7 +646,12 @@ export default function HikersGuidePage() {
                   <p className="type-stat text-lg pt-1" style={{ color: EMERGENCY_TEXT }}>{item.action}</p>
                   {item.subtitle && <p className="text-[12px] text-gray-500">{item.subtitle}</p>}
                   {item.link && (
-                    <a href="#" className="inline-flex items-center gap-1 text-[12px] font-semibold underline" style={{ color: '#F0B828' }}>
+                    <a
+                      href="/bear-spray"
+                      onClick={(e) => { e.preventDefault(); navigate('/bear-spray'); }}
+                      className="inline-flex items-center gap-1 text-[12px] font-semibold underline"
+                      style={{ color: '#F0B828' }}
+                    >
                       → {item.link}
                     </a>
                   )}
@@ -508,6 +659,8 @@ export default function HikersGuidePage() {
               );
             })}
           </div>
+
+          <DispatchBlock />
         </section>
 
       </main>

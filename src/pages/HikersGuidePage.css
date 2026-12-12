@@ -1,3 +1,30 @@
 .hikers-guide-page {
   background: var(--sw-bg);
 }
+
+/* Печать одного списка вещей: кнопка Print в карточке ставит метки
+   data-print-list на body и data-printing на нужную карточку. */
+@media print {
+  body[data-print-list] * {
+    visibility: hidden;
+  }
+  body[data-print-list] .pack-list-card[data-printing] {
+    visibility: visible;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    background: #fff;
+    border-color: #999;
+    color: #000;
+  }
+  body[data-print-list] .pack-list-card[data-printing] * {
+    visibility: visible;
+    color: #000 !important;
+    background: transparent !important;
+    border-color: #ccc !important;
+  }
+  body[data-print-list] .no-print,
+  body[data-print-list] .no-print * {
+    visibility: hidden !important;
+  }
+}

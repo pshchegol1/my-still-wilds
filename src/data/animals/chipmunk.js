@@ -20,20 +20,16 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - chipmunk-hero.mp4 — "Tamias striatus", Cephas, Wikimedia Commons,
-//   CC BY-SA 3.0 — восточный бурундук на ветке, заповедник Gault
-//   (Mont Saint-Hilaire), Квебек; первые 20 с, обрезано до 1920x1080.
+// - 20590849-Uhd 3840 2160 60Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый
+//   chipmunk-hero.mp4 (Cephas, Gault) на диске остался, но не используется.
 // - chipmunk-hero.jpg — Paul Harrison, CC BY-SA 4.0, восточное Онтарио
 //   (тот же снимок, что на карточке /wildlife).
-// - Галерея (все Канада):
-//   * chipmunk-cheeks.jpg — Cephas, CC BY-SA 3.0, с набитыми щеками,
-//     Cap Tourmente, Квебек;
-//   * chipmunk-laval.jpg — Cephas, CC BY-SA 4.0, кампус Université Laval,
-//     Квебек;
-//   * chipmunk-least.jpg — trougnouf (Benoit Brummer), CC BY 4.0, малый
-//     бурундук, Stawamus Chief, BC.
-//   Видео малого бурундука с Sulphur Mountain (Banff) не взяла — он ест
-//   у металлического ящика на плитке, похоже на подкормку.
+// - Галерея: chipmunk-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые chipmunk-cheeks,
+//   chipmunk-laval и chipmunk-least удалены. Фото 1 похоже на восточного
+//   бурундука; фото 2 и 3 — на западных бурундуков (скалы, сухая почва), вид
+//   по снимку не определить, возможно, не канадский.
 
 export const CHIPMUNK = {
   slug: 'chipmunk',
@@ -42,9 +38,8 @@ export const CHIPMUNK = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Chipmunk/chipmunk-hero.jpg',
-  heroVideo: '/wildlife/Chipmunk/chipmunk-hero.mp4',
+  heroVideo: '/wildlife/Chipmunk/20590849-Uhd 3840 2160 60Fps.mp4',
   heroCredit: 'Photo: Paul Harrison / Wikimedia Commons · CC BY-SA 4.0 · Eastern Ontario',
-  heroVideoCredit: 'Video: Cephas / Wikimedia Commons · CC BY-SA 3.0 · Gault Reserve, Quebec',
   description:
     "The striped, cheek-stuffing sprinter of Canada's forests and campgrounds. Chipmunks spend the fall hauling seeds and nuts into underground pantries, then wake through the winter to snack on them. Fun to watch — and best left wild.",
 
@@ -75,36 +70,42 @@ export const CHIPMUNK = {
     cards: [
       {
         title: 'Built-In Shopping Bags',
+        image: '/wildlife/Chipmunk/chipmunk-cheeks.png',
         icon: 'ShieldCheck',
         description:
           'Stretchy cheek pouches let chipmunks carry seeds and nuts back to their burrow. You’ll often see them with comically full cheeks.',
       },
       {
         title: 'Fall Hoarders',
+        image: '/wildlife/Chipmunk/chipmunk-hoard.png',
         icon: 'Calendar',
         description:
           'In peak season, a single chipmunk can gather as many as 165 acorns in a day to stock its winter food supply.',
       },
       {
         title: 'Underground Homes',
+        image: '/wildlife/Chipmunk/chipmunk-burrow.png',
         icon: 'ArrowDown',
         description:
           'Chipmunks dig burrows that can run about 3 m long, with chambers for sleeping and storing food.',
       },
       {
         title: 'Winter Snack Breaks',
+        image: '/wildlife/Chipmunk/chipmunk-winter.png',
         icon: 'Moon',
         description:
           'Chipmunks hibernate, but not straight through: they wake every few days to eat from their stash before going back to sleep.',
       },
       {
         title: 'More Than One Species',
+        image: '/wildlife/Chipmunk/chipmunk-species.png',
         icon: 'Compass',
         description:
           'The eastern chipmunk lives in southeastern Canada. Farther west and north you’ll meet other chipmunks, like the smaller least chipmunk.',
       },
       {
         title: 'Alarm Chips',
+        image: '/wildlife/Chipmunk/chipmunk-alarm.png',
         icon: 'Volume2',
         description:
           'A sharp, repeated “chip” call warns of predators. If you hear it, a chipmunk has probably spotted you.',
@@ -217,9 +218,9 @@ export const CHIPMUNK = {
   ],
 
   gallery: [
-    { src: '/wildlife/Chipmunk/chipmunk-cheeks.jpg', credit: 'Cephas · CC BY-SA 3.0 · Cap Tourmente, Quebec' },
-    { src: '/wildlife/Chipmunk/chipmunk-laval.jpg', credit: 'Cephas · CC BY-SA 4.0 · Quebec City' },
-    { src: '/wildlife/Chipmunk/chipmunk-least.jpg', credit: 'Benoit Brummer · CC BY 4.0 · Least chipmunk, Squamish, BC' },
+    '/wildlife/Chipmunk/chipmunk-gallery-1.jpg',
+    '/wildlife/Chipmunk/chipmunk-gallery-2.jpg',
+    '/wildlife/Chipmunk/chipmunk-gallery-3.jpg',
   ],
 };
 

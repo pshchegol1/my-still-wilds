@@ -41,14 +41,14 @@ export const RED_DEER_WATERTON_LAKES_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Centex', brand: 'Centex', town: 'Red Deer', km: 0, coords: [-113.77382, 52.26611] },
-    { name: 'Shell', brand: 'Shell', town: 'Calgary', km: 99, coords: [-114.02613, 51.43065] },
-    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Calgary', km: 123, coords: [-114.00812, 51.21283] },
+    { name: 'Shell', brand: 'Shell', town: 'Crossfield', km: 99, coords: [-114.02613, 51.43065] },
+    { name: 'Gas Plus', brand: 'Gas Plus', town: 'Balzac', km: 123, coords: [-114.00812, 51.21283] },
     { name: 'Gas Plus', brand: 'Gas Plus', town: 'Calgary', km: 140, coords: [-114.00486, 51.07095] },
     { name: 'Esso', brand: 'Esso', town: 'Calgary', km: 152, coords: [-113.99284, 51.0375] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 173, coords: [-113.95862, 50.88018] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 277, coords: [-113.58612, 50.03348] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Claresholm', km: 277, coords: [-113.58612, 50.03348] },
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 318, coords: [-113.41388, 49.72211] },
-    { name: 'Independent', brand: 'Independent', town: 'Waterton Lakes', km: 423, coords: [-113.90768, 49.05267] },
+    { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 423, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -107,8 +107,8 @@ export const RED_DEER_WATERTON_LAKES_EXPLORER = {
     { name: 'Radisson Hotel', type: 'Hotel', town: 'Red Deer', km: 0, coords: [-113.84213, 52.28938] },
     { name: 'Baymont By Wyndham Red Deer', type: 'Hotel', town: 'Red Deer', km: 1, coords: [-113.81052, 52.26224] },
     { name: 'Hyatt Place', type: 'Hotel', town: 'Calgary', km: 132, coords: [-114.03476, 51.13745] },
-    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Lakes', km: 422, coords: [-113.90407, 49.05841] },
-    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Lakes', km: 423, coords: [-113.91132, 49.05526] },
+    { name: 'Prince of Wales Hotel', type: 'Hotel', town: 'Waterton Park', km: 422, coords: [-113.90407, 49.05841] },
+    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Park', km: 423, coords: [-113.91132, 49.05526] },
   ],
 
   eats: [
@@ -118,8 +118,8 @@ export const RED_DEER_WATERTON_LAKES_EXPLORER = {
     { name: 'Shanghai Classic Restaurant', type: 'Chinese', town: 'Calgary', km: 133, coords: [-114.07033, 51.12829] },
     { name: 'Macleods Restrant and Lounge', type: 'Restaurant', town: 'Fort Macleod', km: 318, coords: [-113.40616, 49.72494] },
     { name: 'Macleod Pizza', type: 'Pizza', town: 'Fort Macleod', km: 318, coords: [-113.39887, 49.72526] },
-    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton Lakes', km: 423, coords: [-113.90664, 49.05197] },
-    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton Lakes', km: 423, coords: [-113.90656, 49.05204] },
+    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton Park', km: 423, coords: [-113.90664, 49.05197] },
+    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton Park', km: 423, coords: [-113.90656, 49.05204] },
   ],
 };
 

@@ -31,18 +31,14 @@
 //   осторожно: "не кормите — гуси привыкают к людям".
 //
 // МЕДИА:
-// - goose-hero.mp4 — "Canada goose (Branta canadensis) family", Courtney
-//   Celley / USFWS, public domain — семья с гусятами, США; первые 20 с.
-//   Канадских видео на Commons нет (есть европейские — там вид завезён).
+// - Видео шапки: `13886205 1920 1080 60Fps.mp4` — ролик пользователя,
+//   автор и место съёмки неизвестны, подписи нет. Прежний goose-hero.mp4
+//   (Courtney Celley / USFWS) осталось в папке, но не используется.
 // - goose-hero.jpg — Cephas, CC BY-SA 4.0 — Parc national de Plaisance,
 //   Квебек.
-// - Галерея (все Канада):
-//   * goose-goslings.jpg — ImagePerson, CC BY 4.0 — гусыня с гусятами,
-//     Кингстон, Онтарио;
-//   * goose-flight.jpg — Ryan Hodnett, CC BY-SA 4.0 — стая в полёте,
-//     Саскатун, Саскачеван;
-//   * goose-plaisance.jpg — Cephas, CC BY-SA 4.0 — Parc national de
-//     Plaisance, Квебек.
+// - Галерея: goose-gallery-1..3.jpg — фото пользователя, автор, место и
+//   лицензия неизвестны, подписей нет. Файлы обрезаны до 2:1 с головой
+//   птицы в кадре. Старые goose-goslings/flight/plaisance.jpg удалены.
 
 export const CANADA_GOOSE = {
   slug: 'canada-goose',
@@ -51,9 +47,8 @@ export const CANADA_GOOSE = {
   tag: 'Safe To Observe — But Give Nesting Geese Room',
   level: 'safe',
   image: '/wildlife/Canada Goose/goose-hero.jpg',
-  heroVideo: '/wildlife/Canada Goose/goose-hero.mp4',
+  heroVideo: '/wildlife/Canada Goose/13886205 1920 1080 60Fps.mp4',
   heroCredit: 'Photo: Cephas / Wikimedia Commons · CC BY-SA 4.0 · Parc national de Plaisance, Quebec',
-  heroVideoCredit: 'Video: Courtney Celley / USFWS · Public domain',
   description:
     "The honking V in the autumn sky. Canada geese pair for life, fiercely guard their goslings, and can fly more than 1,000 km in a single day. From about 1 million birds in 1950, North America now has more than 8 million — many of them living right in city parks.",
 
@@ -225,9 +220,9 @@ export const CANADA_GOOSE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Canada Goose/goose-goslings.jpg', credit: 'ImagePerson · CC BY 4.0 · Kingston, Ontario' },
-    { src: '/wildlife/Canada Goose/goose-flight.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Saskatoon, Saskatchewan' },
-    { src: '/wildlife/Canada Goose/goose-plaisance.jpg', credit: 'Cephas · CC BY-SA 4.0 · Parc national de Plaisance, QC' },
+    '/wildlife/Canada Goose/goose-gallery-1.jpg',
+    '/wildlife/Canada Goose/goose-gallery-2.jpg',
+    '/wildlife/Canada Goose/goose-gallery-3.jpg',
   ],
 };
 

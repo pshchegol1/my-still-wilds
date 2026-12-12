@@ -89,18 +89,21 @@ export const ROGERS_PASS_YOHO = {
     {
       name: 'Salmon Arm',
       km: 110,
+      image: '/route-stops/salmon-arm.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Salmon Arm Bastion Mountain.JPG (https://commons.wikimedia.org/wiki/File:Salmon_Arm_Bastion_Mountain.JPG)
       icon: '🌊',
       text: 'A quick waterfront stop on Shuswap Lake before the highway climbs into the mountains proper.',
     },
     {
       name: 'Craigellachie — CPR Last Spike',
       km: 166,
+      image: '/route-stops/craigellachie-last-spike.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:LastSpike Craigellachie BC Canada.jpg (https://commons.wikimedia.org/wiki/File:LastSpike_Craigellachie_BC_Canada.jpg)
       icon: '🚂',
       text: "A short pull-off marking where the Canadian Pacific Railway's transcontinental line was completed in 1885 — a real, quick stop with genuine history, not a tourist trap.",
     },
     {
       name: 'Revelstoke',
       km: 213,
+      image: '/route-stops/revelstoke.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Revelstoke .jpg (https://commons.wikimedia.org/wiki/File:Revelstoke_.jpg)
       icon: '⛽',
       text: 'Last full-service town before the long climb into Rogers Pass — top off here regardless of your gauge. A sensible overnight stop if you’re splitting the drive.',
     },

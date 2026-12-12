@@ -86,6 +86,7 @@ export const EDMONTON_ELK_ISLAND = {
     {
       name: 'Edmonton',
       km: 0,
+      image: '/route-stops/edmonton.jpg',
       icon: '🏙️',
       text: 'Starting point. Head east on Hwy 16 — the Yellowhead runs straight to the park gate.',
     },

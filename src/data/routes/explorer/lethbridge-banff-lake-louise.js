@@ -46,9 +46,11 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER = {
     { name: 'Shell', brand: 'Shell', town: 'Fort Macleod', km: 48, coords: [-113.39623, 49.72509] },
     { name: 'Shell', brand: 'Shell', town: 'Calgary', km: 197, coords: [-113.99033, 50.9022] },
     { name: 'Esso', brand: 'Esso', town: 'Calgary', km: 221, coords: [-114.11751, 51.05752] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 250, coords: [-114.47448, 51.08738] },
-    { name: 'Esso Express', brand: 'Esso Express', town: 'Banff', km: 323, coords: [-115.36242, 51.10284] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Hwy 1 & Hwy 22', km: 250, coords: [-114.47448, 51.08738] },
+    { name: 'Esso Express', brand: 'Esso Express', town: 'Canmore', km: 323, coords: [-115.36242, 51.10284] },
     { name: 'Federated Co-operatives', brand: 'Federated Co-operatives', town: 'Banff', km: 343, coords: [-115.55593, 51.18607] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Lake Louise', km: 405, coords: [-116.1761, 51.42486] },
+    { name: 'Shell', brand: 'Shell', town: 'Lake Louise', km: 405, coords: [-116.17737, 51.42638] },
     ],
   },
 
@@ -62,7 +64,7 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER = {
   },
 
   weather: {
-    intro: 'Mountain weather, mountain rules. Winter tires are a legal requirement on these highways from October through April, and conditions on the pass can differ completely from the city you left.',
+    intro: 'Mountain weather, mountain rules. Winter tires are strongly recommended on these highways in winter, and conditions on the pass can differ completely from the city you left.',
     months: [
       { m: 'Jan', level: 'caution' }, { m: 'Feb', level: 'caution' }, { m: 'Mar', level: 'caution' },
       { m: 'Apr', level: 'fair' }, { m: 'May', level: 'good' }, { m: 'Jun', level: 'good' },
@@ -94,7 +96,7 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER = {
         items: [
           'Winter storms and avalanche-control closures on the mountain highways',
           'Freezing rain on the Trans-Canada through the Bow Valley',
-          'Any mountain drive without winter tires between October and April',
+          'Any mountain drive in winter without good tires',
         ],
       },
     ],
@@ -107,11 +109,15 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER = {
   hotels: [
     { name: 'Superlodge', type: 'Motel', town: 'Lethbridge', km: 0, coords: [-112.80914, 49.68907] },
     { name: 'Econo Lodge Inn', type: 'Hotel', town: 'Lethbridge', km: 0, coords: [-112.80483, 49.6813] },
-    { name: 'Motel 6', type: 'Motel', town: 'Fort Macleod', km: 92, coords: [-113.58991, 50.03996] },
+    { name: 'Motel 6', type: 'Motel', town: 'Claresholm', km: 92, coords: [-113.58991, 50.03996] },
     { name: 'Centro Motel', type: 'Motel', town: 'Calgary', km: 227, coords: [-114.16034, 51.07025] },
     { name: 'Traveller\'s Inn', type: 'Motel', town: 'Calgary', km: 227, coords: [-114.1614, 51.07008] },
-    { name: 'Pigeon Mountain Motel', type: 'Motel', town: 'Banff', km: 313, coords: [-115.2622, 51.03959] },
-    { name: 'Big Horn Motel', type: 'Motel', town: 'Banff', km: 313, coords: [-115.26441, 51.03945] },
+    { name: 'Pigeon Mountain Motel', type: 'Motel', town: 'Canmore', km: 313, coords: [-115.2622, 51.03959] },
+    { name: 'Big Horn Motel', type: 'Motel', town: 'Canmore', km: 313, coords: [-115.26441, 51.03945] },
+    { name: 'Mount Royal Hotel', type: 'Hotel', town: 'Banff', km: 347, coords: [-115.57069, 51.17627] },
+    { name: 'King Edward Hotel', type: 'Hotel', town: 'Banff', km: 347, coords: [-115.57119, 51.17653] },
+    { name: 'Charleston Residence', type: 'Hotel', town: 'Lake Louise', km: 404, coords: [-116.17483, 51.42352] },
+    { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 405, coords: [-116.18104, 51.42658] },
   ],
 
   eats: [
@@ -121,8 +127,8 @@ export const LETHBRIDGE_BANFF_LAKE_LOUISE_EXPLORER = {
     { name: 'Macleod Pizza', type: 'Pizza', town: 'Fort Macleod', km: 49, coords: [-113.39887, 49.72526] },
     { name: 'Second Cup', type: 'Café', town: 'Calgary', km: 223, coords: [-114.12697, 51.03758] },
     { name: 'Pizza Bob\'s', type: 'Pizza', town: 'Calgary', km: 223, coords: [-114.12129, 51.05278] },
-    { name: 'one98eight', type: 'Restaurant', town: 'Banff', km: 313, coords: [-115.26544, 51.03938] },
-    { name: 'Husky House', type: 'Diner', town: 'Banff', km: 313, coords: [-115.26322, 51.03957] },
+    { name: 'one98eight', type: 'Restaurant', town: 'Canmore', km: 313, coords: [-115.26544, 51.03938] },
+    { name: 'Husky House', type: 'Diner', town: 'Canmore', km: 313, coords: [-115.26322, 51.03957] },
   ],
 };
 

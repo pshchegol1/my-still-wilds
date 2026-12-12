@@ -23,19 +23,15 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - Свободного видео диких беляков на Wikimedia Commons нет (только
-//   мультфильм 1957 года) — heroVideo не задан.
+// - 2959161-Hd 1920 1080 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Фото hare-hero.jpg
+//   остаётся постером до загрузки видео.
 // - hare-hero.jpg — "Lepus americanus" (31255566782), David A Mitchell
 //   (Flickr, Калгари), CC BY 2.0 — заяц в смене меха (белый с бурым).
-// - Галерея:
-//   * hare-summer.jpg — Cephas, CC BY-SA 4.0, летний мех, Parc national
-//     des Grands-Jardins, Квебек;
-//   * hare-grosmorne.jpg — Ryan Hodnett, CC BY-SA 4.0, Gros Morne NP,
-//     Ньюфаундленд;
-//   * hare-winter.jpg — NPS / Jim Peaco, public domain, белый зимний мех,
-//     Yellowstone (США).
-//   Фото "Edmonton Leporidae" не брала — автор сам не уверен, беляк это
-//   или белохвостый заяц.
+// - Галерея: hare-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые hare-summer,
+//   hare-grosmorne и hare-winter удалены. Фото 1 — белый домашний кролик
+//   (красные глаза, розовые уши, бамбуковый забор), не беляк.
 
 export const SNOWSHOE_HARE = {
   slug: 'snowshoe-hare',
@@ -44,10 +40,10 @@ export const SNOWSHOE_HARE = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Snowshoe Hare/hare-hero.jpg',
+  heroVideo: '/wildlife/Snowshoe Hare/2959161-Hd 1920 1080 30Fps.mp4',
   heroCredit: 'Photo: David A Mitchell / Wikimedia Commons · CC BY 2.0',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
-  // Морда зайца в центре кадра — подняли выше заголовка и Quick Facts.
-  heroZoomPan: 'scale(1.3) translate(0%, -10%)',
+  heroObjectPosition: 'center 30%',
   description:
     "The hare that changes colour with the seasons — brown in summer, snow-white in winter — and runs on built-in snowshoes. Found in every province and territory, it is the heartbeat of the boreal forest: when hare numbers boom and crash every ten years, lynx and other predators follow.",
 
@@ -78,36 +74,42 @@ export const SNOWSHOE_HARE = {
     cards: [
       {
         title: 'Two Coats A Year',
+        image: '/wildlife/Snowshoe Hare/hare-coats.png',
         icon: 'Calendar',
         description:
           'Hares moult in late summer and again in spring. Day length, not snow, triggers the change from grey-brown to almost pure white.',
       },
       {
         title: 'Natural Snowshoes',
+        image: '/wildlife/Snowshoe Hare/hare-snowshoes.png',
         icon: 'Footprints',
         description:
           'Huge, furry hind feet with four long toes spread wide in soft snow, letting hares stay on top while predators sink.',
       },
       {
         title: 'The 10-Year Cycle',
+        image: '/wildlife/Snowshoe Hare/hare-cycle.png',
         icon: 'Compass',
         description:
           'Hare numbers rise and crash about every ten years — up to 500–600 hares per km² at the peak. Hudson’s Bay Company fur records show this cycle for over 200 years.',
       },
       {
         title: 'Food For The Forest',
+        image: '/wildlife/Snowshoe Hare/hare-forest.png',
         icon: 'UsersThreeIcon',
         description:
           'Lynx, foxes, coyotes, owls, and goshawks all depend on hares. When hares crash, so do many of their predators.',
       },
       {
         title: 'Born Ready To Hop',
+        image: '/wildlife/Snowshoe Hare/hare-young.png',
         icon: 'ArrowDown',
         description:
           'Young hares are born fully furred with their eyes open and can hop almost right away. Mothers can have up to four litters a year.',
       },
       {
         title: 'Freeze, Then Flee',
+        image: '/wildlife/Snowshoe Hare/hare-freeze.png',
         icon: 'EyeOff',
         description:
           'Hares rest by day in a sheltered “form” and rely on staying still. If spotted, they can bound 3 m at a time at up to 45 km/h.',
@@ -220,9 +222,9 @@ export const SNOWSHOE_HARE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Snowshoe Hare/hare-summer.jpg', credit: 'Cephas · CC BY-SA 4.0 · Grands-Jardins, Quebec' },
-    { src: '/wildlife/Snowshoe Hare/hare-grosmorne.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Gros Morne NP' },
-    { src: '/wildlife/Snowshoe Hare/hare-winter.jpg', credit: 'NPS / Jim Peaco · Public domain · Winter coat' },
+    '/wildlife/Snowshoe Hare/hare-gallery-1.jpg',
+    '/wildlife/Snowshoe Hare/hare-gallery-2.jpg',
+    '/wildlife/Snowshoe Hare/hare-gallery-3.jpg',
   ],
 };
 

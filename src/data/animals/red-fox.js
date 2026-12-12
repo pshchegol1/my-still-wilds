@@ -29,18 +29,15 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - Хорошего свободного видео диких рыжих лис на Commons нет (USFWS —
-//   4-секундный ролик; остальное — Европа/Япония или сады) — heroVideo
-//   не задан, в шапке фото.
+// - 15098797 1920 1080 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Фото fox-hero.jpg
+//   остаётся постером до загрузки видео.
 // - fox-hero.jpg — "PEI-001 - Red Fox (2015)", Dennis G. Jarvis,
 //   CC BY-SA 2.0 — Остров Принца Эдуарда.
-// - Галерея:
-//   * fox-mousing.jpg — Goutham89, CC BY-SA 4.0, "мышкование" в снегу,
-//     Grand Teton NP (США);
-//   * fox-cross-yukon.jpg — Martin Lopatka, CC BY-SA 2.0, лиса-крестовка
-//     у Dawson City, Юкон;
-//   * fox-bic.jpg — Marc-Lautenbacher, CC BY-SA 4.0, Parc national du Bic,
-//     Квебек.
+// - Галерея: fox-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые fox-mousing,
+//   fox-cross-yukon и fox-bic удалены. Фото 3 (осенняя листва, светлая
+//   окраска) по виду может быть европейской лисой, а не канадской.
 
 export const RED_FOX = {
   slug: 'red-fox',
@@ -49,6 +46,7 @@ export const RED_FOX = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Red Fox/fox-hero.jpg',
+  heroVideo: '/wildlife/Red Fox/15098797 1920 1080 30Fps.mp4',
   heroCredit: 'Photo: Dennis G. Jarvis / Wikimedia Commons · CC BY-SA 2.0 · Prince Edward Island',
   description:
     "Found in every province and territory, the red fox is one of Canada's most widespread mammals — a clever, quiet hunter that can hear a mouse under the snow. Foxes are shy and harmless when left wild, but foxes that are fed quickly become bold, and that is when bites happen.",
@@ -80,36 +78,42 @@ export const RED_FOX = {
     cards: [
       {
         title: 'The Mousing Pounce',
+        image: '/wildlife/Red Fox/fox-pounce.png',
         icon: 'ArrowDown',
         description:
           'A fox listens for a mouse moving under grass or snow, then leaps high and pounces nose-first to pin it down.',
       },
       {
         title: 'Incredible Hearing',
+        image: '/wildlife/Red Fox/fox-hearing.png',
         icon: 'Ear',
         description:
           'Sharp ears, keen eyes, and a strong sense of smell let foxes find hidden prey — even a rabbit tucked out of sight.',
       },
       {
         title: 'Red, Cross Or Silver',
+        image: '/wildlife/Red Fox/fox-colours.png',
         icon: 'Eye',
         description:
           'Most are red, but some are “cross foxes” with a dark cross on the back, and some are silver — black with white-tipped hairs. All are the same species.',
       },
       {
         title: 'Dusk And Night Hunter',
+        image: '/wildlife/Red Fox/fox-night.png',
         icon: 'Moon',
         description:
           'Foxes hunt mostly around sunset, through the night, and in early morning, which is the best time to spot one.',
       },
       {
         title: 'Spring Dens',
+        image: '/wildlife/Red Fox/fox-dens.png',
         icon: 'Calendar',
         description:
           'Pups are born from March to May — usually about five — often in an old woodchuck burrow facing south. They leave the den at around three months.',
       },
       {
         title: 'Rabies Warning Signs',
+        image: '/wildlife/Red Fox/fox-rabies.png',
         icon: 'AlertTriangle',
         description:
           'A fox that seems unafraid, wanders in daylight acting strangely, or foams at the mouth may be sick. Keep away and report it.',
@@ -222,9 +226,9 @@ export const RED_FOX = {
   ],
 
   gallery: [
-    { src: '/wildlife/Red Fox/fox-mousing.jpg', credit: 'Goutham89 · CC BY-SA 4.0 · Grand Teton NP' },
-    { src: '/wildlife/Red Fox/fox-cross-yukon.jpg', credit: 'Martin Lopatka · CC BY-SA 2.0 · Dawson City, Yukon' },
-    { src: '/wildlife/Red Fox/fox-bic.jpg', credit: 'Marc-Lautenbacher · CC BY-SA 4.0 · Parc national du Bic, Quebec' },
+    '/wildlife/Red Fox/fox-gallery-1.jpg',
+    '/wildlife/Red Fox/fox-gallery-2.jpg',
+    '/wildlife/Red Fox/fox-gallery-3.jpg',
   ],
 };
 

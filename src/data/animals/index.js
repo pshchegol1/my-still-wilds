@@ -47,6 +47,7 @@ import { MULE_DEER } from './mule-deer.js';
 import { SNOWY_OWL } from './snowy-owl.js';
 import { BLUE_JAY } from './blue-jay.js';
 import { BLACK_BILLED_MAGPIE } from './black-billed-magpie.js';
+import { AMERICAN_COOT } from './american-coot.js';
 
 const ANIMALS = {
   'grizzly-bear': GRIZZLY_BEAR,
@@ -98,6 +99,7 @@ const ANIMALS = {
   'snowy-owl': SNOWY_OWL,
   'blue-jay': BLUE_JAY,
   'black-billed-magpie': BLACK_BILLED_MAGPIE,
+  'american-coot': AMERICAN_COOT,
 };
 
 export function getAnimalDetail(slug) {

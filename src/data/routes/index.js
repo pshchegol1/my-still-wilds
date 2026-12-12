@@ -3,6 +3,9 @@ import { VANCOUVER_WHISTLER_ISLAND } from './vancouver-whistler-island.js';
 import { ICEFIELDS_PARKWAY } from './icefields-parkway.js';
 import { CALGARY_WATERTON_LAKES } from './calgary-waterton-lakes.js';
 import { ROGERS_PASS_YOHO } from './rogers-pass-yoho.js';
+import { KAMLOOPS_REVELSTOKE_GLACIER } from './kamloops-revelstoke-glacier.js';
+import { BC_ROUTES } from './variants/bc-routes.js';
+import { KELOWNA_REVELSTOKE_GLACIER, VANCOUVER_REVELSTOKE_GLACIER } from './variants/bc-revelstoke-glacier.js';
 import { VANCOUVER_GULF_ISLANDS } from './vancouver-gulf-islands.js';
 import { TORONTO_BRUCE_PENINSULA } from './toronto-bruce-peninsula.js';
 import { HALIFAX_CABOT_TRAIL } from './halifax-cabot-trail.js';
@@ -40,6 +43,10 @@ const ROUTES = {
   'icefields-parkway': ICEFIELDS_PARKWAY,
   'calgary-waterton-lakes': CALGARY_WATERTON_LAKES,
   'rogers-pass-yoho': ROGERS_PASS_YOHO,
+  'kamloops-revelstoke-glacier': KAMLOOPS_REVELSTOKE_GLACIER,
+  'kelowna-revelstoke-glacier': KELOWNA_REVELSTOKE_GLACIER,
+  'vancouver-revelstoke-glacier': VANCOUVER_REVELSTOKE_GLACIER,
+  ...BC_ROUTES,
   'vancouver-gulf-islands': VANCOUVER_GULF_ISLANDS,
   'toronto-bruce-peninsula': TORONTO_BRUCE_PENINSULA,
   'halifax-cabot-trail': HALIFAX_CABOT_TRAIL,

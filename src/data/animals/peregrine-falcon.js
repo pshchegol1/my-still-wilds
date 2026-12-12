@@ -29,19 +29,19 @@
 //   странице не используются.
 //
 // МЕДИА:
-// - Видео нет: на Commons только 8-секундный ролик из Невады (мокрая
-//   птица чистит перья) — слабо для hero, не брала.
-// - peregrine-hero.jpg — Luke (iNaturalist 35648686), CC BY-SA 4.0 —
+// - Видео шапки: 19100473-Hd 1920 1080 30Fps.mp4 — видео пользователя
+//   (1920×1080, 30 к/с, 3,6 МБ); автор, место и вид не проверены, подписи
+//   нет. Раньше видео не брала: на Commons был только 8-секундный ролик из
+//   Невады (мокрая птица чистит перья).
+// - peregrine-hero.jpg (постер, пока грузится видео) — Luke (iNaturalist 35648686), CC BY-SA 4.0 —
 //   сапсан с пойманным золотым шилоклювым дятлом, Торонто (координаты
 //   43.605, -79.413), 24.03.2019.
-// - Галерея:
-//   * peregrine-humber.jpg — Mykola Swarnyk, CC BY-SA 3.0 — самец,
-//     Humber Bay Park West, Торонто (обрезано до горизонтального кадра);
-//   * peregrine-windsor.jpg — Dennis Branson, public domain — взрослый
-//     сапсан на мосту Ambassador Bridge, Виндзор, Онтарио, 2010
-//     (маленькое разрешение, 683 px);
-//   * peregrine-flight.jpg — Yellowstone National Park (NPS), public
-//     domain — сапсан в полёте (США).
+// - Галерея: три фото пользователя (peregrine-gallery-1..3.jpg), подписей
+//   нет (автор, место и лицензия неизвестны). Фото 1 (сапсан с добычей —
+//   куропаткой на берёзовом бревне), по виду, может быть снято в Европе или
+//   на сокольничьей площадке. Старые peregrine-humber.jpg (Mykola Swarnyk),
+//   peregrine-windsor.jpg (Dennis Branson) и peregrine-flight.jpg (NPS)
+//   удалены.
 // - Отклонено: "Faucon pèlerin" Christian Fritschi — птица "Spirit" из
 //   вольера (неволя).
 
@@ -52,6 +52,7 @@ export const PEREGRINE_FALCON = {
   tag: 'Safe To Observe — Give Nest Cliffs Space',
   level: 'safe',
   image: '/wildlife/Peregrine Falcon/peregrine-hero.jpg',
+  heroVideo: '/wildlife/Peregrine Falcon/19100473-Hd 1920 1080 30Fps.mp4',
   heroCredit: 'Photo: Luke / iNaturalist · CC BY-SA 4.0 · Toronto, Ontario',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
@@ -226,9 +227,9 @@ export const PEREGRINE_FALCON = {
   ],
 
   gallery: [
-    { src: '/wildlife/Peregrine Falcon/peregrine-humber.jpg', credit: 'Mykola Swarnyk · CC BY-SA 3.0 · Toronto, Ontario' },
-    { src: '/wildlife/Peregrine Falcon/peregrine-windsor.jpg', credit: 'Dennis Branson · Public domain · Windsor, Ontario' },
-    { src: '/wildlife/Peregrine Falcon/peregrine-flight.jpg', credit: 'Yellowstone National Park (NPS) · Public domain' },
+    '/wildlife/Peregrine Falcon/peregrine-gallery-1.jpg',
+    '/wildlife/Peregrine Falcon/peregrine-gallery-2.jpg',
+    '/wildlife/Peregrine Falcon/peregrine-gallery-3.jpg',
   ],
 };
 

@@ -83,6 +83,7 @@ export const WINNIPEG_RIDING_MOUNTAIN = {
     {
       name: 'Winnipeg',
       km: 0,
+      image: '/route-stops/winnipeg.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Winnipeg skyline snowy.jpg (https://commons.wikimedia.org/wiki/File:Winnipeg_skyline_snowy.jpg)
       icon: '🏙️',
       text: 'Starting point. Head west on the Trans-Canada — the first hour is as flat as Canada gets.',
     },

@@ -96,6 +96,7 @@ export const ICEFIELDS_PARKWAY = {
     {
       name: 'Peyto Lake Viewpoint',
       km: 103,
+      image: '/route-stops/peyto-lake-viewpoint.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Peyto Lake, Canada.jpg (https://commons.wikimedia.org/wiki/File:Peyto_Lake,_Canada.jpg)
       icon: '🏔️',
       text: "Peyto Lake's wolf-head shape is one of the most photographed views in the Rockies. The short paved path from the parking lot is easy, but the lot fills fast.",
     },

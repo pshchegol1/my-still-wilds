@@ -8,11 +8,14 @@ import { CANMORE_JASPER_EXPLORER } from '../explorer/canmore-jasper.js';
 import { LETHBRIDGE_JASPER_EXPLORER } from '../explorer/lethbridge-jasper.js';
 import { RED_DEER_JASPER_EXPLORER } from '../explorer/red-deer-jasper.js';
 
+import { ROUTE_NOTES } from './ab-notes.js';
+
 const BASE = 'icefields-parkway';
 
 export const EDMONTON_JASPER = {
   slug: 'edmonton-jasper',
   variantOf: BASE,
+  ...ROUTE_NOTES['edmonton-jasper'],
   name: 'Edmonton to Jasper',
   explorer: EDMONTON_JASPER_EXPLORER,
   description:
@@ -29,10 +32,10 @@ export const EDMONTON_JASPER = {
     { icon: 'fuel', label: 'Fuel', value: 'Easy — Edson and Hinton are full service towns. Hinton is the last cheap fuel before park prices' },
     { icon: 'cell', label: 'Cell Service', value: 'Reasonable along Hwy 16 through the towns · drops inside the park' },
     { icon: 'road', label: 'Road Type', value: 'Hwy 16, the Yellowhead · divided for the first stretch, then two-lane with passing lanes' },
-    { icon: 'winter', label: 'Winter Driving', value: 'Open year-round and the most reliable winter approach to Jasper. Still a mountain highway past Hinton — winter tires required inside the park' },
+    { icon: 'winter', label: 'Winter Driving', value: 'Open year-round and the most reliable winter approach to Jasper. Still a mountain highway past Hinton, so winter tires are strongly recommended' },
   ],
   stops: [
-    { name: 'Edmonton', km: 0, icon: '🏙️', text: 'Starting point. West on Hwy 16 — the Yellowhead runs all the way to the park gate.' },
+    { name: 'Edmonton', km: 0, image: '/route-stops/edmonton.jpg', icon: '🏙️', text: 'Starting point. West on Hwy 16 — the Yellowhead runs all the way to the park gate.' },
     { name: 'Edson', km: 202, icon: '⛽', text: 'A forestry and rail town, and the practical halfway stop. Full services and the last of the flat country.' },
     { name: 'Hinton', km: 288, icon: '🛏️', text: 'The gateway town outside the park, with cheaper beds and fuel than Jasper. The mountains are properly visible from here.' },
     { name: 'Jasper', km: 366, image: '/ab/parks/jasper.png', text: 'The townsite in the valley. Smaller and quieter than Banff, and the start of the Icefields Parkway south.' },
@@ -42,6 +45,7 @@ export const EDMONTON_JASPER = {
 export const CALGARY_JASPER = {
   slug: 'calgary-jasper',
   variantOf: BASE,
+  ...ROUTE_NOTES['calgary-jasper'],
   name: 'Calgary to Jasper',
   explorer: CALGARY_JASPER_EXPLORER,
   description:
@@ -61,9 +65,9 @@ export const CALGARY_JASPER = {
     { icon: 'winter', label: 'Winter Driving', value: 'The parkway is unserviced in winter with avalanche closures and no signal. If conditions look marginal, the Yellowhead via Edmonton is the safe alternative' },
   ],
   stops: [
-    { name: 'Calgary', km: 0, icon: '🌆', text: 'Starting point. West on the Trans-Canada — the mountains appear within twenty minutes.' },
-    { name: 'Banff', km: 129, icon: '🏔️', text: 'The first park townsite. Worth a stop, but the drive ahead is the longer commitment.' },
-    { name: 'Lake Louise', km: 187, icon: '⛽', text: 'Where the Icefields Parkway begins. Fill the tank here — this is the decision point.' },
+    { name: 'Calgary', km: 0, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Starting point. West on the Trans-Canada — the mountains appear within twenty minutes.' },
+    { name: 'Banff', km: 129, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'The first park townsite. Worth a stop, but the drive ahead is the longer commitment.' },
+    { name: 'Lake Louise', km: 187, image: '/parks/Banff National Park/Lake Louise.png', icon: '⛽', text: 'Where the Icefields Parkway begins. Fill the tank here — this is the decision point.' },
     { name: 'Saskatchewan River Crossing', km: 266, icon: '🏕️', text: 'The only services on the parkway: seasonal fuel, a café and a motel. Confirm it is open before relying on it.' },
     { name: 'Jasper', km: 420, image: '/ab/parks/jasper.png', text: 'The end of the parkway and the townsite in the valley.' },
   ],
@@ -72,6 +76,7 @@ export const CALGARY_JASPER = {
 export const CANMORE_JASPER = {
   slug: 'canmore-jasper',
   variantOf: BASE,
+  ...ROUTE_NOTES['canmore-jasper'],
   name: 'Canmore to Jasper',
   explorer: CANMORE_JASPER_EXPLORER,
   description:
@@ -88,11 +93,11 @@ export const CANMORE_JASPER = {
     { icon: 'fuel', label: 'Fuel', value: 'Canmore is the cheapest fuel on the route. Fill again at Lake Louise before the parkway — after that it is seasonal only' },
     { icon: 'cell', label: 'Cell Service', value: 'Good in Canmore and Lake Louise · nothing useful along the parkway' },
     { icon: 'road', label: 'Road Type', value: 'Trans-Canada to Lake Louise, then Hwy 93 north · two-lane for the whole parkway' },
-    { icon: 'winter', label: 'Winter Driving', value: 'Winter tires are legally required on these roads from October to April, and the parkway can close for avalanche control without much warning' },
+    { icon: 'winter', label: 'Winter Driving', value: 'Winter tires or chains are required on the Icefields Parkway from 1 November to 31 March, and it can close for avalanche control without much warning' },
   ],
   stops: [
     { name: 'Canmore', km: 0, icon: '🏘️', text: 'Starting point outside the park boundary. Fill up here — it is the last fuel below park prices.' },
-    { name: 'Lake Louise', km: 80, icon: '⛽', text: 'The junction and the last reliable fuel. The Icefields Parkway starts just north of the village.' },
+    { name: 'Lake Louise', km: 80, image: '/parks/Banff National Park/Lake Louise.png', icon: '⛽', text: 'The junction and the last reliable fuel. The Icefields Parkway starts just north of the village.' },
     { name: 'Saskatchewan River Crossing', km: 159, icon: '🏕️', text: 'Seasonal fuel, a café and a motel — the only services for 150 km in either direction.' },
     { name: 'Jasper', km: 313, image: '/ab/parks/jasper.png', text: 'The townsite at the north end of the parkway.' },
   ],
@@ -101,6 +106,7 @@ export const CANMORE_JASPER = {
 export const LETHBRIDGE_JASPER = {
   slug: 'lethbridge-jasper',
   variantOf: BASE,
+  ...ROUTE_NOTES['lethbridge-jasper'],
   name: 'Lethbridge to Jasper',
   explorer: LETHBRIDGE_JASPER_EXPLORER,
   description:
@@ -121,8 +127,8 @@ export const LETHBRIDGE_JASPER = {
   ],
   stops: [
     { name: 'Lethbridge', km: 0, icon: '🌾', text: 'Starting point in the dry south. North to Calgary first — the mountains are four hours away.' },
-    { name: 'Calgary', km: 208, icon: '🌆', text: 'Turn west onto the Trans-Canada. A reasonable place to stop before the mountain half begins.' },
-    { name: 'Banff', km: 337, icon: '🏔️', text: 'The first park townsite, and the sensible overnight if you are splitting the drive.' },
+    { name: 'Calgary', km: 208, image: '/route-stops/calgary.jpg', icon: '🌆', text: 'Turn west onto the Trans-Canada. A reasonable place to stop before the mountain half begins.' },
+    { name: 'Banff', km: 337, image: '/parks/Banff National Park/Town of Banff.png', icon: '🏔️', text: 'The first park townsite, and the sensible overnight if you are splitting the drive.' },
     { name: 'Saskatchewan River Crossing', km: 472, icon: '⛽', text: 'The only services on the parkway, and seasonal. Do not arrive here needing fuel.' },
     { name: 'Jasper', km: 627, image: '/ab/parks/jasper.png', text: 'The far end of the Rockies from where you started.' },
   ],
@@ -131,6 +137,7 @@ export const LETHBRIDGE_JASPER = {
 export const RED_DEER_JASPER = {
   slug: 'red-deer-jasper',
   variantOf: BASE,
+  ...ROUTE_NOTES['red-deer-jasper'],
   name: 'Red Deer to Jasper',
   explorer: RED_DEER_JASPER_EXPLORER,
   description:
@@ -150,8 +157,8 @@ export const RED_DEER_JASPER = {
     { icon: 'winter', label: 'Winter Driving', value: 'The reason to take this route in winter: no mountain pass and no parkway. Prairie ground blizzards are the one real risk' },
   ],
   stops: [
-    { name: 'Red Deer', km: 0, icon: '🏙️', text: 'Starting point. North on the QEII rather than west — the long way round is the sensible way.' },
-    { name: 'Edmonton', km: 154, icon: '🌆', text: 'Where the route turns west onto Hwy 16. Last big-city services before the forestry country.' },
+    { name: 'Red Deer', km: 0, image: '/route-stops/red-deer.jpg', icon: '🏙️', text: 'Starting point. North on the QEII rather than west — the long way round is the sensible way.' },
+    { name: 'Edmonton', km: 154, image: '/route-stops/edmonton.jpg', icon: '🌆', text: 'Where the route turns west onto Hwy 16. Last big-city services before the forestry country.' },
     { name: 'Edson', km: 355, icon: '⛽', text: 'A forestry and rail town, and the natural break on the western half.' },
     { name: 'Hinton', km: 441, icon: '🛏️', text: 'The gateway town outside the park, with cheaper beds and fuel than Jasper itself.' },
     { name: 'Jasper', km: 520, image: '/ab/parks/jasper.png', text: 'The townsite in the valley, at the end of a long but easy drive.' },

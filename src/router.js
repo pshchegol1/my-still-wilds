@@ -5,7 +5,10 @@ import { useEffect, useState } from 'react';
 
 const ROUTE_CHANGE = 'stillwilds:routechange';
 
-export function navigate(path) {
+// opts.cardSlug — карточка животного, с которой уходим (чтобы вернуться к ней);
+// opts.restore — { y, slug }: куда прокрутить страницу, на которую приходим
+// (кнопка «назад» со страницы животного).
+export function navigate(path, opts = {}) {
   if (window.location.pathname === path) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return;
@@ -14,7 +17,23 @@ export function navigate(path) {
   // так "назад"-кнопки вида AnimalPage могут вернуть туда, откуда
   // реально кликнули карточку, а не на жестко прописанный маршрут.
   const from = window.location.pathname + window.location.hash;
-  window.history.pushState({ from }, '', path);
+  const fromY = window.scrollY;
+  // Позиция прокрутки и карточка — в текущую запись: кнопка «назад» браузера
+  // вернёт страницу ровно туда, где её оставили.
+  try {
+    window.history.replaceState(
+      { ...window.history.state, scrollY: fromY, cardSlug: opts.cardSlug ?? null },
+      '',
+    );
+  } catch {
+    // history недоступна — просто идём дальше
+  }
+  const state = { from, fromY, fromSlug: opts.cardSlug ?? null };
+  if (opts.restore) {
+    state.restoreY = opts.restore.y;
+    state.restoreSlug = opts.restore.slug;
+  }
+  window.history.pushState(state, '', path);
   window.dispatchEvent(new Event(ROUTE_CHANGE));
   // Наверх прокручиваем не здесь, а в момент подмены страницы (Root),
   // иначе фон уезжает еще до того, как старая страница погасла.
@@ -24,6 +43,14 @@ export function navigate(path) {
 // страницу (сохранено в history.state при навигации), иначе — fallback.
 export function getBackPath(fallback) {
   return window.history.state?.from || fallback;
+}
+
+// Позиция страницы, с которой пришли (прокрутка и карточка животного) —
+// передаётся в navigate(..., { restore }), чтобы «назад» вернул на то же место.
+export function getBackRestore() {
+  const state = window.history.state;
+  if (!state?.from) return undefined;
+  return { y: state.fromY, slug: state.fromSlug };
 }
 
 // Переход с карточки животного на его страницу. cardEl раньше помечал
@@ -37,7 +64,7 @@ export function getBackPath(fallback) {
 // cardEl оставлен в сигнатуре для обратной совместимости вызовов.
 export function navigateToAnimal(slug, cardEl) {
   void cardEl;
-  navigate(`/wildlife/${slug}`);
+  navigate(`/wildlife/${slug}`, { cardSlug: slug });
 }
 
 export function useRoute() {

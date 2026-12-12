@@ -26,20 +26,17 @@
 //   ссылки на конкретный канадский норматив.
 //
 // МЕДИА:
-// - seal-hero.mp4 — "Eastern Pacific Harbour Seal (Phoca vitulina) on ice
-//   floe", Flickr gails_pictures, Wikimedia Commons, CC BY 2.0 — дикий
-//   тюлень на льдине, Glacier Bay (Аляска; тот же тихоокеанский подвид,
-//   что в BC). Первые 22 секунды.
+// - 15402690 3840 2160 30Fps.mp4 — видео от пользователя (4K); автор и
+//   место съёмки неизвестны, поэтому подписи нет.
 // - seal-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, Тофино, о. Ванкувер.
-// - Галерея:
-//   * seal-klewnuggit.jpg — Extemporalist, CC0, Klewnuggit Inlet Marine
-//     Provincial Park, BC;
-//   * seal-pup.jpg — marneejill (Flickr, Канада), CC BY 4.0 — детёныш;
-//     точное место не указано;
-//   * seal-haulout.jpg — кадр из видео Artie Kopelman, CC BY 2.0, лежбище
-//     на песчаной косе, Брукхейвен, Нью-Йорк (США).
-//   Фото "Seal waiting to be fed" (Oak Bay) не взяла — прикормленные
-//   тюлени, ровно то, чего страница просит не делать.
+// - Галерея — три фото от пользователя (seal-gallery-1..3.jpg): тюлень на
+//   водорослях у берега, тюлень в воде, смотрит через плечо, тюлень в
+//   зеленоватой воде с лапой у морды. Автор, лицензия и место съёмки не
+//   проверены, подписей нет. ВНИМАНИЕ: на третьем фото, судя по длинной
+//   морде и крупным пятнам, скорее серый тюлень (Halichoerus grypus), а не
+//   обыкновенный; вода похожа на бассейн/вольер. Прежние файлы
+//   seal-klewnuggit/pup/haulout.jpg (Extemporalist CC0, marneejill CC BY 4.0,
+//   Artie Kopelman CC BY 2.0) удалены.
 
 export const HARBOUR_SEAL = {
   slug: 'harbour-seal',
@@ -47,10 +44,16 @@ export const HARBOUR_SEAL = {
   shortName: 'Harbour Seal',
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
+  pawTrail: true,
+  pawTrailRgb: '96, 170, 255', // как у косатки
+  pawTrailPeak: 0.18, // яркость как у косатки
+  pawTrailPrints: {
+    left: '/icons/wildlife/paw-print-bubbles-left.png',
+    right: '/icons/wildlife/paw-print-bubbles-right.png',
+  },
   image: '/wildlife/Harbour Seal/seal-hero.jpg',
-  heroVideo: '/wildlife/Harbour Seal/seal-hero.mp4',
+  heroVideo: '/wildlife/Harbour Seal/15402690 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Tofino, BC',
-  heroVideoCredit: 'Video: gails_pictures / Flickr · CC BY 2.0 · Glacier Bay, Alaska',
   description:
     "The spotted, round-headed seal of Canada's coasts, often seen resting on rocks at low tide or watching boats with big dark eyes. Harbour seals are gentle and shy — and a pup alone on the beach is usually not abandoned, just waiting for its mother.",
 
@@ -81,36 +84,42 @@ export const HARBOUR_SEAL = {
     cards: [
       {
         title: 'Hauling Out',
+        image: '/wildlife/Harbour Seal/seal-haulout.png',
         icon: 'Sun',
         description:
           'Harbour seals rest on rocks, reefs, and sandbars exposed at low tide. Resting on land is essential — every time they are scared into the water, they lose that rest.',
       },
       {
         title: 'Pups Left Alone',
+        image: '/wildlife/Harbour Seal/seal-pup.png',
         icon: 'EyeOff',
         description:
           'Mothers leave pups on the shore while they feed at sea, sometimes for up to a day. A lone pup is usually fine — people “rescuing” it is the biggest danger.',
       },
       {
         title: 'Three Canadian Subspecies',
+        image: '/wildlife/Harbour Seal/seal-subspecies.png',
         icon: 'Compass',
         description:
           'Canada has a Pacific form in BC, an Atlantic and eastern Arctic form, and a rare freshwater population in Quebec’s Lacs des Loups Marins.',
       },
       {
         title: 'Freshwater Seals',
+        image: '/wildlife/Harbour Seal/seal-freshwater.png',
         icon: 'Fish',
         description:
           'The Lacs des Loups Marins seals were cut off from the sea 3,000 to 8,000 years ago and now number only a few hundred.',
       },
       {
         title: 'Shy And Easily Spooked',
+        image: '/wildlife/Harbour Seal/seal-shy.png',
         icon: 'AlertTriangle',
         description:
           'Seals that lift their heads, stare, or shuffle toward the water are telling you that you are too close. Back off before they flush.',
       },
       {
         title: 'Protected By Law',
+        image: '/wildlife/Harbour Seal/seal-law.png',
         icon: 'ShieldCheck',
         description:
           'Canada’s Marine Mammal Regulations make it illegal to disturb seals — including feeding, touching, swimming with, or moving them.',
@@ -223,9 +232,9 @@ export const HARBOUR_SEAL = {
   ],
 
   gallery: [
-    { src: '/wildlife/Harbour Seal/seal-klewnuggit.jpg', credit: 'Extemporalist · CC0 · Klewnuggit Inlet, BC' },
-    { src: '/wildlife/Harbour Seal/seal-pup.jpg', credit: 'marneejill · CC BY 4.0' },
-    { src: '/wildlife/Harbour Seal/seal-haulout.jpg', credit: 'Artie Kopelman · CC BY 2.0 · New York' },
+    '/wildlife/Harbour Seal/seal-gallery-1.jpg',
+    '/wildlife/Harbour Seal/seal-gallery-2.jpg',
+    '/wildlife/Harbour Seal/seal-gallery-3.jpg',
   ],
 };
 

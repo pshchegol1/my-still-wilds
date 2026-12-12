@@ -41,17 +41,17 @@ export const CALGARY_ELK_ISLAND_EXPLORER = {
     // маршруту неполная, и посчитанный по ней разрыв был бы больше реального.
     items: [
     { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 0, coords: [-114.09436, 51.05281] },
-    { name: 'Costco', brand: 'Costco', town: 'Calgary', km: 23, coords: [-113.98559, 51.21144] },
-    { name: 'Esso', brand: 'Esso', town: 'Calgary', km: 47, coords: [-114.0296, 51.42563] },
-    { name: 'RaceTrac', brand: 'RaceTrac', town: 'Red Deer', km: 104, coords: [-114.03321, 51.93279] },
+    { name: 'Costco', brand: 'Costco', town: 'Balzac', km: 23, coords: [-113.98559, 51.21144] },
+    { name: 'Esso', brand: 'Esso', town: 'Crossfield', km: 47, coords: [-114.0296, 51.42563] },
+    { name: 'RaceTrac', brand: 'RaceTrac', town: 'Bowden', km: 104, coords: [-114.03321, 51.93279] },
     { name: 'Fas Gas', brand: 'Fas Gas', town: 'Red Deer', km: 147, coords: [-113.82557, 52.26272] },
-    { name: 'Esso', brand: 'Esso', town: 'Red Deer', km: 173, coords: [-113.77253, 52.46433] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Red Deer', km: 201, coords: [-113.60882, 52.67531] },
-    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Edmonton', km: 225, coords: [-113.64198, 52.89824] },
-    { name: 'Circle K', brand: 'Circle K', town: 'Edmonton', km: 272, coords: [-113.54327, 53.30992] },
+    { name: 'Esso', brand: 'Esso', town: 'Lacombe', km: 173, coords: [-113.77253, 52.46433] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Ponoka', km: 201, coords: [-113.60882, 52.67531] },
+    { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Wetaskiwin', km: 225, coords: [-113.64198, 52.89824] },
+    { name: 'Circle K', brand: 'Circle K', town: 'Leduc', km: 272, coords: [-113.54327, 53.30992] },
     { name: 'Shell', brand: 'Shell', town: 'Edmonton', km: 290, coords: [-113.49401, 53.46735] },
     { name: 'Tempo', brand: 'Tempo', town: 'Edmonton', km: 302, coords: [-113.47574, 53.54855] },
-    { name: 'Esso', brand: 'Esso', town: 'Edmonton', km: 325, coords: [-113.17386, 53.56911] },
+    { name: 'Esso', brand: 'Esso', town: 'Sherwood Park', km: 325, coords: [-113.17386, 53.56911] },
     ],
   },
 
@@ -109,6 +109,8 @@ export const CALGARY_ELK_ISLAND_EXPLORER = {
     { name: 'Days Inn', type: 'Hotel', town: 'Calgary', km: 0, coords: [-114.06038, 51.02049] },
     { name: 'Hampton', type: 'Hotel', town: 'Red Deer', km: 139, coords: [-113.81727, 52.20634] },
     { name: 'Microtel', type: 'Hotel', town: 'Red Deer', km: 139, coords: [-113.81793, 52.20539] },
+    { name: 'Delta Edmonton Centre Suite Hotel', type: 'Hotel', town: 'Edmonton', km: 300, coords: [-113.49544, 53.54364] },
+    { name: 'The Sandman Signature Edmonton Downtown Hotel', type: 'Hotel', town: 'Edmonton', km: 301, coords: [-113.49327, 53.54471] },
   ],
 
   eats: [
@@ -116,7 +118,7 @@ export const CALGARY_ELK_ISLAND_EXPLORER = {
     { name: 'Silver Dragon Restaurant', type: 'Chinese', town: 'Calgary', km: 0, coords: [-114.06228, 51.05038] },
     { name: 'The Chopped Leaf', type: 'Salad', town: 'Red Deer', km: 139, coords: [-113.81536, 52.20696] },
     { name: 'Second Cup', type: 'Café', town: 'Red Deer', km: 139, coords: [-113.81505, 52.20694] },
-    { name: 'Tim Hortons', type: 'Café', town: 'Edmonton', km: 282, coords: [-113.52897, 53.39708] },
+    { name: 'Tim Hortons', type: 'Café', town: 'Leduc', km: 282, coords: [-113.52897, 53.39708] },
   ],
 };
 

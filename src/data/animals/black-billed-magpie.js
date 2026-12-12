@@ -27,18 +27,20 @@
 //   в этих источниках НЕ указаны, на странице не использую.
 //
 // МЕДИА:
-// - magpie-hero.mp4 — "Black-billed magpie (Pica hudsonia) in Colorado",
-//   mark byzewski, CC BY 2.0 — Колорадо-Спрингс (США), сорока кричит на
-//   столбе; первые 20 с. Канадских видео на Commons нет.
+// - Видео шапки: `14985021-Uhd 3840 2160 60Fps.mp4` — ролик пользователя,
+//   автор и место съёмки неизвестны, подписи нет. Прежний magpie-hero.mp4
+//   (mark byzewski, Колорадо) остался в папке, но не используется.
+//   Кадр отзеркален через heroZoomPan: 'scaleX(-1)' (по просьбе).
 // - magpie-hero.jpg — Chris Woodrich, CC BY-SA 4.0 — Mount Royal
 //   University, Калгари, 2025.
 // - Карточка (magpie-card.jpg) — Charles J. Sharp, CC BY-SA 4.0 — Lake
 //   Louise, Альберта.
-// - Галерея (все Канада):
-//   * magpie-edmonton.jpg — Rhododendrites, CC BY-SA 4.0 — Эдмонтон;
-//   * magpie-saskatoon.jpg — Ryan Hodnett, CC BY-SA 4.0 — Саскатун;
-//   * magpie-nest.jpg — Grungaloo, CC BY-SA 4.0 — гнездо, Калгари
-//     (по координатам), ноябрь 2023.
+// - Галерея: magpie-gallery-1..3.jpg — фото пользователя, автор, место и
+//   лицензия неизвестны, подписей нет. Файлы обрезаны до 2:1 с птицей в
+//   кадре. 1 — молодая сорока на ветке, 2 — на бревне, 3 — на кормушке с
+//   семенами. Фото 2 и 3 могут быть обыкновенной сорокой (Pica pica,
+//   Евразия): по одному кадру от Pica hudsonia не отличить.
+//   Старые magpie-edmonton/saskatoon/nest.jpg удалены.
 
 export const BLACK_BILLED_MAGPIE = {
   slug: 'black-billed-magpie',
@@ -47,9 +49,10 @@ export const BLACK_BILLED_MAGPIE = {
   tag: 'Safe To Observe — A Clever Neighbour',
   level: 'safe',
   image: '/wildlife/Black-billed Magpie/magpie-hero.jpg',
-  heroVideo: '/wildlife/Black-billed Magpie/magpie-hero.mp4',
+  heroVideo: '/wildlife/Black-billed Magpie/14985021-Uhd 3840 2160 60Fps.mp4',
+  // Видео и постер отзеркалены по горизонтали, чтобы птица была слева.
+  heroZoomPan: 'scaleX(-1)',
   heroCredit: 'Photo: Chris Woodrich / Wikimedia Commons · CC BY-SA 4.0 · Calgary, Alberta',
-  heroVideoCredit: 'Video: mark byzewski / Wikimedia Commons · CC BY 2.0 · Colorado',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "Black, white, and shimmering blue-green — Canada's only magpie. Once tied to the great bison herds, magpies now thrive in prairie towns, farmyards, and city parks from Yukon to Manitoba, building huge domed nests of sticks and picking ticks off moose and elk.",
@@ -223,9 +226,9 @@ export const BLACK_BILLED_MAGPIE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Black-billed Magpie/magpie-edmonton.jpg', credit: 'Rhododendrites · CC BY-SA 4.0 · Edmonton, Alberta' },
-    { src: '/wildlife/Black-billed Magpie/magpie-saskatoon.jpg', credit: 'Ryan Hodnett · CC BY-SA 4.0 · Saskatoon, Saskatchewan' },
-    { src: '/wildlife/Black-billed Magpie/magpie-nest.jpg', credit: 'Grungaloo · CC BY-SA 4.0 · Calgary, Alberta' },
+    '/wildlife/Black-billed Magpie/magpie-gallery-1.jpg',
+    '/wildlife/Black-billed Magpie/magpie-gallery-2.jpg',
+    '/wildlife/Black-billed Magpie/magpie-gallery-3.jpg',
   ],
 };
 

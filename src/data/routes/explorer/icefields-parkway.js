@@ -41,6 +41,8 @@ export const ICEFIELDS_PARKWAY_EXPLORER = {
     longestGapKm: 140,
     items: [
       { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 1, coords: [-115.57419, 51.17871], note: 'Last guaranteed stop before Lake Louise' },
+      { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Banff', km: 1, coords: [-115.57419, 51.17871] },
+      { name: 'Shell', brand: 'Shell', town: 'Banff', km: 1, coords: [-115.56578, 51.18261] },
       { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Lake Louise', km: 58, coords: [-116.1761, 51.42486], note: 'Fill up here — nothing else for 140 km', warn: true },
       { name: 'Shell', brand: 'Shell', town: 'Lake Louise', km: 58, coords: [-116.17737, 51.42638] },
       { name: 'The Crossing Resort', brand: 'Independent', town: 'Saskatchewan River Crossing', km: 140, coords: [-116.74604, 51.97346], note: 'The only pump on the Parkway itself — seasonal hours, don’t assume it’s open late', warn: true },
@@ -81,7 +83,7 @@ export const ICEFIELDS_PARKWAY_EXPLORER = {
         level: 'fair',
         title: 'Drive With Care',
         items: [
-          'October – May: winter tires mandatory on this stretch, Oct 1 – Apr 30',
+          'Winter: tires or chains are required on the parkway 1 Nov – 31 Mar (some Parks Canada pages say 1 Apr, check the notice)',
           'Dawn and dusk: bighorn sheep and mountain goats are frequently right on the shoulder',
           'Snow is possible at Bow Summit (2,068m) in any month, including July',
         ],
@@ -107,6 +109,8 @@ export const ICEFIELDS_PARKWAY_EXPLORER = {
     { name: 'King Edward Hotel', type: 'Hotel', town: 'Banff', km: 0, coords: [-115.57119, 51.17653] },
     { name: 'The Post Hotel & Spa', type: 'Hotel', town: 'Lake Louise', km: 58, coords: [-116.18104, 51.42658] },
     { name: 'Astoria Hotel', type: 'Hotel', town: 'Jasper', km: 299, coords: [-118.0796, 52.87869], note: 'Historic, right in the townsite' },
+    { name: 'Athabasca Hotel', type: 'Hotel', town: 'Jasper', km: 299, coords: [-118.08169, 52.87661] },
+    { name: 'Couture\'s', type: 'Hotel', town: 'Jasper', km: 299, coords: [-118.08567, 52.87208] },
   ],
 
   eats: [

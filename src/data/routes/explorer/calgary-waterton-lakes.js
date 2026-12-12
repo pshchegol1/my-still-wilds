@@ -45,8 +45,11 @@ export const CALGARY_WATERTON_LAKES_EXPLORER = {
       { name: 'Shell', brand: 'Shell', town: 'Calgary', km: 0, coords: [-114.07377, 51.03757] },
       { name: 'Chevron', brand: 'Chevron', town: 'Calgary', km: 0, coords: [-114.08206, 51.03938] },
       { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Calgary', km: 0, coords: [-114.07107, 51.0356] },
+      { name: 'Petro-Canada', brand: 'Petro-Canada', town: 'Fort Macleod', km: 205, coords: [-113.41388, 49.72211] },
+      { name: 'Shell', brand: 'Shell', town: 'Fort Macleod', km: 206, coords: [-113.39623, 49.72509] },
       { name: 'Pincher Creek Co-Op', brand: 'Co-op', town: 'Pincher Creek', km: 257, coords: [-113.94885, 49.49435], note: 'Fill up here — last stop for 57 km', warn: true },
       { name: 'Shell', brand: 'Shell', town: 'Pincher Creek', km: 257, coords: [-113.94864, 49.49504] },
+      { name: 'Independent', brand: 'Independent', town: 'Waterton Park', km: 314, coords: [-113.90768, 49.05267] },
     ],
   },
 
@@ -107,14 +110,16 @@ export const CALGARY_WATERTON_LAKES_EXPLORER = {
     { name: 'Courtyard by Marriott Calgary Downtown', type: 'Hotel', town: 'Calgary', km: 0, coords: [-114.07317, 51.04852] },
     { name: 'Calgary Marriott Downtown Hotel', type: 'Hotel', town: 'Calgary', km: 1, coords: [-114.06261, 51.04498] },
     { name: 'Super 8', type: 'Motel', town: 'Pincher Creek', km: 257, coords: [-113.94673, 49.49623] },
+    { name: 'Crandell Mountain Lodge', type: 'Hotel', town: 'Waterton Park', km: 314, coords: [-113.91132, 49.05526] },
+    { name: 'Northland Lodge', type: 'Hotel', town: 'Waterton Park', km: 316, coords: [-113.91642, 49.0501] },
   ],
 
   eats: [
     { name: 'Rendezvous Cafe', type: 'Café', town: 'Calgary', km: 0, coords: [-114.08665, 51.04799] },
     { name: 'Higher Ground', type: 'Café', town: 'Calgary', km: 0, coords: [-114.08778, 51.05262] },
     { name: "Luigi's Pizza & Steakhouse", type: 'Restaurant', town: 'Pincher Creek', km: 257, coords: [-113.94677, 49.49691] },
-    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton townsite', km: 314, coords: [-113.90664, 49.05197] },
-    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton townsite', km: 314, coords: [-113.90656, 49.05204] },
+    { name: 'Lakeside Chophouse', type: 'Restaurant', town: 'Waterton Park', km: 314, coords: [-113.90664, 49.05197] },
+    { name: 'Fireside Lounge', type: 'Restaurant', town: 'Waterton Park', km: 314, coords: [-113.90656, 49.05204] },
   ],
 };
 

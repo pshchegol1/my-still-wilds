@@ -90,6 +90,7 @@ export const CALGARY_WATERTON_LAKES = {
     {
       name: 'Head-Smashed-In Buffalo Jump',
       km: 184,
+      image: '/route-stops/head-smashed-in-buffalo-jump.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Head-Smashed-In.jpg (https://commons.wikimedia.org/wiki/File:Head-Smashed-In.jpg)
       icon: '🪶',
       cultural: true,
       text: 'The authentic stop on this route — see the Culture section above. Worth 1.5–2 hours, and the reason this drive is 331 km instead of 271.',
@@ -109,6 +110,7 @@ export const CALGARY_WATERTON_LAKES = {
     {
       name: 'Waterton Townsite & Prince of Wales Hotel',
       km: 315,
+      image: '/route-stops/waterton-prince-of-wales-hotel.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:Waterton lakes national park prince of Wales hotel.jpg (https://commons.wikimedia.org/wiki/File:Waterton_lakes_national_park_prince_of_Wales_hotel.jpg)
       icon: '🏨',
       text: 'The historic 1927 hotel sits on a windswept bluff above the lake — one of the most photographed views in Alberta, even from the parking lot.',
     },

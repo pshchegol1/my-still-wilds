@@ -614,6 +614,7 @@ export default function ProvincePage({ province }) {
               return (
                 <article
                   key={animal.name}
+                  data-animal-card={hasDetail ? slug : undefined}
                   onClick={hasDetail ? (e) => navigateToAnimal(slug, e.currentTarget) : undefined}
                   className={`glass glass--sm rounded-2xl p-5 text-center transition-all duration-300 hover:-translate-y-1 ${hasDetail ? 'cursor-pointer' : ''}`}
                   style={{ '--glass-tint': glassTint }}

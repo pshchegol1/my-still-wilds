@@ -85,6 +85,7 @@ export const QUEBEC_CITY_FORILLON = {
     {
       name: 'Québec City',
       km: 0,
+      image: '/route-stops/quebec-city-chateau-frontenac.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Chateau Frontenac illuminated at night in Quebec City.jpg (https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_illuminated_at_night_in_Quebec_City.jpg)
       icon: '🏛️',
       text: 'Starting point. Cross to the south shore and settle in on Autoroute 20 — the fast part is the first two hours.',
     },
@@ -103,6 +104,7 @@ export const QUEBEC_CITY_FORILLON = {
     {
       name: 'Sainte-Anne-des-Monts',
       km: 498,
+      image: '/route-stops/sainte-anne-des-monts.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Église de Sainte-Anne-des-Monts and the St. Lawrence from Route du Parc, Sainte-Anne-des-Monts, Quebec.jpg (https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Sainte-Anne-des-Monts_and_the_St._Lawrence_from_Route_du_Parc,_Sainte-Anne-des-Monts,_Quebec.jpg)
       icon: '⛰️',
       text: 'The gateway to the Chic-Chocs and Parc national de la Gaspésie, where the mountains come down to the road. Last town of real size before the tip.',
     },

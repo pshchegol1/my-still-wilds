@@ -24,16 +24,16 @@
 //   фото/видео с Commons (Аляска, Тонга); формулировки осторожные.
 //
 // МЕДИА:
-// - humpback-hero.mp4 — "Humpback whale lobtailing in slow motion",
-//   Giles Laurent, Wikimedia Commons, CC BY-SA 4.0 — горбач бьёт хвостом
-//   по воде, замедленная съёмка, Ísafjarðardjúp (Исландия); 4K → 1600 px.
-//   Дрон-видео NOAA (Гавайи) не взяла — служебная надпись в кадре.
-// - humpback-hero.jpg — Buiobuione, CC BY-SA 4.0, хвост горбача, BC.
-// - Галерея:
-//   * humpback-fluke.jpg — Buiobuione, CC BY-SA 4.0, BC;
-//   * humpback-calm.jpg — Buiobuione, CC BY-SA 4.0, BC;
-//   * humpback-bubblenet.jpg — Evadb, public domain, кормёжка
-//     "пузырьковой сетью", Lynn Canal у Джуно (Аляска).
+// - Шапка: фото пользователя humpback-hero-photo.jpg (2400 px), подписи нет
+//   (автор и место неизвестны). ВНИМАНИЕ: на фото белуха в аквариуме, а не
+//   горбач — сообщено пользователю. heroVideo отключён; файлы
+//   11279748-Hd 1920 1080 30Fps.mp4 (видео пользователя), humpback-hero.mp4
+//   и humpback-hero.jpg (Buiobuione) лежат на диске, не используются.
+// - Галерея: три фото пользователя (humpback-gallery-1..3.jpg), подписей
+//   нет (автор, место и лицензия неизвестны; фото 3, похоже, снято под водой
+//   в тропиках, например у Тонги — не в канадских водах). Старые
+//   humpback-fluke.jpg, humpback-calm.jpg (Buiobuione) и
+//   humpback-bubblenet.jpg (Evadb) удалены.
 
 export const HUMPBACK_WHALE = {
   slug: 'humpback-whale',
@@ -41,10 +41,7 @@ export const HUMPBACK_WHALE = {
   shortName: 'Humpback',
   tag: 'Safe To Observe — From A Boat, At A Distance',
   level: 'safe',
-  image: '/wildlife/Humpback Whale/humpback-hero.jpg',
-  heroVideo: '/wildlife/Humpback Whale/humpback-hero.mp4',
-  heroCredit: 'Photo: Buiobuione / Wikimedia Commons · CC BY-SA 4.0 · British Columbia',
-  heroVideoCredit: 'Video: Giles Laurent / Wikimedia Commons · CC BY-SA 4.0 · Iceland',
+  image: '/wildlife/Humpback Whale/humpback-hero-photo.jpg',
   heroTitleSize: 'clamp(40px, 3.6vw, 56px)',
   description:
     "The acrobat of the open ocean — a 40-tonne whale that leaps clear of the water, slaps its giant flippers, and sings long, haunting songs. Humpbacks were hunted almost to extinction, but they have made a remarkable comeback along both of Canada's coasts.",
@@ -218,9 +215,9 @@ export const HUMPBACK_WHALE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Humpback Whale/humpback-fluke.jpg', credit: 'Buiobuione · CC BY-SA 4.0 · British Columbia' },
-    { src: '/wildlife/Humpback Whale/humpback-bubblenet.jpg', credit: 'Evadb · Public domain · Bubble-net feeding, Alaska' },
-    { src: '/wildlife/Humpback Whale/humpback-calm.jpg', credit: 'Buiobuione · CC BY-SA 4.0 · British Columbia' },
+    '/wildlife/Humpback Whale/humpback-gallery-1.jpg',
+    '/wildlife/Humpback Whale/humpback-gallery-2.jpg',
+    '/wildlife/Humpback Whale/humpback-gallery-3.jpg',
   ],
 };
 

@@ -23,19 +23,15 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - afox-hero.mp4 — "Arctic fox (Vulpes lagopus)", Emma (Flickr),
-//   Wikimedia Commons, CC BY-SA 2.0 — дикий песец на снегу среди валунов,
-//   Гудзонов залив (Канада); 13 с, исходник 1270x720.
+// - 12427830-Uhd 3840 2160 60Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый afox-hero.mp4
+//   удалён.
 // - afox-hero.jpg — "Arctic fox" (6357363241), Emma (Flickr), CC BY 2.0 —
 //   из той же серии снимков, точное место в описании файла не указано.
-// - Галерея:
-//   * afox-banks.jpg — Stephan Sprinz, CC BY 4.0, летний мех, у Sachs
-//     Harbour, о. Банкс (Канада);
-//   * afox-quttinirpaaq.jpg — Ansgar Walk, CC BY-SA 2.5, Quttinirpaaq NP,
-//     Нунавут (Канада);
-//   * afox-morphs.jpg — Jonatan Pie (Unsplash), CC0 — белая и голубая
-//     морфы рядом, Исландия.
-//   Фото из зоопарков (Oaklawn Farm, Parc Omega, Skansen и др.) не брала.
+// - Галерея: afox-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые afox-banks,
+//   afox-quttinirpaaq и afox-morphs удалены. Фото 1 (два песца играют у
+//   будки/норы) по виду может быть снято в вольере или зоопарке.
 
 export const ARCTIC_FOX = {
   slug: 'arctic-fox',
@@ -44,9 +40,8 @@ export const ARCTIC_FOX = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Arctic Fox/afox-hero.jpg',
-  heroVideo: '/wildlife/Arctic Fox/afox-hero.mp4',
+  heroVideo: '/wildlife/Arctic Fox/12427830-Uhd 3840 2160 60Fps.mp4',
   heroCredit: 'Photo: Emma / Flickr · CC BY 2.0',
-  heroVideoCredit: 'Video: Emma / Wikimedia Commons · CC BY-SA 2.0 · Hudson Bay, Canada',
   description:
     "Canada's smallest wild canid, built for the coldest places on Earth. Snow-white in winter and brown in summer, arctic foxes live on lemmings, follow polar bears across the sea ice, and raise litters that average about 11 pups. Curious, but wild — never feed one.",
 
@@ -77,36 +72,42 @@ export const ARCTIC_FOX = {
     cards: [
       {
         title: 'Two Coats A Year',
+        image: '/wildlife/Arctic Fox/afox-coats.png',
         icon: 'Calendar',
         description:
           'A thick white coat hides them in winter snow. In late spring they moult into a thinner brown-and-grey summer coat.',
       },
       {
         title: 'White Or Blue',
+        image: '/wildlife/Arctic Fox/afox-blue.png',
         icon: 'Eye',
         description:
           'A few arctic foxes are a dark blue-grey all year. In Canada they are rare — seldom more than 5% — but common in Greenland.',
       },
       {
         title: 'Lemming Hunters',
+        image: '/wildlife/Arctic Fox/afox-lemming.png',
         icon: 'ArrowDown',
         description:
           'On the tundra, lemmings make up almost the whole diet. Parents may hunt 10 to 15 times a night, bringing back several lemmings each trip.',
       },
       {
         title: 'Shadowing Polar Bears',
+        image: '/wildlife/Arctic Fox/afox-bears.png',
         icon: 'Footprints',
         description:
           'In winter, coastal foxes travel out onto the sea ice and often follow polar bears to scavenge what is left of their seal kills.',
       },
       {
         title: 'Ancient Dens',
+        image: '/wildlife/Arctic Fox/afox-den.png',
         icon: 'DoorOpen',
         description:
           'Some dens are used for centuries — up to 300 years old, with as many as 100 entrances.',
       },
       {
         title: 'Boom And Bust',
+        image: '/wildlife/Arctic Fox/afox-boom.png',
         icon: 'UsersThreeIcon',
         description:
           'Litters average about 11 pups. When lemmings boom every 3–4 years, fox numbers can jump 10 to 20 times — then crash.',
@@ -219,9 +220,9 @@ export const ARCTIC_FOX = {
   ],
 
   gallery: [
-    { src: '/wildlife/Arctic Fox/afox-banks.jpg', credit: 'Stephan Sprinz · CC BY 4.0 · Banks Island, NWT' },
-    { src: '/wildlife/Arctic Fox/afox-quttinirpaaq.jpg', credit: 'Ansgar Walk · CC BY-SA 2.5 · Quttinirpaaq NP, Nunavut' },
-    { src: '/wildlife/Arctic Fox/afox-morphs.jpg', credit: 'Jonatan Pie · CC0 · Iceland' },
+    '/wildlife/Arctic Fox/afox-gallery-1.jpg',
+    '/wildlife/Arctic Fox/afox-gallery-2.jpg',
+    '/wildlife/Arctic Fox/afox-gallery-3.jpg',
   ],
 };
 

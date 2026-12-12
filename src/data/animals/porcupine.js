@@ -27,17 +27,16 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - porcupine-hero.mp4 — "Erethizon dorsatum North American Porcupine
-//   Eating", Tyler Savitski, Wikimedia Commons, CC BY-SA 4.0 — дикий
-//   дикобраз ест листья, State Game Land 57, Пенсильвания (США); 4K
-//   исходник, уменьшен до 1920, первые 20 с.
+// - 16521787 1920 1080 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старые
+//   857106-Hd 1280 720 30Fps.mp4 и porcupine-hero.mp4 (Tyler Savitski) на
+//   диске остались, но не используются.
 // - porcupine-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, Yoho NP, BC.
-// - Галерея (все Канада):
-//   * porcupine-quills.jpg — Charles J. Sharp, CC BY-SA 4.0, иглы со
-//     спины, Yoho NP;
-//   * porcupine-tree.jpg — D. Gordon E. Robertson, CC BY-SA 3.0, спит на
-//     дереве, Оттава;
-//   * porcupine-calgary.jpg — David A Mitchell (Калгари), CC BY 2.0.
+// - Галерея: porcupine-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые porcupine-quills,
+//   porcupine-tree и porcupine-calgary удалены. По виду фото 1 и 3 — не
+//   североамериканский дикобраз (длинные чёрно-белые иглы, зоопарк или
+//   тропики), фото 2 — похоже на него.
 
 export const PORCUPINE = {
   slug: 'porcupine',
@@ -46,9 +45,10 @@ export const PORCUPINE = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Porcupine/porcupine-hero.jpg',
-  heroVideo: '/wildlife/Porcupine/porcupine-hero.mp4',
+  heroVideo: '/wildlife/Porcupine/16521787 1920 1080 30Fps.mp4',
+  // Видео сдвинуто вверх, чтобы зверь не уходил за заголовок.
+  heroZoomPan: 'translateY(-7%)',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Yoho NP, BC',
-  heroVideoCredit: 'Video: Tyler Savitski / Wikimedia Commons · CC BY-SA 4.0',
   description:
     "Canada's second-largest rodent wears a coat of more than 30,000 barbed quills. Porcupines are slow, peaceful plant-eaters — they can't throw their quills, but anyone who gets too close, especially a curious dog, can end up with a face full of them.",
 
@@ -79,36 +79,42 @@ export const PORCUPINE = {
     cards: [
       {
         title: '30,000 Barbed Quills',
+        image: '/wildlife/Porcupine/porcupine-quills.png',
         icon: 'ShieldCheck',
         description:
           'Each quill ends in tiny barbs that swell once inside flesh, working the quill deeper. Lost quills are simply replaced.',
       },
       {
         title: 'They Can’t Throw Quills',
+        image: '/wildlife/Porcupine/porcupine-tail.png',
         icon: 'XCircle',
         description:
           'Quills come loose when the porcupine lashes its tail, which can make them look like they are flying — but they are never shot out.',
       },
       {
         title: 'Warning Show',
+        image: '/wildlife/Porcupine/porcupine-warning.png',
         icon: 'Volume2',
         description:
           'A threatened porcupine hunches up, tucks its head, turns its back, stamps its feet, and chatters its teeth. That is your signal to leave.',
       },
       {
         title: 'Bark Eater And Climber',
+        image: '/wildlife/Porcupine/porcupine-bark.png',
         icon: 'ArrowDown',
         description:
           'In winter porcupines live on inner tree bark, and they climb well thanks to padded, gripping hind feet.',
       },
       {
         title: 'Craving Salt',
+        image: '/wildlife/Porcupine/porcupine-salt.png',
         icon: 'AlertTriangle',
         description:
           'Porcupines gnaw wood, leather, bones, and shed antlers — likely for salt. Sweaty tool handles, boots, and packs can be targets.',
       },
       {
         title: 'Born With Soft Quills',
+        image: '/wildlife/Porcupine/porcupine-soft.png',
         icon: 'Calendar',
         description:
           'A single baby is born in spring with soft quills that harden within hours, and it can climb after a couple of days.',
@@ -221,9 +227,9 @@ export const PORCUPINE = {
   ],
 
   gallery: [
-    { src: '/wildlife/Porcupine/porcupine-quills.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Yoho NP, BC' },
-    { src: '/wildlife/Porcupine/porcupine-tree.jpg', credit: 'D. Gordon E. Robertson · CC BY-SA 3.0 · Ottawa' },
-    { src: '/wildlife/Porcupine/porcupine-calgary.jpg', credit: 'David A Mitchell · CC BY 2.0' },
+    '/wildlife/Porcupine/porcupine-gallery-1.jpg',
+    '/wildlife/Porcupine/porcupine-gallery-2.jpg',
+    '/wildlife/Porcupine/porcupine-gallery-3.jpg',
   ],
 };
 

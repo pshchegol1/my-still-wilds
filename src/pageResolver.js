@@ -27,6 +27,7 @@ const PAGES = {
   totemPoles: () => import('./pages/TotemPolesPage.jsx'),
   map: () => import('./pages/MapPage.jsx'),
   roadTrips: () => import('./pages/RoadTripsPage.jsx'),
+  tripPlans: () => import('./pages/TripPlansPage.jsx'),
   moderation: () => import('./pages/ModerationPage.jsx'),
   animal: () => import('./pages/AnimalPage.jsx'),
   park: () => import('./pages/ParkPage.jsx'),
@@ -45,6 +46,7 @@ const STATIC_PATHS = {
   '/totem-poles': PAGES.totemPoles,
   '/map': PAGES.map,
   '/road-trips': PAGES.roadTrips,
+  '/trip-plans': PAGES.tripPlans,
   '/moderation': PAGES.moderation,
 };
 

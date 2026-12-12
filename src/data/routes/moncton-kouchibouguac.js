@@ -85,12 +85,14 @@ export const MONCTON_KOUCHIBOUGUAC = {
     {
       name: 'Moncton',
       km: 0,
+      image: '/route-stops/moncton.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Common tansy (Tanacetum vulgare) along the Petitcodiac River looking upstream toward downtown Moncton at low tide, Moncton, New Brunswick.jpg (https://commons.wikimedia.org/wiki/File:Common_tansy_(Tanacetum_vulgare)_along_the_Petitcodiac_River_looking_upstream_toward_downtown_Moncton_at_low_tide,_Moncton,_New_Brunswick.jpg)
       icon: '🏙️',
       text: 'Starting point. Head east on Route 15 toward the strait — the shore changes character within half an hour.',
     },
     {
       name: 'Shediac',
       km: 26,
+      image: '/route-stops/shediac.jpg', // Wikimedia Commons, Public domain, без требования указывать автора: File:480 - Shediac NB.JPG (https://commons.wikimedia.org/wiki/File:480_-_Shediac_NB.JPG)
       icon: '🦞',
       text: 'The self-declared lobster capital of the world, with the giant lobster sculpture to prove it. Parlee Beach here is the busiest in the province.',
     },

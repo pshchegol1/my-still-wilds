@@ -15,6 +15,9 @@
 .atmosphere[data-theme='newsletter'] { --atm-rim: rgba(160, 120, 230, 0.6); --atm-glow: rgba(160, 120, 230, 0.26); }
 .atmosphere[data-theme='caution'] { --atm-rim: rgba(224, 184, 74, 0.62); --atm-glow: rgba(224, 184, 74, 0.24); }
 
+/* Жёлтый «как у GUIDE» в заголовке Hiker's Guide (#F0B828): горы и сияние этой страницы — одного цвета на всех разделах. */
+.atmosphere[data-theme='guide'] { --atm-rim: rgba(240, 184, 40, 0.62); --atm-glow: rgba(240, 184, 40, 0.24); }
+
 /* --- Сияние: четыре слоя, перетекающие друг в друга по opacity --- */
 .atmosphere__aurora {
   position: absolute;
@@ -55,6 +58,7 @@
 }
 .atmosphere[data-theme='provinces'] .atmosphere__aurora--provinces,
 .atmosphere[data-theme='caution'] .atmosphere__aurora--caution,
+.atmosphere[data-theme='guide'] .atmosphere__aurora--caution,
 .atmosphere[data-theme='wildlife'] .atmosphere__aurora--wildlife,
 .atmosphere[data-theme='parks'] .atmosphere__aurora--parks,
 .atmosphere[data-theme='newsletter'] .atmosphere__aurora--newsletter {

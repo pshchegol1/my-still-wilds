@@ -21,19 +21,16 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - rsq-hero.mp4 — "Red Squirrel - Tamiasciurus hudsonicus using
-//   threatening behaviour video", Flickr gails_pictures, Wikimedia
-//   Commons, CC BY 2.0 — дикая белка "ругается" на ветке, Jasper (Канада);
-//   19.7 с.
-// - Видео "American red squirrel" из Grands-Jardins не взяла — белка ест
-//   рассыпанную на столе подкормку, а страница просит не кормить.
+// - 15857633 3840 2160 30Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый rsq-hero.mp4
+//   (gails_pictures, Jasper) на диске остался, но не используется.
 // - rsq-hero.jpg — Charles J. Sharp, CC BY-SA 4.0, Moraine Lake, Banff NP.
-// - Галерея (все Канада):
-//   * rsq-banff.jpg — Charles J. Sharp, CC BY-SA 4.0, Banff;
-//   * rsq-captourmente.jpg — Cephas, CC BY-SA 3.0, Cap Tourmente,
-//     Квебек (снег);
-//   * rsq-quebec.jpg — Wilfredor, CC0, ботанический сад Roger-Van den
-//     Hende, Квебек.
+// - Галерея: rsq-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые rsq-banff,
+//   rsq-captourmente и rsq-quebec удалены. По виду ни одно из трёх не
+//   американская красная белка (Tamiasciurus hudsonicus): фото 1 — серая
+//   белка, фото 2 — похоже на кавказскую белку, фото 3 — обыкновенная
+//   белка (Sciurus vulgaris) с кисточками на ушах.
 
 export const RED_SQUIRREL = {
   slug: 'red-squirrel',
@@ -42,9 +39,8 @@ export const RED_SQUIRREL = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Red Squirrel/rsq-hero.jpg',
-  heroVideo: '/wildlife/Red Squirrel/rsq-hero.mp4',
+  heroVideo: '/wildlife/Red Squirrel/15857633 3840 2160 30Fps.mp4',
   heroCredit: 'Photo: Charles J. Sharp / Wikimedia Commons · CC BY-SA 4.0 · Moraine Lake, Banff NP',
-  heroVideoCredit: 'Video: gails_pictures / Flickr · CC BY 2.0 · Jasper, Canada',
   description:
     "The loud little guardian of Canada's conifer forests. The American red squirrel defends its patch of forest all year long, scolding anyone who comes near — and stockpiles thousands of spruce and pine cones to survive the winter.",
 
@@ -75,36 +71,42 @@ export const RED_SQUIRREL = {
     cards: [
       {
         title: 'A Year-Round Territory',
+        image: '/wildlife/Red Squirrel/rsq-territory.png',
         icon: 'ShieldCheck',
         description:
           'Each red squirrel defends its own patch of forest — roughly 0.5 to 1.5 hectares — against other squirrels all year long.',
       },
       {
         title: 'The Midden',
+        image: '/wildlife/Red Squirrel/rsq-midden.png',
         icon: 'Calendar',
         description:
           'At the heart of the territory is a midden: a cone stash surrounded by piles of discarded cone scales that can grow up to 12 m across.',
       },
       {
         title: 'Thousands Of Cones',
+        image: '/wildlife/Red Squirrel/rsq-cones.png',
         icon: 'ArrowDown',
         description:
           'In a busy fall, one squirrel can store up to 20,000 cones to feed itself through the winter.',
       },
       {
         title: 'Spruce Seed Specialists',
+        image: '/wildlife/Red Squirrel/rsq-spruce.png',
         icon: 'Compass',
         description:
           'In the Yukon, white spruce seeds make up more than half of a red squirrel’s diet. Big cone years mean more squirrels.',
       },
       {
         title: 'The Scolding Chatter',
+        image: '/wildlife/Red Squirrel/rsq-chatter.png',
         icon: 'Volume2',
         description:
           'Red squirrels rattle, chatter, and stamp at intruders from a branch — often the first wildlife you’ll hear in a Canadian forest.',
       },
       {
         title: 'Decades Of Research',
+        image: '/wildlife/Red Squirrel/rsq-research.png',
         icon: 'Eye',
         description:
           'Scientists with the Kluane Red Squirrel Project have followed squirrels in southwest Yukon since 1987.',
@@ -217,9 +219,9 @@ export const RED_SQUIRREL = {
   ],
 
   gallery: [
-    { src: '/wildlife/Red Squirrel/rsq-banff.jpg', credit: 'Charles J. Sharp · CC BY-SA 4.0 · Banff NP' },
-    { src: '/wildlife/Red Squirrel/rsq-captourmente.jpg', credit: 'Cephas · CC BY-SA 3.0 · Cap Tourmente, Quebec' },
-    { src: '/wildlife/Red Squirrel/rsq-quebec.jpg', credit: 'Wilfredor · CC0 · Quebec City' },
+    '/wildlife/Red Squirrel/rsq-gallery-1.jpg',
+    '/wildlife/Red Squirrel/rsq-gallery-2.jpg',
+    '/wildlife/Red Squirrel/rsq-gallery-3.jpg',
   ],
 };
 

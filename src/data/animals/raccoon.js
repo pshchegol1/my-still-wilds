@@ -26,18 +26,16 @@
 // - Минимальная дистанция 30 м — общее правило Parks Canada.
 //
 // МЕДИА:
-// - raccoon-hero.mp4 — "Raccoon on Seedskadee National Wildlife Refuge",
-//   Tom Koerner / USFWS, public domain — дикий енот кормится на
-//   мелководье (Вайоминг, США); первые 20 с, 1600 px.
+// - 16001772-Hd 1920 1080 60Fps.mp4 — видео шапки от пользователя; автор,
+//   лицензия, место и вид не проверены, подписи нет. Старый
+//   raccoon-hero.mp4 (Tom Koerner / USFWS) на диске остался, но не
+//   используется.
 // - raccoon-hero.jpg — D. Gordon E. Robertson, CC BY-SA 3.0, самка на
 //   дереве, Оттава.
-// - Галерея (все Канада):
-//   * raccoon-highpark.jpg — Fabian Roudra Baroi, CC BY-SA 4.0, спит в
-//     развилке дерева, High Park, Торонто;
-//   * raccoon-sooke.jpg — Buiobuione, CC BY-SA 4.0, еноты на литорали,
-//     Sooke, BC;
-//   * raccoon-stanleypark.jpg — Goran Vlacic, CC BY-SA 2.0, Stanley Park,
-//     Ванкувер.
+// - Галерея: raccoon-gallery-1..3.jpg — три фото от пользователя; автор,
+//   лицензия и место не проверены, подписей нет. Старые raccoon-highpark,
+//   raccoon-sooke и raccoon-stanleypark удалены. Фото 3 (енот на коре,
+//   снято сверху) по виду может быть из зоопарка или вольера.
 
 export const RACCOON = {
   slug: 'raccoon',
@@ -46,7 +44,7 @@ export const RACCOON = {
   tag: 'Safe To Observe — From A Distance',
   level: 'safe',
   image: '/wildlife/Raccoon/raccoon-hero.jpg',
-  heroVideo: '/wildlife/Raccoon/raccoon-hero.mp4',
+  heroVideo: '/wildlife/Raccoon/16001772-Hd 1920 1080 60Fps.mp4',
   heroCredit: 'Photo: D. Gordon E. Robertson / Wikimedia Commons · CC BY-SA 3.0 · Ottawa',
   description:
     "The masked bandit of Canada's cities and shorelines — clever, nimble-fingered, and at home anywhere from forests to downtown Toronto. Raccoons are fun to watch, but they can carry rabies and a dangerous roundworm, so never feed or handle them.",
@@ -220,9 +218,9 @@ export const RACCOON = {
   ],
 
   gallery: [
-    { src: '/wildlife/Raccoon/raccoon-highpark.jpg', credit: 'Fabian Roudra Baroi · CC BY-SA 4.0 · High Park, Toronto' },
-    { src: '/wildlife/Raccoon/raccoon-sooke.jpg', credit: 'Buiobuione · CC BY-SA 4.0 · Sooke, BC' },
-    { src: '/wildlife/Raccoon/raccoon-stanleypark.jpg', credit: 'Goran Vlacic · CC BY-SA 2.0 · Stanley Park, Vancouver' },
+    '/wildlife/Raccoon/raccoon-gallery-1.jpg',
+    '/wildlife/Raccoon/raccoon-gallery-2.jpg',
+    '/wildlife/Raccoon/raccoon-gallery-3.jpg',
   ],
 };
 

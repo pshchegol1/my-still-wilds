@@ -98,6 +98,7 @@ export const CHARLOTTETOWN_PEI = {
     {
       name: 'Brackley Beach',
       km: 38,
+      image: '/route-stops/brackley-beach.jpg', // Wikimedia Commons, CC0, без требования указывать автора: File:Salt marsh and tidal pond beside the Gulf Shore Way at Brackley Beach, Prince Edward Island National Park.jpg (https://commons.wikimedia.org/wiki/File:Salt_marsh_and_tidal_pond_beside_the_Gulf_Shore_Way_at_Brackley_Beach,_Prince_Edward_Island_National_Park.jpg)
       icon: '🏖️',
       text: 'Where the eastern parkway ends and you turn inland. Long sand, the Dunes complex, and the point at which people realise the coastal road does not continue.',
     },

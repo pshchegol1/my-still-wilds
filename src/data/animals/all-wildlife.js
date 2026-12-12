@@ -101,6 +101,11 @@ export const WILDLIFE_CATEGORIES = {
       // Черноклювая сорока, Lake Louise, Альберта (Charles J. Sharp, CC BY-SA 4.0).
       // Ареал — от юга Юкона до запада Манитобы (The Canadian Encyclopedia).
       { name: 'Black-billed Magpie', image: '/wildlife/Black-billed Magpie/magpie-card.jpg', location: 'Alberta · BC · Saskatchewan', slug: 'black-billed-magpie' },
+      // Американская лысуха (American coot): гнездится в болотах юга Канады
+      // (Canadian Encyclopedia, Ducks Unlimited). Фото карточки — от пользователя
+      // (автор и место неизвестны); похоже на евразийскую лысуху (Fulica atra),
+      // не американскую: на щитке нет красно-коричневого пятна.
+      { name: 'American Coot', image: '/wildlife/American Coot/coot-card.jpg', location: 'Southern Canada · Marshes and lakes', slug: 'american-coot' },
     ],
   },
 };
